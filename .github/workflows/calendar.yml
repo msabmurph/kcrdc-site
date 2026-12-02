@@ -1,0 +1,25 @@
+name: Sync calendar
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/fetch-calendar.js
+      - run: node scripts/fetch-youtube.js
+        continue-on-error: true
+      - name: Weekly heartbeat (keeps scheduled jobs from being paused)
+        run: date -u +%G-W%V > data/heartbeat.txt
+      - name: Commit if changed
+        run: |
+          git config user.name "kcrdc-bot"
+          git config user.email "kcrdc-bot@users.noreply.github.com"
+          git add data
+          git diff --staged --quiet || (git commit -m "Sync calendar" && git push)
