@@ -1,0 +1,15 @@
+Copy everything below the line into a new file named like  artist-name.md  (no spaces). Real, published interviews only.
+Add  draft: yes  to hide one until it's ready.
+-------------------------------------------------
+---
+title: The headline for the interview
+artist: Artist Name
+date: 2026-01-31
+youtube: https://www.youtube.com/watch?v=VIDEOID
+dek: One or two lines that make people want to watch.
+quote: A pull quote the artist approved.
+featured: yes
+link: Artist website | https://example.com
+link: Music | https://example.com/music
+---
+Optional write-up goes here. Blank line = new paragraph. Links work like [this](https://example.com).

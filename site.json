@@ -1,0 +1,25 @@
+{
+  "name": "Kansas City Red Dirt Club",
+  "short": "KCRDC",
+  "url": "https://www.kcrdc.com",
+  "timezone": "America/Chicago",
+  "tagline": "Good music. Questionable stories.",
+  "merchLine": "Priced at cost + a few dollars sent to your favorite Red Dirt nonprofit.",
+  "legalLine": "KCRDC is a pillar of Backporch Sound Collective, a Kansas City 501(c)(3) nonprofit.",
+  "links": {
+    "instagram": "https://www.instagram.com/kansascityreddirtclub/",
+    "youtube": "https://www.youtube.com/@msabmurph",
+    "spotify": "https://open.spotify.com/playlist/6ALfk41LyezcTCFpVJ1Gvc",
+    "facebook": "",
+    "bonfire": "https://www.bonfire.com/store/kansas-city-red-dirt-club/",
+    "calendarGoogle": "https://calendar.google.com/calendar/u/0?cid=MWFiNzFjYTc1ZTIxZGI1MmQzYTdmMDljZDNlOTJhODc2MTczM2M1NDhjYTdkZjJiOWMzM2M2M2VjMDA3OTU1MEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t",
+    "calendarApple": "webcal://calendar.google.com/calendar/ical/1ab71ca75e21db52d3a7f09cd3e92a8761733c548ca7df2b9c33c63ec0079550%40group.calendar.google.com/public/basic.ics",
+    "calendarIcal": "https://calendar.google.com/calendar/ical/1ab71ca75e21db52d3a7f09cd3e92a8761733c548ca7df2b9c33c63ec0079550%40group.calendar.google.com/public/basic.ics",
+    "backporch": "https://backporchsoundcollective.com",
+    "donate": ""
+  },
+  "youtube": {
+    "channelId": "UCEKhSRrirGcXwqGX2wd_DZA",
+    "playlistId": "PLEKyzkp07pxo"
+  }
+}
