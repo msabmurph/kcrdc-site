@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T22:45:53.408Z",
+ "fetchedAt": "2026-12-16T23:43:34.636Z",
  "events": [
   {
    "uid": "3ou1clnc05bhh8gms4pjimh9b6@google.com",
@@ -212,16 +212,6 @@
    "url": "https://youtube.com/playlist?list=PLhixtccaVpStssjBBUvQh9bC9eLafvgCc"
   },
   {
-   "uid": "guqh82hg7lf6fcqaenpdvhc1v4@google.com",
-   "title": "Josh Meloy",
-   "start": "2026-02-21T02:00:00.000Z",
-   "end": "2026-02-21T05:00:00.000Z",
-   "allDay": false,
-   "location": "Uptown Theater",
-   "description": "Josh Meloy. GA Floor and rear balcony; Reserved Front Balcony. Doors 7PM / Show 8PM\nSale Dates and Times:\nPublic Onsale : Fri, 21 Nov 2025 at 10:00 AM\n[FB_ICS_UID:]e1387966726364670@facebook.com]\nSource email subject: Calendar item for Josh Meloy\nSource email date: Tue Jan 13 2026 10:29:04 GMT-0600 (Central Standard Time)",
-   "url": "https://www.facebook.com/events/1387966726364670/"
-  },
-  {
    "uid": "ukhbrlu5kfcao1ej31d4ldqc1g@google.com",
    "title": "MarDe Brooks",
    "start": "2026-02-21T02:00:00.000Z",
@@ -230,6 +220,16 @@
    "location": "10200 NE 124th st, Liberty, MO",
    "description": "Farm favorite MarDe Brooks takes the stage to sing you his original style of bluegrass , folk , red dirt , call it what you want but it's amazing !!!!\nThe Farm is a BYOB/420 friendly venue . There is a $10 charge at the door with all proceeds going to the artist !!!!\n[FB_ICS_UID:]e844203131866461@facebook.com]\nSource email subject: Calendar item for MarDe Brooks\nSource email date: Tue Feb 17 2026 11:34:05 GMT-0600 (Central Standard Time)",
    "url": "https://www.facebook.com/events/844203131866461/"
+  },
+  {
+   "uid": "guqh82hg7lf6fcqaenpdvhc1v4@google.com",
+   "title": "Josh Meloy",
+   "start": "2026-02-21T02:00:00.000Z",
+   "end": "2026-02-21T05:00:00.000Z",
+   "allDay": false,
+   "location": "Uptown Theater",
+   "description": "Josh Meloy. GA Floor and rear balcony; Reserved Front Balcony. Doors 7PM / Show 8PM\nSale Dates and Times:\nPublic Onsale : Fri, 21 Nov 2025 at 10:00 AM\n[FB_ICS_UID:]e1387966726364670@facebook.com]\nSource email subject: Calendar item for Josh Meloy\nSource email date: Tue Jan 13 2026 10:29:04 GMT-0600 (Central Standard Time)",
+   "url": "https://www.facebook.com/events/1387966726364670/"
   },
   {
    "uid": "8ofpq83s8io38dgg44ik2qq61g@google.com",
@@ -302,16 +302,6 @@
    "url": "https://thedepartedmusic.com/"
   },
   {
-   "uid": "e1uvbj7t01hve7vlbf2tt9u6m0@google.com",
-   "title": "Wes Shipp & Rye Davis take over The 1890 Ice House",
-   "start": "2026-03-08T02:00:00.000Z",
-   "end": "2026-03-08T05:30:00.000Z",
-   "allDay": false,
-   "location": "111 E Main St, Meriden, KS 66512-9499, United States, Meriden, KS",
-   "description": "We welcome Wes Shipp & Rye Davis back for power packed evening of real deal country music! Doors open 6pm, local music artist tbd. Wes & Rye blast off at 8pm! \nPre event tickets: \n$25 presale\n$30 at the door. \nFood and drinks start at 6pm.\n[FB_ICS_UID:]e760786857065504@facebook.com]\nSource email subject: Calendar item for Wes Shipp & Rye Davis take over The 1890 Ice House\nSource email date: Tue Feb 17 2026 11:44:45 GMT-0600 (Central Standard Time)",
-   "url": "https://www.the1890icehouse.com/event-details/wes-shipp-rye-davis"
-  },
-  {
    "uid": "a5086dl8iq5treme7sshiu97fk@google.com",
    "title": "Clay Clear Band with special guest Stranded in the City",
    "start": "2026-03-08T02:00:00.000Z",
@@ -322,14 +312,14 @@
    "url": "https://www.clayclearband.com/"
   },
   {
-   "uid": "11mrpvai7qbcij14eqjsvqooek@google.com",
-   "title": "Ben Brock and Megan Marlene live at Northside Social",
-   "start": "2026-03-13T01:00:00.000Z",
-   "end": "2026-03-13T04:00:00.000Z",
+   "uid": "e1uvbj7t01hve7vlbf2tt9u6m0@google.com",
+   "title": "Wes Shipp & Rye Davis take over The 1890 Ice House",
+   "start": "2026-03-08T02:00:00.000Z",
+   "end": "2026-03-08T05:30:00.000Z",
    "allDay": false,
-   "location": "444 Locust St., Lawrence, KS, United States, Kansas 66044",
-   "description": "Ben Brock and Megan Marlene return to Northside Social \nBen Brock and Megan Marlene are a dynamic acoustic/folk singer-songwriter duo known for their heartfelt lyrics, intricate harmonies, and soul-stirring melodies. Drawing inspiration from the storytelling traditions of classic folk and the raw emotion of modern acoustic music, their songs explore themes of love, resilience, and the beauty of everyday life.\nLive music, no cover!\nwww.instagram.com/benbrockmusic/\nwww.meganmarlenemusic.com/ \n[FB_ICS_UID:]e2743670749326631@facebook.com]\nSource email subject: Calendar item for Ben Brock and Megan Marlene live at Northside Social\nSource email date: Tue Feb 17 2026 13:05:27 GMT-0600 (Central Standard Time)",
-   "url": "https://www.facebook.com/events/2743670749326631/"
+   "location": "111 E Main St, Meriden, KS 66512-9499, United States, Meriden, KS",
+   "description": "We welcome Wes Shipp & Rye Davis back for power packed evening of real deal country music! Doors open 6pm, local music artist tbd. Wes & Rye blast off at 8pm! \nPre event tickets: \n$25 presale\n$30 at the door. \nFood and drinks start at 6pm.\n[FB_ICS_UID:]e760786857065504@facebook.com]\nSource email subject: Calendar item for Wes Shipp & Rye Davis take over The 1890 Ice House\nSource email date: Tue Feb 17 2026 11:44:45 GMT-0600 (Central Standard Time)",
+   "url": "https://www.the1890icehouse.com/event-details/wes-shipp-rye-davis"
   },
   {
    "uid": "pj7vfc6j0djlhvussbqic4eb6o@google.com",
@@ -340,6 +330,16 @@
    "location": "2715 Rochester St, Kansas City, MO, United States, Missouri 64120",
    "description": "Sunny Sweeney\nSunny Sweeney, a genre-bending, songwriting spitfire who has spent equal time in the rich musical traditions of Texas and Tennessee, returns with Married Alone, the celebrated singer-songwriter’s fifth studio album and the follow-up to 2017’s critically acclaimed Trophy. Co-produced by beloved Texas musician and larger-than-life personality Paul Cauthen and the Texas Gentlemen’s multi-hyphenate Beau Bedford, Married Alone is Sweeney’s finest work yet, bringing together confessional songwriting, image-rich narratives and no shortage of sonic surprises for a loosely conceptual album about loss and healing. \nMarried Alone began as most of Sweeney’s projects do: with a visit to her deep vault of unreleased songs. Since debuting with Heartbreaker’s Hall of Fame in 2006, Sweeney has been a prolific writer, writing whatever is on her heart rather than with a particular project in mind. That habit afforded her a rich well of material for Married Alone, some of which is over a decade old. \n“I have a lot of older songs that still make the cut of like, ‘Am I gonna put this on a record?’ And I always start with those songs, songs that have been important to me for whatever reason. And then I try to build around that. It doesn't necessarily have to be around a theme, but sometimes it turns out to be that there is one.” \nOpener “Tie Me Up” declares that, despite its loose theme, Married Alone is not a somber record, with Sweeney in full spitfire mode and cheekily declaring to a would-be suitor, “You can tie me up, but baby you can’t tie me down.” Cauthen’s and Bedford’s production especially shines on the track, which would sound at home at a roadside juke joint or in front of thousands of fans at a festival. \nCauthen joins Sweeney on “A Song Can’t Fix Everything,” one of the album’s rawer moments. “That song can’t bring my mother back to life,” Sweeney sings at the song’s start, before recounting the many ways that music may be able to transport us to the past but can never fix it. “Want You to Miss Me” is an honest take on the complexities of a difficult breakup, with Sweeney’s nimble vocal wavering between defiance and doubt. “Easy as Hello” is Sweeney’s writing at its finest, channeling the heartache that comes with the end of a treasured relationship, for a track that recalls — vocally and lyrically — the work of Stevie Nicks. \n“Someday You’ll Call My Name” reads as a break-up kiss-off — and it’s a great one, at that — but the song, pulled from Sweeney’s vault, was originally inspired by her early days as a musician, longing to be recognized by major country institutions like the Grand Ole Opry. She and co-writer Brennen Leigh reworked their 10-year-old version of the track to better fit Married Alone, and that session helped set the tone for what would become the full album. \nThe full potential of the album really revealed itself, though, when a friend sent Sweeney a demo of what would become its title track, “Married Alone.” Though she wasn’t a co-writer on the track, Sweeney felt her own story reflected in its lyrics. The song, which features a particularly emotional guest vocal from living country legend Vince Gill, charts the painful moments sometimes experienced in marriages that have run their course. \n“There may be rings on our fingers, but we’re married alone,” she and Gill sing, over weeping pedal steel and reverbed guitar. \n“My jaw hit the floor when I heard that song, because I had just gone through my second divorce, which is also cliche of a country singer,” Sweeney says, with a laugh. “I was still pretty raw about my divorce, but also very candid and trying to find levity in the situation. You have to be able to laugh at yourself at some point and not let it just totally get you down.” \nA few months after securing the song and mining her own vault for a track list, Sweeney traveled to Dallas, TX, to record — alongside Cauthen and Bedford — what would become Married Alone. \nSweeney and team planned for Jeff Saenz to mix the album, but in the summer of 2021 — a few days before mixing would start — the widely loved, Dallas-based producer was electrocuted in a freak accident that left him without use of his arms. The group put the album on hold until they had word Saenz would pull through. While Sweeney was anxious to get her new music out, Saenz’s accident shifted her priorities. \n“Jeff lost his arms,” she says. “His arms. Jeff’s never going to hold his fiancée’s hand again, never going to hold his baby again. I had a major, major turning point with his accident, personally, as did most of our friends that know him.” \nAbout eight months later, Bedford had a surprise for Sweeney. When she arrived at the studio for one of their final mixing sessions, Bedford had brought Saenz along. Saenz was able to help the group finish up the album, a full-circle moment that was especially emotional for Sweeney. \n“It was exactly how it should have been,” she says. “And it was really, really emotional. Jeff definitely is a part of this album; I really wanted him to be a part of the album. And Beau knew that. So, Beau went and he made that happen.” \nIn addition to releasing Married Alone, Sweeney is marking a new chapter in her professional life with a brand-new team by her side, most of whom are women. While it wasn’t a conscious choice, Sweeney says, she feels like she’s surrounded by the right group of people, who just happen to be “badass women.” \nLike the narrator of “Someday You’ll Call My Name,” Sweeney is not the kind of artist you come across then forget. With Married Alone, she further cements her status as one of country music’s finest storytellers. \nKayla Ray\nKayla’s sound isn’t the country-rock throwback of today’s sterotypical Americana acts, nor is it the overly stripped-back folk storytelling of old-time roots music. Instead, her sound is a unique and fearless take on the human condition, drenched in eclectic nostalgia.\n[FB_ICS_UID:]e33360932990221480@facebook.com]\nSource email subject: Calendar item for Sunny Sweeney with special guest Kayla Ray\nSource email date: Tue Feb 17 2026 11:28:44 GMT-0600 (Central Standard Time)",
    "url": "https://sunnysweeney.com"
+  },
+  {
+   "uid": "11mrpvai7qbcij14eqjsvqooek@google.com",
+   "title": "Ben Brock and Megan Marlene live at Northside Social",
+   "start": "2026-03-13T01:00:00.000Z",
+   "end": "2026-03-13T04:00:00.000Z",
+   "allDay": false,
+   "location": "444 Locust St., Lawrence, KS, United States, Kansas 66044",
+   "description": "Ben Brock and Megan Marlene return to Northside Social \nBen Brock and Megan Marlene are a dynamic acoustic/folk singer-songwriter duo known for their heartfelt lyrics, intricate harmonies, and soul-stirring melodies. Drawing inspiration from the storytelling traditions of classic folk and the raw emotion of modern acoustic music, their songs explore themes of love, resilience, and the beauty of everyday life.\nLive music, no cover!\nwww.instagram.com/benbrockmusic/\nwww.meganmarlenemusic.com/ \n[FB_ICS_UID:]e2743670749326631@facebook.com]\nSource email subject: Calendar item for Ben Brock and Megan Marlene live at Northside Social\nSource email date: Tue Feb 17 2026 13:05:27 GMT-0600 (Central Standard Time)",
+   "url": "https://www.facebook.com/events/2743670749326631/"
   },
   {
    "uid": "c4s3apb56oq38b9gc8qjib9kccsm6b9o70p30b9o74sm4cb6ckpj6p9ic4@google.com",
@@ -392,28 +392,28 @@
    "url": "https://www.facebook.com/events/1550108416208994/"
   },
   {
-   "uid": "46fp04ai6tmuhpi4de3of92ds8@google.com",
-   "title": "All vinyl country DJ - every third Wednesday",
-   "start": "2026-03-19T03:00:00.000Z",
-   "end": "2026-03-19T06:00:00.000Z",
-   "allDay": false,
-   "location": "miniBar, 3810 Broadway Blvd, Kansas City, MO 64111, USA",
-   "description": "Classic country bangers, great for late night drinks after shows. \nFirst and third Wednesdays at mini bar downtown",
-   "url": "https://www.instagram.com/p/DVML6T8kVMz/?igsh=MTN0NXJlZzhnOTM1cw=="
-  },
-  {
-   "uid": "46fp04ai6tmuhpi4de3of92ds8@google.com",
-   "title": "All vinyl country DJ - every third Wednesday",
-   "start": "2026-03-19T03:00:00.000Z",
-   "end": "2026-03-19T06:00:00.000Z",
-   "allDay": false,
-   "location": "miniBar, 3810 Broadway Blvd, Kansas City, MO 64111, USA",
-   "description": "Classic country bangers, great for late night drinks after shows. \nFirst and third Wednesdays at mini bar downtown",
-   "url": "https://www.instagram.com/p/DVML6T8kVMz/?igsh=MTN0NXJlZzhnOTM1cw=="
-  },
-  {
    "uid": "lvnbgua1hqff8od7t4ptigq11o@google.com",
    "title": "All vinyl country DJ",
+   "start": "2026-03-19T03:00:00.000Z",
+   "end": "2026-03-19T06:00:00.000Z",
+   "allDay": false,
+   "location": "miniBar, 3810 Broadway Blvd, Kansas City, MO 64111, USA",
+   "description": "Classic country bangers, great for late night drinks after shows. \nFirst and third Wednesdays at mini bar downtown",
+   "url": "https://www.instagram.com/p/DVML6T8kVMz/?igsh=MTN0NXJlZzhnOTM1cw=="
+  },
+  {
+   "uid": "46fp04ai6tmuhpi4de3of92ds8@google.com",
+   "title": "All vinyl country DJ - every third Wednesday",
+   "start": "2026-03-19T03:00:00.000Z",
+   "end": "2026-03-19T06:00:00.000Z",
+   "allDay": false,
+   "location": "miniBar, 3810 Broadway Blvd, Kansas City, MO 64111, USA",
+   "description": "Classic country bangers, great for late night drinks after shows. \nFirst and third Wednesdays at mini bar downtown",
+   "url": "https://www.instagram.com/p/DVML6T8kVMz/?igsh=MTN0NXJlZzhnOTM1cw=="
+  },
+  {
+   "uid": "46fp04ai6tmuhpi4de3of92ds8@google.com",
+   "title": "All vinyl country DJ - every third Wednesday",
    "start": "2026-03-19T03:00:00.000Z",
    "end": "2026-03-19T06:00:00.000Z",
    "allDay": false,
@@ -482,16 +482,6 @@
    "url": "https://www.instagram.com/phil_hamilton_music/"
   },
   {
-   "uid": "eroib5sg8blnkvbpc7svgjtaqo@google.com",
-   "title": "Phil Hamilton at Buck's",
-   "start": "2026-03-27T01:00:00.000Z",
-   "end": "2026-03-27T04:00:00.000Z",
-   "allDay": false,
-   "location": "Buck's Bar and Grill",
-   "description": "$15 at the door!\n[FB_ICS_UID:]e1219531549579280@facebook.com]\nSource email subject: Calendar item for Phil Hamilton at Buck's\nSource email date: Tue Feb 17 2026 11:42:13 GMT-0600 (Central Standard Time)",
-   "url": "https://www.facebook.com/events/1219531549579280/"
-  },
-  {
    "uid": "3ppngu0ho2s7dkpc6e5kh76m84@google.com",
    "title": "Tyler Halverson \"In Defense of Drinking\" Tour",
    "start": "2026-03-27T01:00:00.000Z",
@@ -500,6 +490,16 @@
    "location": "2715 Rochester St, Kansas City, MO, United States, Missouri 64120",
    "description": "Born and raised in the tiny town of Canton, SD (pop. 3054), Tyler Halverson isn’t just any cowboy. He’s got the hat and the boots, but he also plays a mean guitar and writes an even meaner tune. He has no problem bouncing around the country chasing adventure and is telling his different kind of cowboy tale with his self-described “Western Amerijuana Music,” bridging honest storytelling with songcraft inspired by country powerhouses Garth Brooks, George Strait, and Hayes Carll as much as Boyz II Men, Taking Back Sunday, and The Used.\nHalverson fell in thrall to music at an early age, receiving his first guitar while in middle school. A local bluegrass festival convinced him to focus on music, throwing down at 4H and FFA festivals before heading to Nashville to attend the prestigious Belmont University. Upon graduation, he decided to hit the road and spent an extended run traveling around South Dakota, Montana, and Wyoming, all the while writing and playing his songs on social media. Halverson’s original approach caught fire with a string of independent releases including “Beer Garden Baby,” “Mac Miller,” and “Your Bar Now” (with Kylie Frey), amassing tens of millions of streams. Now, with new music still to come throughout the year, Tyler Halverson is eager to take the next step on what has already proven an amazing journey.\n[FB_ICS_UID:]e842294735257429@facebook.com]\nSource email subject: Calendar item for Tyler Halverson \"In Defense of Drinking\" Tour\nSource email date: Tue Jan 20 2026 10:24:20 GMT-0600 (Central Standard Time)",
    "url": "https://www.tylerhalverson.com/"
+  },
+  {
+   "uid": "eroib5sg8blnkvbpc7svgjtaqo@google.com",
+   "title": "Phil Hamilton at Buck's",
+   "start": "2026-03-27T01:00:00.000Z",
+   "end": "2026-03-27T04:00:00.000Z",
+   "allDay": false,
+   "location": "Buck's Bar and Grill",
+   "description": "$15 at the door!\n[FB_ICS_UID:]e1219531549579280@facebook.com]\nSource email subject: Calendar item for Phil Hamilton at Buck's\nSource email date: Tue Feb 17 2026 11:42:13 GMT-0600 (Central Standard Time)",
+   "url": "https://www.facebook.com/events/1219531549579280/"
   },
   {
    "uid": "96a4gv2dpv12p51mbmi6db7984@google.com",
@@ -1652,16 +1652,6 @@
    "url": "https://bit.ly/4wS05YT"
   },
   {
-   "uid": "cco3cp316coj4b9h61ij4b9k6lh32b9pccqmcb9p65gjio9h68q38e1jcg@google.com",
-   "title": "5th Annual Ritchmas",
-   "start": "2026-12-19T02:00:00.000Z",
-   "end": "2026-12-19T05:00:00.000Z",
-   "allDay": false,
-   "location": "Odessa VFW 5675",
-   "description": "Event: \n5th annual Ritchmas with Ritch Henderson! Ritch will be up here to celebrate the season with all the good people and fabulous music that entails. This year, if you feel like going all the way, feel free to put on your fancy clothes and get to feeling all forma (but laid back lol)l. Or not, up to you, but there's gonna gonna be some snazzy folk in attendance. All are welcome, and we genuinely hope you all come out and enjoy the evening!",
-   "url": "https://facebook.com/events/s/5th-annual-ritchmas/1729671068132196/"
-  },
-  {
    "uid": "fonem5mq98t4aekudfto403nfc@google.com",
    "title": "5th Annual Ritchmas",
    "start": "2026-12-19T02:00:00.000Z",
@@ -1670,6 +1660,16 @@
    "location": "Odessa VFW 5675",
    "description": "5th annual Ritchmas with Ritch Henderson! Ritch will be up here to celebrate the season with all the good people and fabulous music that entails. This year, if you feel like going all the way, feel free to put on your fancy clothes and get to feeling all forma (but laid back lol)l. Or not, up to you, but there's gonna gonna be some snazzy folk in attendance. All are welcome, and we genuinely hope you all come out and enjoy the evening!\n[FB_ICS_UID:]e1729671068132196@facebook.com]\nSource email subject: Calendar item for 5th Annual Ritchmas\nSource email date: Sun Dec 13 2026 17:56:33 GMT-0600 (Central Standard Time)",
    "url": "https://www.facebook.com/events/1729671068132196/"
+  },
+  {
+   "uid": "cco3cp316coj4b9h61ij4b9k6lh32b9pccqmcb9p65gjio9h68q38e1jcg@google.com",
+   "title": "5th Annual Ritchmas",
+   "start": "2026-12-19T02:00:00.000Z",
+   "end": "2026-12-19T05:00:00.000Z",
+   "allDay": false,
+   "location": "Odessa VFW 5675",
+   "description": "Event: \n5th annual Ritchmas with Ritch Henderson! Ritch will be up here to celebrate the season with all the good people and fabulous music that entails. This year, if you feel like going all the way, feel free to put on your fancy clothes and get to feeling all forma (but laid back lol)l. Or not, up to you, but there's gonna gonna be some snazzy folk in attendance. All are welcome, and we genuinely hope you all come out and enjoy the evening!",
+   "url": "https://facebook.com/events/s/5th-annual-ritchmas/1729671068132196/"
   },
   {
    "uid": "6co66oj66ko3cb9j6crm4b9k64o6cbb26gpj0b9pc8sm6c9pchhj0or274@google.com",
