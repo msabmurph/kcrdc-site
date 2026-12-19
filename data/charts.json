@@ -33,6 +33,8 @@
     "Bri Bagwell",
     "Courtney Patton",
     "Jamie Lin Wilson",
+    "Kat Hasty",
+    "Summer Dean",
     "Sunny Sweeney",
     "Taylor Hunnicutt"
    ]
@@ -40,10 +42,10 @@
   "catching_fire_5": {
    "name": "Catching Fire 5",
    "artists": [
+    "Jason Scott & The High Heat",
     "Shelby Stone",
     "Teague Brothers Band",
-    "The Creekers",
-    "Wade Forster"
+    "The Creekers"
    ]
   },
   "before_the_big_stage": {
@@ -357,8 +359,8 @@
    "city": "Tahlequah",
    "name": "Medicine Stone / DiamondStone",
    "state": "OK",
-   "years": "2017, 2018, 2019, 2021, 2022, 2023, 2025, 2026",
-   "lineups": 8
+   "years": "2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026",
+   "lineups": 10
   },
   {
    "city": null,
@@ -396,11 +398,18 @@
    "lineups": 3
   },
   {
+   "city": "Stanley",
+   "name": "Saints Weekend in the Sawtooths",
+   "state": "ID",
+   "years": "2025, 2026",
+   "lineups": 2
+  },
+  {
    "city": "Steamboat Springs",
    "name": "The MusicFest",
    "state": "CO",
-   "years": "2024, 2025, 2026, 2027",
-   "lineups": 4
+   "years": "2023, 2024, 2025, 2026, 2027",
+   "lineups": 5
   },
   {
    "city": "Georgetown",
@@ -420,8 +429,8 @@
    "city": "Whitefish",
    "name": "Under the Big Sky",
    "state": "MT",
-   "years": "2024, 2025, 2026, 2027",
-   "lineups": 4
+   "years": "2023, 2024, 2025, 2026, 2027",
+   "lineups": 5
   }
  ],
  "abbys_picks": [
@@ -432,7 +441,7 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2026-12-19T01:59:40.164194+00:00",
+ "generated_at": "2026-12-19T02:53:24.454079+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",
@@ -528,11 +537,11 @@
     },
     {
      "year": 2025,
-     "count": 1
+     "count": 2
     },
     {
      "year": 2026,
-     "count": 1
+     "count": 2
     }
    ],
    "listeners": 1755,
