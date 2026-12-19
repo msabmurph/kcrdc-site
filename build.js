@@ -138,7 +138,7 @@ ${rl.length?`<section class="sec" id="streaming"><div class="mono" style="color:
 <p class="small0">Spotify monthly listeners, checked ${esc(lDates)}. Discounted data access courtesy of <a href="#songstats">Songstats</a>.</p></section>`:''}
 
 ${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="color:var(--orange)">On our radar. Not on a list yet.</div><h2 class="h">Rising on YouTube</h2><p class="lede">These artists haven't made one of our lists yet, but we're watching. Find them before the algorithm does. Sorted smallest first. That's the point.</p>
-<div class="yt">${ry.map(r=>`<div class="ytc"><h3>${esc(r.artist)}</h3><p class="mono">${fmtN(r.subscribers)} subscribers</p><p class="mono dim">${fmtN(r.views)} total views</p></div>`).join('')}</div>
+<div class="yt">${ry.map(r=>`<a class="ytc" href="https://www.youtube.com/results?search_query=${encodeURIComponent(r.artist)}" target="_blank" rel="noopener"><h3>${esc(r.artist)}</h3><p class="mono">${fmtN(r.subscribers)} subscribers</p><p class="mono dim">${fmtN(r.views)} total views</p><p class="mono go">Watch on YouTube &rarr;</p></a>`).join('')}</div>
 <p class="small0">Data from YouTube, checked ${esc(yDate)}.</p></section>`:''}
 
 <section class="sec ss" id="songstats"><div class="mono" style="color:var(--red)">Who makes this possible</div>

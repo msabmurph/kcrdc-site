@@ -109,3 +109,4 @@ footer.foot p{margin:0;font-weight:600;font-size:20px;max-width:620px}footer.foo
 .pl-cover{grid-column:2;grid-row:1;display:block;border:2px solid var(--paper,#f1e6d3)}
 .pl-cover img{display:block;width:100%;height:auto}
 @media(max-width:800px){.pl-grid{grid-template-columns:1fr;gap:24px}.pl-cover{grid-column:1;grid-row:1;max-width:320px}.pl-grid .prose{grid-row:2}}
+a.ytc{text-decoration:none;color:inherit;display:flex;flex-direction:column}a.ytc .go{margin-top:auto;padding-top:14px;color:var(--orange)}a.ytc:hover{background:var(--orange);color:var(--black);border-color:var(--orange)}a.ytc:hover .go,a.ytc:hover .dim{color:var(--black)}
