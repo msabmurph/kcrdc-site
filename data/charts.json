@@ -509,7 +509,7 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2026-12-19T04:42:10.946376+00:00",
+ "generated_at": "2026-12-19T04:50:48.325467+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",
@@ -692,6 +692,27 @@
    "subscribers": null
   },
   {
+   "date": "2026-12-18",
+   "views": null,
+   "artist": "Buster Clifton Davis",
+   "lineups": [
+    {
+     "year": 2024,
+     "count": 0
+    },
+    {
+     "year": 2025,
+     "count": 0
+    },
+    {
+     "year": 2026,
+     "count": 0
+    }
+   ],
+   "listeners": 3916,
+   "subscribers": null
+  },
+  {
    "date": "2026-12-17",
    "views": null,
    "artist": "Cameron Allbright",
@@ -753,27 +774,6 @@
    ],
    "listeners": 6894,
    "subscribers": 7180
-  },
-  {
-   "date": "2026-12-17",
-   "views": 1429077,
-   "artist": "Bri Bagwell",
-   "lineups": [
-    {
-     "year": 2024,
-     "count": 4
-    },
-    {
-     "year": 2025,
-     "count": 4
-    },
-    {
-     "year": 2026,
-     "count": 2
-    }
-   ],
-   "listeners": 10848,
-   "subscribers": 4850
   }
  ],
  "top50": {
