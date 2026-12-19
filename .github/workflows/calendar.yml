@@ -15,6 +15,8 @@ jobs:
       - run: node scripts/fetch-calendar.js
       - run: node scripts/fetch-youtube.js
         continue-on-error: true
+      - run: node scripts/fetch-charts.js
+        continue-on-error: true
       - name: Weekly heartbeat (keeps scheduled jobs from being paused)
         run: date -u +%G-W%V > data/heartbeat.txt
       - name: Commit if changed

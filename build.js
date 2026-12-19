@@ -53,7 +53,7 @@ const player=i=>i.yt?`<button class="thumb" data-yt="${i.yt}" data-title="${esc(
 
 let merch=[];try{merch=JSON.parse(fs.readFileSync(path.join(ROOT,'content/merch.json'),'utf8'));}catch{}
 /* ---------- layout ---------- */
-const nav=[['/shows/','Find a Show'],['/outlaws-and-overshares/','Outlaws & Overshares'],['/community/','Community'],['/merch/','The Merch Table'],['/backporch/','Backporch']];
+const nav=[['/shows/','Find a Show'],['/charts/','The Charts'],['/outlaws-and-overshares/','Outlaws & Overshares'],['/community/','Community'],['/merch/','The Merch Table'],['/backporch/','Backporch']];
 function page({title,desc,p,body,ld,og}){const url=site.url+p,t=title?title+' | KCRDC':'KCRDC | Kansas City Red Dirt Club';
   return`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t)}</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:site_name" content="Kansas City Red Dirt Club"><meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${esc(og||site.url+'/logo.png')}"><meta name="twitter:card" content="summary_large_image">
@@ -68,6 +68,89 @@ const subscribe=()=>`<section class="sub-box" id="subscribe"><h2>Stop finding ou
 <div class="row"><a class="btn" href="${esc(L.calendarGoogle)}">Google Calendar</a><a class="btn" href="${esc(L.calendarApple)}">Apple / iPhone</a></div>
 <details><summary>How does this work?</summary><p><b>Google Calendar:</b> tap the button, then confirm the prompt to add the calendar. <b>iPhone or Mac:</b> tap the Apple button and choose Subscribe when Calendar opens. Either way you're following one live calendar, so new shows and changes show up automatically.</p></details></section>`;
 
+/* ---------- charts ---------- */
+let charts=null;try{charts=JSON.parse(fs.readFileSync(path.join(ROOT,'data/charts.json'),'utf8'));}catch{}
+const fmtN=n=>Number(n).toLocaleString('en-US');
+const fmtD=s=>s?new Intl.DateTimeFormat('en-US',{timeZone:'UTC',month:'short',day:'numeric',year:'numeric'}).format(new Date(s+'T12:00:00Z')):'';
+const LISTS=charts?charts.lists||{}:{},names=c=>(LISTS[c]&&LISTS[c].artists)||[];
+const K20=charts&&charts.kcrdc20?charts.kcrdc20:null;
+const STARRED=['Peacemaker','Medicine Stone / DiamondStone','Born & Raised','Mile 0 Fest','Caveman Music Festival'];
+const PLACES={'Mile 0 Fest':'Key West, FL'};
+const ul=a=>'<ul class="plain">'+a.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ul>';
+const move=e=>e.is_new?'<span class="mv new">New</span>':(e.movement==null?'<span class="mv">First edition</span>':e.movement>0?'<span class="mv up">Up '+e.movement+'</span>':e.movement<0?'<span class="mv dn">Down '+Math.abs(e.movement)+'</span>':'<span class="mv">Holding</span>');
+const k20Rows=(list)=>list.map(e=>`<li class="k20"><span class="rk">${e.rank}</span><span class="nm"><b>${esc(e.artist)}</b>${e.lane?'<span class="lane">'+esc(e.lane)+'</span>':''}</span>${move(e)}</li>`).join('');
+function chartsPage(){
+  if(!K20||!K20.entries||!K20.entries.length)return`<section class="sec"><div class="mono" style="color:var(--red)">The Charts</div><h1 class="big">The KCRDC 20</h1><div class="empty">The first edition is on its way. Check back soon.</div></section>`;
+  const fest=(charts.festivals||[]).reduce((m,f)=>{const key=f.name.startsWith('Hwy 30')?'Hwy 30':f.name;(m[key]=m[key]||[]).push(f);return m;},{});
+  const festRows=Object.keys(fest).sort().map(k=>{const fs_=fest[k],main=fs_.find(f=>f.name===k)||fs_[0],extra=fs_.filter(f=>f!==main);
+    const place=main.city?main.city+', '+main.state:(PLACES[k]||'');
+    const years=main.years+(extra.length?', plus the '+extra.map(x=>x.years+' '+x.name.replace(k,'').trim()+(x.city?' ('+x.city+', '+x.state+')':'')).join(', '):'');
+    const star=STARRED.includes(k);
+    return`<tr${star?' class="fav"':''}><th scope="row">${star?'<span class="star" aria-label="Abby\'s pick">&#9733;</span> ':''}${esc(k)}</th><td>${esc(place)}</td><td>${esc(years)}</td></tr>`;}).join('');
+  const nFest=Object.keys(fest).length,nLine=(charts.festivals||[]).reduce((s,f)=>s+f.lineups,0);
+  const rl=charts.rising_listeners||[],ry=charts.rising_youtube||[],mx=Math.max(1,...rl.map(r=>r.listeners));
+  const lDates=[...new Set(rl.map(r=>fmtD(r.date)))].join(' and '),yDate=ry[0]?fmtD(ry[0].date):'';
+  const mapRow=(n,w,on,air,off)=>`<tr${off?' class="off"':''}><th scope="row">${n}</th><td>${w}</td><td class="${off?'no':'yes'}">${on}</td><td>${air}</td></tr>`;
+  return`
+<section class="sec chart-mast"><div class="mono">kcrdc.com/charts / ${esc(K20.edition)}</div><h1 class="big">The Charts</h1><p class="lede">What Red Dirt is playing, who's climbing, and who you need to hear before everybody else does.</p>
+<nav class="jump" aria-label="On this page"><a href="#k20">The KCRDC 20</a><a href="#how">How we built it</a><a href="#start">Start here</a><a href="#made-it">Already made it</a><a href="#streaming">Streaming</a><a href="#youtube">YouTube</a><a href="#festivals">Festivals</a></nav></section>
+
+<section class="sec" id="k20"><div class="two"><div><div class="mono" style="color:var(--red)">${esc(fmtD(K20.edition_date))}</div><h2 class="h">The KCRDC 20</h2>
+<p class="lede">The artists to get to know. Some are on their way to being known all over the world. For now, they're climbing.</p>
+<p>Household-name headliners and the OGs who built this scene sit this one out. <a href="#made-it">Here's why.</a></p>
+<p class="small0">This is our first edition and it's open for feedback. Think we missed somebody? <a href="${esc(L.instagram)}">Tell us on Instagram.</a></p></div>
+<ol class="k20list">${k20Rows(K20.entries)}</ol></div></section>
+
+<section class="sec dark" id="how"><div class="two"><div><div class="mono" style="color:var(--orange)">The logic</div><h2 class="h">How we built this list</h2><p class="h3 or">Need a new band? These are rising.</p></div>
+<div class="prose"><p>The KCRDC 20 answers one question: <b>who should I be listening to?</b></p>
+<p>It's for the names that aren't known in every corner of the country yet. The ones we want to put in front of the Red Dirt community and say, need a new band? Start here.</p>
+<p>Here's the test. If I send somebody a Kaitlin Butts song and they say "never heard of her," she's not a headliner yet. But from everything we're seeing, she'll be a household name soon. That's exactly who this list is for.</p>
+<p>The OGs and Known Headliners aren't ranked, and that's on purpose. They're your guide to the staples. People who've loved this genre for years already know their music. If you're new, start there. The KCRDC 20 is for the ones still climbing.</p>
+<p>When an artist becomes a name everybody knows, they move up to Known Headliners. That's the goal. Not a snub. A promotion.</p>
+<h3 class="mono" style="margin-top:28px;color:var(--orange)">What goes into the score</h3>
+<table class="tbl wt"><thead><tr><th scope="col">Signal</th><th scope="col">Points</th></tr></thead><tbody>
+<tr><th scope="row">Festival lineups</th><td>30</td></tr><tr><th scope="row">Spotify monthly listeners</th><td>30</td></tr><tr><th scope="row">Milestone venues (Red Rocks, the Ryman, the Opry, Cain's Ballroom, Gruene Hall, Billy Bob's Texas, RodeoHouston)</th><td>10</td></tr>
+<tr><th scope="row">YouTube subscribers</th><td>10</td></tr><tr><th scope="row">YouTube views</th><td>10</td></tr><tr><th scope="row">Media and social nods (<a href="https://countrycentral.com/cc50/">Country Central CC50</a>, <a href="https://www.959theranch.com/">95.9 The Ranch</a> Top 12)</th><td>10</td></tr></tbody></table>
+<p>Festivals carry the most weight because that's where truly up-and-coming artists get found. Listeners follow once fans discover an act at a festival or on social media. Newer lineups count more. Nods only add, so an artist with no nod loses nothing. Missing data is skipped, never scored as zero.</p>
+<p><b>Who's in the running:</b> artists on 2 or more festival lineups, anyone on a 2026 or 2027 lineup, anyone on The Ranch Top 12, plus a few we pin by hand because they don't play festivals anymore. Once you're in, you stay in.</p>
+<div class="radio"><div class="mono" style="color:var(--orange)">Radio spins. Coming soon.</div><p>Radio charts only count songs that get sent to stations and fingerprinted. No single sent out, no spins counted. So a band can sell out rooms and land on every festival poster without ever touching a radio chart. Radio will count here as soon as chart services grant our nonprofit permission. We've asked CDX TRACtion and the American Country Music Chart.</p></div></div></div></section>
+
+<section class="sec" id="start"><div class="mono" style="color:var(--red)">Still climbing. Still on the KCRDC 20.</div><h2 class="h">Start Here</h2><p class="lede">Not ranked. Just the artists we'd hand you if you asked where to start. Everyone on these lists can still rank on the KCRDC 20.</p>
+<div class="lists">
+<div class="lc" style="border-color:var(--orange)"><h3>Catching Fire 5</h3><p>New to the scene and picking up speed. Catch them in a small room while you still can.</p>${ul(names('catching_fire_5'))}</div>
+<div class="lc" style="border-color:var(--red)"><h3>Women's Corner</h3><p>Women writing and playing some of the best music in the genre. Radio doesn't always give them the spins. We will.</p>${ul(names('womens_corner'))}</div>
+<div class="lc" style="border-color:var(--olive)"><h3>Get 'Em Before the Big Stage</h3><p>Catch them while they're still in small venues. They're on their way up.</p>${ul(names('before_the_big_stage'))}</div>
+<div class="lc" style="border-color:var(--black)"><h3>Abby's Picks</h3><p>Artists I can't shut up about right now. Just my picks. No boost, no ranking, just good music.</p>${ul(charts.abbys_picks||[])}</div></div></section>
+
+<section class="sec dark" id="made-it"><div class="mono" style="color:var(--orange)">Why they're not on the KCRDC 20</div><h2 class="h">Already made it</h2><p class="lede">The KCRDC 20 is for artists on the climb. These folks already got there, so they sit it out. Not a snub. A promotion.</p>
+<div class="lists two-up"><div class="lc" style="border-color:var(--cream)"><div class="mono">Famous now</div><h3>Known Headliners</h3><p>Big today. If somebody who only listens to the radio knows them, they're here. Go see them anyway.</p>${ul(names('established_headliners'))}</div>
+<div class="lc" style="border-color:var(--orange)"><div class="mono" style="color:var(--orange)">Here first</div><h3>OG Trustees</h3><p>The ones who built this scene from way back. Red Dirt doesn't exist without them, and everybody on our list owes them a beer.</p>${ul(names('og_trustees'))}</div></div></section>
+
+<section class="sec"><div class="mono" style="color:var(--red)">How it fits together</div><h2 class="h">Every artist lands somewhere</h2>
+<div class="scroll"><table class="tbl map"><thead><tr><th scope="col">List</th><th scope="col">Who's on it</th><th scope="col">On the KCRDC 20?</th><th scope="col">Radio chart (coming soon)</th></tr></thead><tbody>
+${mapRow('The KCRDC 20','Artists on the climb, ranked','This is it','If they get spins')}${mapRow('Catching Fire 5','New to the scene, picking up speed','Yes, can rank','If they get spins')}${mapRow("Women's Corner","Women making some of the genre's best music",'Yes, can rank','If they get spins')}${mapRow("Get 'Em Before the Big Stage",'On their way up','Yes, can rank','If they get spins')}${mapRow("Abby's Picks","Artists Abby can't stop playing",'Yes, can rank. No boost','If they get spins')}${mapRow('Known Headliners','Household names. Famous now.','No. Sits out','Yes',1)}${mapRow('OG Trustees','Built the scene. Here first.','No. Sits out','Yes',1)}
+</tbody></table></div></section>
+
+${rl.length?`<section class="sec" id="streaming"><div class="mono" style="color:var(--red)">Sorted smallest first</div><h2 class="h">Streaming</h2><p class="lede">Radio counts spins. YouTube counts views. Streaming shows who people actually put on when nobody's telling them what to play. Here's who's building a real audience before radio catches on.</p>
+<div class="scroll"><table class="tbl"><thead><tr><th scope="col">Artist</th><th scope="col">Spotify monthly listeners</th><th scope="col"><span class="vh">Scale</span></th></tr></thead><tbody>${rl.map(r=>`<tr><th scope="row">${esc(r.artist)}</th><td class="num">${fmtN(r.listeners)}</td><td class="barc"><span class="bar" style="width:${Math.max(3,Math.round(r.listeners/mx*100))}%"></span></td></tr>`).join('')}</tbody></table></div>
+<p class="small0">Spotify monthly listeners, checked ${esc(lDates)}.</p></section>`:''}
+
+${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="color:var(--orange)">Sorted smallest first. That's the point.</div><h2 class="h">Rising on YouTube</h2><p class="lede">Somebody you'll love is posting live videos to a few thousand people right now. We check every artist's channel every month so you can find them before the algorithm does.</p>
+<div class="yt">${ry.map(r=>`<div class="ytc"><h3>${esc(r.artist)}</h3><p class="mono">${fmtN(r.subscribers)} subscribers</p><p class="mono dim">${fmtN(r.views)} total views</p></div>`).join('')}</div>
+<p class="small0">Data from YouTube, checked ${esc(yDate)}.</p></section>`:''}
+
+<section class="sec"><div class="mono" style="color:var(--red)">Credit where it's due</div><h2 class="h">Who makes this possible</h2><p class="lede">Every number on this page comes from somebody else's hard work. We credit and link every one of them.</p>
+<div class="lists"><div class="lc" style="border-color:var(--black)"><h3>YouTube</h3><p>Channel subscribers and views, through the YouTube Data API.</p><div class="mono" style="color:var(--red)">Live</div></div>
+<div class="lc" style="border-color:var(--black)"><h3>The festivals</h3><p>Official lineups and posters, including the ones fans send in.</p><div class="mono" style="color:var(--red)">Live</div></div>
+<div class="lc" style="border-color:var(--black)"><h3>Media and social nods</h3><p><a href="https://countrycentral.com/cc50/">Country Central CC50</a> and the <a href="https://www.959theranch.com/">95.9 The Ranch</a> Top 12.</p><div class="mono" style="color:var(--red)">Live</div></div>
+<div class="lc" style="border-color:var(--olive)"><h3>Radio charts</h3><p>Weekly radio spins from chart services and stations.</p><div class="mono">Permission pending</div></div></div></section>
+
+<section class="sec" id="festivals"><div class="mono" style="color:var(--red)">Festivals on file</div><h2 class="h">The lineups we've counted</h2><p class="lede">${nFest} festivals. ${nLine} lineups. Newer lineups count more toward the KCRDC 20.</p>
+<div class="scroll"><table class="tbl fest"><thead><tr><th scope="col">Festival</th><th scope="col">Where</th><th scope="col">Years included</th></tr></thead><tbody>${festRows}</tbody></table></div>
+<p class="mono" style="margin-top:12px"><span class="star">&#9733;</span> Abby's picks</p>
+<div class="ask"><div><h3>Missing a poster? Send it.</h3><p>See a festival or a year that's not here? Send us the band poster and we'll add it. All the help is welcome, and appreciated.</p></div><a class="btn" href="${esc(L.instagram)}">DM us on Instagram</a></div></section>`;}
+write('charts/index.html',page({title:'The Charts',desc:'The KCRDC 20: the Red Dirt, Texas Country, Americana and Outlaw artists to get to know, ranked on festivals, listeners, YouTube and milestone venues.',p:'/charts/',body:chartsPage()}));
+
 /* ---------- pages ---------- */
 const next=events.slice(0,6);
 write('index.html',page({desc:'Kansas City Red Dirt Club: independent Red Dirt, Americana, outlaw country and roots shows, artist interviews and community.',p:'/',body:`
@@ -77,6 +160,7 @@ ${featured?`<a class="tile" href="/outlaws-and-overshares/${featured.slug}/">${f
 ${featured?`<section class="sec"><div class="feature"><div>${player(featured)}</div><div><div class="mono" style="color:var(--red)">Outlaws &amp; Overshares${featured.artist?' / '+esc(featured.artist):''}</div><h2 style="margin-top:10px">${esc(featured.title)}</h2>${featured.quote?'<div class="quote">&ldquo;'+esc(featured.quote)+'&rdquo;</div>':''}${featured.dek?'<p class="lede">'+esc(featured.dek)+'</p>':''}<div class="row"><a class="btn" href="/outlaws-and-overshares/${featured.slug}/">Read &amp; watch</a><a class="btn o" href="/outlaws-and-overshares/">All interviews</a></div></div></div></section>`:''}
 <section class="sec" data-shows><h2>The Gig Board</h2><p class="lede">Curated, not comprehensive. Independent country, Red Dirt, Americana and roots in and around Kansas City.</p>
 ${next.length?'<div class="board">'+next.map(showRow).join('')+'</div><div class="row"><a class="btn" href="/shows/">See every show</a></div>':'<div class="empty">Nothing on the calendar right now. Subscribe and new shows will find you.</div>'}</section>
+${K20&&K20.entries&&K20.entries.length?`<section class="sec"><div class="mono" style="color:var(--red)">The Charts / ${esc(K20.edition)}</div><h2>The KCRDC 20</h2><p class="lede">The artists to get to know. For now, they're climbing.</p><ol class="k20list">${k20Rows(K20.entries.slice(0,5))}</ol><div class="row"><a class="btn" href="/charts/">See all 20 and how we built it</a></div></section>`:''}
 <section class="sec">${subscribe()}</section>
 <section class="split"><div><h2>Your next favorite artist probably isn't on the radio.</h2><div class="links row">${social()}</div></div><div class="olive">${merch[0]?'<a href="'+esc(L.bonfire)+'"><img class="mi" src="'+esc(merch[0].image)+'" alt="'+esc(merch[0].alt)+'" loading="lazy"></a>':''}<h2>Good shirts. Better cause.</h2><p style="font-weight:600">${esc(site.merchLine)}</p><div class="row"><a class="btn" href="${esc(L.bonfire)}">Shop the merch table</a></div></div></section>`}));
 
@@ -108,6 +192,6 @@ write('backporch/index.html',page({title:'Backporch Sound Collective',desc:'Back
 <div class="row">${L.backporch?'<a class="btn o" style="color:var(--cream);border-color:var(--cream)" href="'+esc(L.backporch)+'">Visit Backporch</a>':''}${L.donate?'<a class="btn or" href="'+esc(L.donate)+'">Donate</a>':''}</div></section>`}));
 write('404.html',page({title:'Not found',desc:'Page not found.',p:'/404.html',body:`<section class="sec"><h1 style="font-size:clamp(44px,8vw,104px)">Wrong stage.</h1><p class="lede">That page isn't here.</p><div class="row"><a class="btn" href="/">Back to the front</a><a class="btn o" href="/shows/">Find a show</a></div></section>`}));
 
-const urls=['/','/shows/','/outlaws-and-overshares/','/community/','/merch/','/backporch/',...interviews.map(i=>`/outlaws-and-overshares/${i.slug}/`)];
+const urls=['/','/shows/','/charts/','/outlaws-and-overshares/','/community/','/merch/','/backporch/',...interviews.map(i=>`/outlaws-and-overshares/${i.slug}/`)];
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(u=>`<url><loc>${site.url}${u}</loc></url>`).join('')+'</urlset>');
 console.log(`Built ${urls.length+1} pages, ${events.length} upcoming shows, ${interviews.length} interviews.`);

@@ -21,5 +21,9 @@
   "youtube": {
     "channelId": "UCEKhSRrirGcXwqGX2wd_DZA",
     "playlistId": "PLEKyzkp07pxo"
+  },
+  "supabase": {
+    "url": "https://nrthpbziqhqtfdryndxw.supabase.co",
+    "key": "sb_publishable_Tj6tELfiUB2Dw1noH4TWIQ_83RoPgdO"
   }
 }

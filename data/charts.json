@@ -1,0 +1,493 @@
+{
+ "lists": {
+  "og_trustees": {
+   "name": "OG Trustees",
+   "artists": [
+    "Band of Heathens",
+    "Blackberry Smoke",
+    "Casey Donahew",
+    "Charlie Robison",
+    "Cody Canada and the Departed",
+    "Cross Canadian Ragweed",
+    "Hank Williams Jr.",
+    "Jack Ingram",
+    "Jason Boland & The Stragglers",
+    "Micky & the Motorcars",
+    "Pat Green",
+    "Radney Foster",
+    "Randy Rogers Band",
+    "Ray Wylie Hubbard",
+    "Reckless Kelly",
+    "Robert Earl Keen",
+    "Roger Creager",
+    "Stoney LaRue",
+    "Turnpike Troubadours",
+    "Uncle Lucius",
+    "Wade Bowen",
+    "William Clark Green"
+   ]
+  },
+  "womens_corner": {
+   "name": "Women's Corner",
+   "artists": [
+    "Bri Bagwell",
+    "Courtney Patton",
+    "Jamie Lin Wilson",
+    "Sunny Sweeney"
+   ]
+  },
+  "catching_fire_5": {
+   "name": "Catching Fire 5",
+   "artists": [
+    "Shelby Stone",
+    "Teague Brothers Band",
+    "The Creekers",
+    "Wade Forster"
+   ]
+  },
+  "before_the_big_stage": {
+   "name": "Get 'Em Before the Big Stage",
+   "artists": [
+    "49 Winchester",
+    "Kaitlin Butts",
+    "Paul Cauthen",
+    "Tanner Usrey"
+   ]
+  },
+  "established_headliners": {
+   "name": "Established Headliners",
+   "artists": [
+    "Charles Wesley Godwin",
+    "Charley Crockett",
+    "Cody Jinks",
+    "Cody Johnson",
+    "Ella Langley",
+    "Flatland Cavalry",
+    "Jason Isbell & the 400 Unit",
+    "Josh Abbott Band",
+    "Koe Wetzel",
+    "Lainey Wilson",
+    "Parker McCollum",
+    "Red Clay Strays",
+    "Ryan Bingham",
+    "Sierra Ferrell",
+    "Stephen Wilson Jr.",
+    "Sturgill Simpson",
+    "Treaty Oak Revival",
+    "Tyler Childers",
+    "Whiskey Myers",
+    "Wyatt Flores",
+    "Zach Bryan",
+    "Zach Top"
+   ]
+  }
+ },
+ "kcrdc20": {
+  "edition": "December 2026 (first edition, open for feedback)",
+  "entries": [
+   {
+    "lane": null,
+    "peak": 1,
+    "rank": 1,
+    "artist": "Kaitlin Butts",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 2,
+    "rank": 2,
+    "artist": "Shane Smith and the Saints",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 3,
+    "rank": 3,
+    "artist": "Tanner Usrey",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 4,
+    "rank": 4,
+    "artist": "Paul Cauthen",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 5,
+    "rank": 5,
+    "artist": "49 Winchester",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 6,
+    "rank": 6,
+    "artist": "Muscadine Bloodline",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 7,
+    "rank": 7,
+    "artist": "Brent Cobb",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 8,
+    "rank": 8,
+    "artist": "The Wilder Blue",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 9,
+    "rank": 9,
+    "artist": "Josh Meloy",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 10,
+    "rank": 10,
+    "artist": "Silverada",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 11,
+    "rank": 11,
+    "artist": "American Aquarium",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 12,
+    "rank": 12,
+    "artist": "The Creekers",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 13,
+    "rank": 13,
+    "artist": "Ole 60",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 14,
+    "rank": 14,
+    "artist": "Tyce Delk",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 15,
+    "rank": 15,
+    "artist": "The Droptines",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 16,
+    "rank": 16,
+    "artist": "Sunny Sweeney",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": "Gruntry and Shred Dirt",
+    "peak": 17,
+    "rank": 17,
+    "artist": "Them Dirty Roses",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 18,
+    "rank": 18,
+    "artist": "Lucero",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 19,
+    "rank": 19,
+    "artist": "Corb Lund",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   },
+   {
+    "lane": null,
+    "peak": 20,
+    "rank": 20,
+    "artist": "Kolby Cooper",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null,
+    "months_on_list": 1
+   }
+  ],
+  "edition_date": "2026-12-18"
+ },
+ "festivals": [
+  {
+   "city": "Pryor",
+   "name": "Born & Raised",
+   "state": "OK",
+   "years": "2020, 2022, 2023, 2024, 2025, 2026",
+   "lineups": 6
+  },
+  {
+   "city": "Challis",
+   "name": "Braun Brothers Reunion",
+   "state": "ID",
+   "years": "2024, 2025, 2026",
+   "lineups": 3
+  },
+  {
+   "city": "Gonzales",
+   "name": "Cattle Country",
+   "state": "TX",
+   "years": "2024, 2025, 2026, 2027",
+   "lineups": 4
+  },
+  {
+   "city": "Weston",
+   "name": "Caveman Music Festival",
+   "state": "CO",
+   "years": "2022, 2023, 2024, 2025, 2026",
+   "lineups": 5
+  },
+  {
+   "city": null,
+   "name": "Hwy 30",
+   "state": null,
+   "years": "2022, 2023, 2024",
+   "lineups": 3
+  },
+  {
+   "city": "Fort Worth",
+   "name": "Hwy 30 Texas Edition",
+   "state": "TX",
+   "years": "2023",
+   "lineups": 1
+  },
+  {
+   "city": "Pendleton",
+   "name": "Jackalope Jamboree",
+   "state": "OR",
+   "years": "2023, 2024, 2025, 2026, 2027",
+   "lineups": 5
+  },
+  {
+   "city": "Stephenville",
+   "name": "Larry Joe Taylor's Texas Music Festival",
+   "state": "TX",
+   "years": "2023, 2024, 2025, 2026",
+   "lineups": 4
+  },
+  {
+   "city": "Pineville",
+   "name": "Laurel Cove",
+   "state": "KY",
+   "years": "2023, 2024, 2025, 2026",
+   "lineups": 4
+  },
+  {
+   "city": "Tahlequah",
+   "name": "Medicine Stone / DiamondStone",
+   "state": "OK",
+   "years": "2017, 2018, 2019, 2021, 2022, 2023, 2025, 2026",
+   "lineups": 8
+  },
+  {
+   "city": null,
+   "name": "Mile 0 Fest",
+   "state": null,
+   "years": "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027",
+   "lineups": 10
+  },
+  {
+   "city": "Whitleyville",
+   "name": "North Springs",
+   "state": "TN",
+   "years": "2025, 2026",
+   "lineups": 2
+  },
+  {
+   "city": "Fort Smith",
+   "name": "Peacemaker",
+   "state": "AR",
+   "years": "2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026",
+   "lineups": 8
+  },
+  {
+   "city": "Lexington",
+   "name": "Railbird",
+   "state": "KY",
+   "years": "2023, 2024, 2025, 2026, 2027",
+   "lineups": 5
+  },
+  {
+   "city": "Tyler",
+   "name": "Red Dirt BBQ & Music Festival",
+   "state": "TX",
+   "years": "2023, 2024, 2025",
+   "lineups": 3
+  },
+  {
+   "city": "Steamboat Springs",
+   "name": "The MusicFest",
+   "state": "CO",
+   "years": "2024, 2025, 2026, 2027",
+   "lineups": 4
+  },
+  {
+   "city": "Georgetown",
+   "name": "Two Step Inn",
+   "state": "TX",
+   "years": "2023, 2024, 2025, 2026, 2027",
+   "lineups": 5
+  },
+  {
+   "city": "Madison",
+   "name": "Unbroken Circle",
+   "state": "IN",
+   "years": "2025, 2026",
+   "lineups": 2
+  },
+  {
+   "city": "Whitefish",
+   "name": "Under the Big Sky",
+   "state": "MT",
+   "years": "2024, 2025, 2026, 2027",
+   "lineups": 4
+  }
+ ],
+ "abbys_picks": [
+  "Jason Scott & The High Heat",
+  "Jeremy Pinnell",
+  "Red Shahan",
+  "Tanner Usrey",
+  "Taylor Hunnicutt",
+  "The Lowdown Drifters"
+ ],
+ "generated_at": "2026-12-19T00:01:43.298532+00:00",
+ "rising_youtube": [
+  {
+   "date": "2026-12-18",
+   "views": 90103,
+   "artist": "Shelby Stone",
+   "subscribers": 857
+  },
+  {
+   "date": "2026-12-18",
+   "views": 197122,
+   "artist": "Taylor Hunnicutt",
+   "subscribers": 1060
+  },
+  {
+   "date": "2026-12-18",
+   "views": 467047,
+   "artist": "Courtney Patton",
+   "subscribers": 4090
+  },
+  {
+   "date": "2026-12-18",
+   "views": 1429077,
+   "artist": "Bri Bagwell",
+   "subscribers": 4850
+  }
+ ],
+ "rising_listeners": [
+  {
+   "date": "2026-12-17",
+   "artist": "The Smokin' Oaks",
+   "listeners": 1382
+  },
+  {
+   "date": "2026-12-18",
+   "artist": "Midnight River Choir",
+   "listeners": 1755
+  },
+  {
+   "date": "2026-12-17",
+   "artist": "Cameron Allbright",
+   "listeners": 4324
+  },
+  {
+   "date": "2026-12-17",
+   "artist": "Shelby Stone",
+   "listeners": 4829
+  },
+  {
+   "date": "2026-12-17",
+   "artist": "Jamie Lin Wilson",
+   "listeners": 6894
+  },
+  {
+   "date": "2026-12-17",
+   "artist": "Bri Bagwell",
+   "listeners": 10848
+  }
+ ]
+}
