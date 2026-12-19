@@ -295,6 +295,7 @@
   {
    "city": "Pryor",
    "name": "Born & Raised",
+   "month": 9,
    "state": "OK",
    "years": "2020, 2022, 2023, 2024, 2025, 2026",
    "lineups": 6
@@ -302,6 +303,7 @@
   {
    "city": "Louisville",
    "name": "Bourbon & Beyond",
+   "month": 9,
    "state": "KY",
    "years": "2022, 2023, 2024, 2025, 2026",
    "lineups": 5
@@ -309,6 +311,7 @@
   {
    "city": "Challis",
    "name": "Braun Brothers Reunion",
+   "month": 8,
    "state": "ID",
    "years": "2024, 2025, 2026",
    "lineups": 3
@@ -316,6 +319,7 @@
   {
    "city": "Stillwater",
    "name": "Calf Fry",
+   "month": 4,
    "state": "OK",
    "years": "2022, 2023, 2024, 2025, 2026, 2027",
    "lineups": 6
@@ -323,6 +327,7 @@
   {
    "city": "Gonzales",
    "name": "Cattle Country",
+   "month": 4,
    "state": "TX",
    "years": "2024, 2025, 2026, 2027",
    "lineups": 4
@@ -330,6 +335,7 @@
   {
    "city": "Weston",
    "name": "Caveman Music Festival",
+   "month": 9,
    "state": "CO",
    "years": "2022, 2023, 2024, 2025, 2026",
    "lineups": 5
@@ -337,6 +343,7 @@
   {
    "city": null,
    "name": "Hwy 30",
+   "month": 6,
    "state": null,
    "years": "2022, 2023, 2024",
    "lineups": 3
@@ -344,6 +351,7 @@
   {
    "city": "Fort Worth",
    "name": "Hwy 30 Texas Edition",
+   "month": 10,
    "state": "TX",
    "years": "2023",
    "lineups": 1
@@ -351,6 +359,7 @@
   {
    "city": "Pendleton",
    "name": "Jackalope Jamboree",
+   "month": 6,
    "state": "OR",
    "years": "2022, 2023, 2024, 2025, 2026, 2027",
    "lineups": 6
@@ -358,6 +367,7 @@
   {
    "city": "Stephenville",
    "name": "Larry Joe Taylor's Texas Music Festival",
+   "month": 4,
    "state": "TX",
    "years": "2022, 2023, 2024, 2025, 2026",
    "lineups": 5
@@ -365,6 +375,7 @@
   {
    "city": "Pineville",
    "name": "Laurel Cove",
+   "month": 6,
    "state": "KY",
    "years": "2022, 2023, 2024, 2025, 2026",
    "lineups": 5
@@ -372,6 +383,7 @@
   {
    "city": "Tahlequah",
    "name": "Medicine Stone / DiamondStone",
+   "month": 9,
    "state": "OK",
    "years": "2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026",
    "lineups": 10
@@ -379,6 +391,7 @@
   {
    "city": null,
    "name": "Mile 0 Fest",
+   "month": 1,
    "state": null,
    "years": "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027",
    "lineups": 10
@@ -386,13 +399,23 @@
   {
    "city": "Whitleyville",
    "name": "North Springs",
+   "month": 10,
    "state": "TN",
    "years": "2025, 2026",
    "lineups": 2
   },
   {
+   "city": "Miami",
+   "name": "Outlaw Country Cruise",
+   "month": 2,
+   "state": "FL",
+   "years": "2019, 2022, 2023, 2024, 2025, 2026, 2027",
+   "lineups": 7
+  },
+  {
    "city": "Abilene",
    "name": "Outlaws & Legends",
+   "month": 3,
    "state": "TX",
    "years": "2022, 2023, 2024, 2025, 2026, 2027",
    "lineups": 6
@@ -400,6 +423,7 @@
   {
    "city": "Fort Smith",
    "name": "Peacemaker",
+   "month": 10,
    "state": "AR",
    "years": "2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026",
    "lineups": 8
@@ -407,6 +431,7 @@
   {
    "city": "Lexington",
    "name": "Railbird",
+   "month": 6,
    "state": "KY",
    "years": "2023, 2024, 2025, 2026, 2027",
    "lineups": 5
@@ -414,6 +439,7 @@
   {
    "city": "Tyler",
    "name": "Red Dirt BBQ & Music Festival",
+   "month": 5,
    "state": "TX",
    "years": "2023, 2024, 2025",
    "lineups": 3
@@ -421,13 +447,23 @@
   {
    "city": "Stanley",
    "name": "Saints Weekend in the Sawtooths",
+   "month": 7,
    "state": "ID",
    "years": "2025, 2026",
    "lineups": 2
   },
   {
+   "city": "St. Petersburg",
+   "name": "St. Pete Country Fest",
+   "month": 11,
+   "state": "FL",
+   "years": "2025, 2026, 2027",
+   "lineups": 3
+  },
+  {
    "city": "Steamboat Springs",
    "name": "The MusicFest",
+   "month": 1,
    "state": "CO",
    "years": "2022, 2023, 2024, 2025, 2026, 2027",
    "lineups": 6
@@ -435,6 +471,7 @@
   {
    "city": "Georgetown",
    "name": "Two Step Inn",
+   "month": 4,
    "state": "TX",
    "years": "2023, 2024, 2025, 2026, 2027",
    "lineups": 5
@@ -442,6 +479,7 @@
   {
    "city": "Madison",
    "name": "Unbroken Circle",
+   "month": 9,
    "state": "IN",
    "years": "2025, 2026",
    "lineups": 2
@@ -449,6 +487,7 @@
   {
    "city": "Whitefish",
    "name": "Under the Big Sky",
+   "month": 7,
    "state": "MT",
    "years": "2022, 2023, 2024, 2025, 2026, 2027",
    "lineups": 6
@@ -456,6 +495,7 @@
   {
    "city": "Chicago",
    "name": "Windy City Smokeout",
+   "month": 7,
    "state": "IL",
    "years": "2022, 2023, 2024, 2025, 2026, 2027",
    "lineups": 6
@@ -469,7 +509,7 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2026-12-19T03:56:38.684158+00:00",
+ "generated_at": "2026-12-19T04:42:10.946376+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",

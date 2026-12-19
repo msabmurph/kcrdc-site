@@ -90,8 +90,8 @@ function chartsPage(){
   const festRows=Object.keys(fest).sort((a,b)=>frank(a)-frank(b)||a.localeCompare(b)).map(k=>{const fs_=fest[k],main=fs_.find(f=>f.name===k)||fs_[0],extra=fs_.filter(f=>f!==main);
     const place=main.city?main.city+', '+main.state:(PLACES[k]||'');
     const years=main.years+(extra.length?', plus the '+extra.map(x=>x.years+' '+x.name.replace(k,'').trim()+(x.city?' ('+x.city+', '+x.state+')':'')).join(', '):'');
-    const star=STARRED.includes(k);
-    return`<tr${star?' class="fav"':''}><th scope="row">${star?'<span class="star" aria-label="Abby\'s pick">&#9733;</span> ':''}${esc(k)}${ENDED.includes(k)?' <span class="ended">No longer running</span>':''}</th><td>${esc(place)}</td><td>${esc(years)}</td></tr>`;}).join('');
+    const star=STARRED.includes(k),MON=['January','February','March','April','May','June','July','August','September','October','November','December'],when=main.month?MON[main.month-1]:'';
+    return`<tr${star?' class="fav"':''}><th scope="row">${star?'<span class="star" aria-label="Abby\'s pick">&#9733;</span> ':''}${esc(k)}${ENDED.includes(k)?' <span class="ended">No longer running</span>':''}</th><td>${esc(place)}</td><td>${esc(when)}</td><td>${esc(years)}</td></tr>`;}).join('');
   const nFest=Object.keys(fest).length,nLine=(charts.festivals||[]).reduce((s,f)=>s+f.lineups,0);
   const fw=charts.festival_workers||[],fwin=charts.festival_window||{},fmx=Math.max(1,...fw.map(r=>r.posters)),rl=charts.rising_listeners||[],ry=charts.rising_youtube||[],mx=Math.max(1,...rl.map(r=>r.listeners));
   const lDates=[...new Set(rl.map(r=>fmtD(r.date)))].join(' and '),yDate=ry[0]?fmtD(ry[0].date):'';
@@ -142,7 +142,7 @@ ${fw.length?`<section class="sec" id="circuit"><div class="mono" style="color:va
 <div class="scroll"><table class="tbl"><thead><tr><th scope="col">#</th><th scope="col">Artist</th><th scope="col">Festival posters</th><th scope="col">Different festivals</th><th scope="col"><span class="vh">Scale</span></th></tr></thead><tbody>${fw.map((r,i)=>`<tr><td class="num">${i+1}</td><th scope="row">${esc(r.artist)}${kcTag(r.artist)}</th><td class="num">${r.posters}</td><td class="num">${r.festivals}</td><td class="barc"><span class="bar" style="width:${Math.max(3,Math.round(r.posters/fmx*100))}%"></span></td></tr>`).join('')}</tbody></table></div>
 <p class="small0">Counted from the <a href="#festivals">festival lineups listed below</a>.</p></section>`:''}
 <section class="sec" id="festivals"><div class="mono" style="color:var(--red)">Festivals on file</div><h2 class="h">The lineups we've counted</h2><p class="lede">${nFest} festivals. ${nLine} lineups. Newer lineups count more toward the KCRDC 20.</p>
-<div class="scroll"><table class="tbl fest"><thead><tr><th scope="col">Festival</th><th scope="col">Where</th><th scope="col">Years included</th></tr></thead><tbody>${festRows}</tbody></table></div>
+<div class="scroll"><table class="tbl fest"><thead><tr><th scope="col">Festival</th><th scope="col">Where</th><th scope="col">When</th><th scope="col">Years included</th></tr></thead><tbody>${festRows}</tbody></table></div>
 <p class="mono" style="margin-top:12px"><span class="star">&#9733;</span> Abby's picks</p>
 <div class="ask"><div><h3>Missing a poster? Send it.</h3><p>See a festival or a year that's not here? Send us the band poster and we'll add it. All the help is welcome, and appreciated.</p></div><a class="btn" href="${esc(L.instagram)}">DM us on Instagram</a></div></section>
 
