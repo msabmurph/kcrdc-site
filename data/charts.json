@@ -452,6 +452,13 @@
    "state": "MT",
    "years": "2022, 2023, 2024, 2025, 2026, 2027",
    "lineups": 6
+  },
+  {
+   "city": "Chicago",
+   "name": "Windy City Smokeout",
+   "state": "IL",
+   "years": "2022, 2023, 2024, 2025, 2026, 2027",
+   "lineups": 6
   }
  ],
  "abbys_picks": [
@@ -462,7 +469,7 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2026-12-19T03:36:51.66159+00:00",
+ "generated_at": "2026-12-19T03:49:48.370442+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",
@@ -559,6 +566,13 @@
    "first_year": 2022
   },
   {
+   "artist": "Morgan Wade",
+   "posters": 11,
+   "festivals": 8,
+   "last_year": 2025,
+   "first_year": 2022
+  },
+  {
    "artist": "Slade Coulter",
    "posters": 11,
    "festivals": 6,
@@ -592,13 +606,6 @@
    "festivals": 3,
    "last_year": 2027,
    "first_year": 2022
-  },
-  {
-   "artist": "Pony Bradshaw",
-   "posters": 10,
-   "festivals": 10,
-   "last_year": 2027,
-   "first_year": 2023
   }
  ],
  "rising_listeners": [
