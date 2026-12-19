@@ -432,45 +432,58 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2026-12-19T00:31:33.940458+00:00",
+ "generated_at": "2026-12-19T00:42:04.069703+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",
-   "views": 90103,
-   "artist": "Shelby Stone",
-   "subscribers": 857
+   "views": 97661,
+   "artist": "Chloe Beth",
+   "subscribers": 329
   },
   {
    "date": "2026-12-18",
-   "views": 197122,
-   "artist": "Taylor Hunnicutt",
-   "subscribers": 1060
+   "views": 195324,
+   "artist": "Julianna Rankin",
+   "subscribers": 392
   },
   {
    "date": "2026-12-18",
-   "views": 961150,
-   "artist": "The Droptines",
-   "subscribers": 3020
+   "views": 96375,
+   "artist": "Jared Deck",
+   "subscribers": 520
   },
   {
    "date": "2026-12-18",
-   "views": 3882952,
-   "artist": "Red Shahan",
-   "subscribers": 5180
+   "views": 184210,
+   "artist": "Johnny Chops",
+   "subscribers": 609
   },
   {
    "date": "2026-12-18",
-   "views": 2205603,
-   "artist": "Jason Scott & The High Heat",
-   "subscribers": 6810
+   "views": 154949,
+   "artist": "Ronnie and The Redwoods",
+   "subscribers": 730
   },
   {
    "date": "2026-12-18",
-   "views": 1811905,
-   "artist": "The Wilder Blue",
-   "subscribers": 8300
+   "views": 279849,
+   "artist": "Dos Borrachos",
+   "subscribers": 751
+  },
+  {
+   "date": "2026-12-18",
+   "views": 133397,
+   "artist": "West Texas Exiles",
+   "subscribers": 838
+  },
+  {
+   "date": "2026-12-18",
+   "views": 295904,
+   "artist": "Emily Hollingshed",
+   "subscribers": 904
   }
  ],
+ "tracked_youtube": 123,
  "rising_listeners": [
   {
    "date": "2026-12-17",

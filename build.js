@@ -137,7 +137,7 @@ ${rl.length?`<section class="sec" id="streaming"><div class="mono" style="color:
 <div class="scroll"><table class="tbl"><thead><tr><th scope="col">Artist</th><th scope="col">Spotify monthly listeners</th><th scope="col"><span class="vh">Scale</span></th></tr></thead><tbody>${rl.map(r=>`<tr><th scope="row">${esc(r.artist)}</th><td class="num">${fmtN(r.listeners)}</td><td class="barc"><span class="bar" style="width:${Math.max(3,Math.round(r.listeners/mx*100))}%"></span></td></tr>`).join('')}</tbody></table></div>
 <p class="small0">Spotify monthly listeners, checked ${esc(lDates)}. Discounted data access courtesy of <a href="#songstats">Songstats</a>.</p></section>`:''}
 
-${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="color:var(--orange)">Sorted smallest first. That's the point.</div><h2 class="h">Rising on YouTube</h2><p class="lede">Somebody you'll love is posting live videos to a few thousand people right now. We check every artist's channel every month so you can find them before the algorithm does.</p>
+${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="color:var(--orange)">On our radar. Not on a list yet.</div><h2 class="h">Rising on YouTube</h2><p class="lede">These artists haven't made one of our lists yet, but we're watching. We check ${charts.tracked_youtube?fmtN(charts.tracked_youtube)+' ':''}artists' channels every month so you can find them before the algorithm does. Sorted smallest first. That's the point.</p>
 <div class="yt">${ry.map(r=>`<div class="ytc"><h3>${esc(r.artist)}</h3><p class="mono">${fmtN(r.subscribers)} subscribers</p><p class="mono dim">${fmtN(r.views)} total views</p></div>`).join('')}</div>
 <p class="small0">Data from YouTube, checked ${esc(yDate)}.</p></section>`:''}
 
@@ -155,7 +155,16 @@ ${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="col
 <section class="sec" id="festivals"><div class="mono" style="color:var(--red)">Festivals on file</div><h2 class="h">The lineups we've counted</h2><p class="lede">${nFest} festivals. ${nLine} lineups. Newer lineups count more toward the KCRDC 20.</p>
 <div class="scroll"><table class="tbl fest"><thead><tr><th scope="col">Festival</th><th scope="col">Where</th><th scope="col">Years included</th></tr></thead><tbody>${festRows}</tbody></table></div>
 <p class="mono" style="margin-top:12px"><span class="star">&#9733;</span> Abby's picks</p>
-<div class="ask"><div><h3>Missing a poster? Send it.</h3><p>See a festival or a year that's not here? Send us the band poster and we'll add it. All the help is welcome, and appreciated.</p></div><a class="btn" href="${esc(L.instagram)}">DM us on Instagram</a></div></section>`;}
+<div class="ask"><div><h3>Missing a poster? Send it.</h3><p>See a festival or a year that's not here? Send us the band poster and we'll add it. All the help is welcome, and appreciated.</p></div><a class="btn" href="${esc(L.instagram)}">DM us on Instagram</a></div></section>
+<section class="sec dark pl" id="playlist"><div class="mono" style="color:var(--orange)">Abby's playlist</div><h2 class="h">Red Dirt Morning Motivation</h2>
+<div class="prose"><p class="lede">This curated playlist isn't necessarily a top 20. It's music with momentum. Driving beats, instrumental jams, rhythmic energy and buildups. Music researchers call the amount of musical activity happening over time <i>event density</i>.</p>
+<p>There's a difference between emotionally uplifting music and physically energizing music.</p>
+<p>Introducing someone to new music is an art. DJing is an alchemy of grooves, and knowing your audience is just as important as knowing your music.</p>
+<p>If you're trying to get your friends hooked on Red Dirt while everyone's having beers and enjoying themselves&hellip; maybe save the emotionally devastating acoustic ballad for another night.</p>
+<p>Did you unconsciously tap your foot, nod your head or drum on your steering wheel?</p>
+<p class="h3 or">Yessssss. That's the shit we're after. LFG!</p>
+<p class="h3">Crack a beer. Crank it up. Spread the Dirt.</p></div>
+<div class="row"><a class="btn or" href="https://open.spotify.com/playlist/6ALfk41LyezcTCFpVJ1Gvc">&#127911; Listen on Spotify</a></div></section>`;}
 write('charts/index.html',page({title:'The Charts',desc:'The KCRDC 20: the Red Dirt, Texas Country, Americana, Outlaw and Honky Tonk artists to get to know, ranked on festivals, listeners, YouTube and milestone venues.',p:'/charts/',body:chartsPage()}));
 
 /* ---------- fan feedback ---------- */
