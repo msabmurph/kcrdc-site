@@ -137,7 +137,7 @@ ${rl.length?`<section class="sec" id="streaming"><div class="mono" style="color:
 <div class="scroll"><table class="tbl"><thead><tr><th scope="col">Artist</th><th scope="col">Spotify monthly listeners</th><th scope="col"><span class="vh">Scale</span></th></tr></thead><tbody>${rl.map(r=>`<tr><th scope="row">${esc(r.artist)}</th><td class="num">${fmtN(r.listeners)}</td><td class="barc"><span class="bar" style="width:${Math.max(3,Math.round(r.listeners/mx*100))}%"></span></td></tr>`).join('')}</tbody></table></div>
 <p class="small0">Spotify monthly listeners, checked ${esc(lDates)}. Discounted data access courtesy of <a href="#songstats">Songstats</a>.</p></section>`:''}
 
-${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="color:var(--orange)">On our radar. Not on a list yet.</div><h2 class="h">Rising on YouTube</h2><p class="lede">These artists haven't made one of our lists yet, but we're watching. We check ${charts.tracked_youtube?fmtN(charts.tracked_youtube)+' ':''}artists' channels every month so you can find them before the algorithm does. Sorted smallest first. That's the point.</p>
+${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="color:var(--orange)">On our radar. Not on a list yet.</div><h2 class="h">Rising on YouTube</h2><p class="lede">These artists haven't made one of our lists yet, but we're watching. Find them before the algorithm does. Sorted smallest first. That's the point.</p>
 <div class="yt">${ry.map(r=>`<div class="ytc"><h3>${esc(r.artist)}</h3><p class="mono">${fmtN(r.subscribers)} subscribers</p><p class="mono dim">${fmtN(r.views)} total views</p></div>`).join('')}</div>
 <p class="small0">Data from YouTube, checked ${esc(yDate)}.</p></section>`:''}
 
