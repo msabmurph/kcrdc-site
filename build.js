@@ -27,7 +27,7 @@ events.forEach(e=>write('ics/'+e.id+'.ics',ics(e)));
 
 const showRow=e=>{const when=e.allDay?'All day':dt(e.s,{hour:'numeric',minute:'2-digit'})+' CT';
   const q=(e.title+' '+e.location).toLowerCase();
-  return`<article class="show" data-start="${e.s}" data-end="${e.en}" data-q="${esc(q)}"><div class="d"><small>${dt(e.s,{weekday:'short'})}</small>${dt(e.s,{day:'numeric'})}<small>${dt(e.s,{month:'short'})}</small></div>
+  return`<article class="show" id="show-${e.id}" data-start="${e.s}" data-end="${e.en}" data-q="${esc(q)}"><div class="d"><small>${dt(e.s,{weekday:'short'})}</small>${dt(e.s,{day:'numeric'})}<small>${dt(e.s,{month:'short'})}</small></div>
 <div><h3>${esc(e.title)}</h3><div class="meta">${when}${e.location?' / <a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.location)+'">'+esc(e.location)+'</a>':''}</div>${e.description?'<p>'+esc(e.description.length>240?e.description.slice(0,237)+'...':e.description)+'</p>':''}</div>
 <div class="act">${e.url?'<a class="btn" href="'+esc(e.url)+'">Details &amp; tickets</a>':''}<a class="btn o" href="${esc(gcal(e))}" aria-label="Add ${esc(e.title)} to Google Calendar">+ Google</a><a class="btn o" href="/ics/${e.id}.ics" aria-label="Download ${esc(e.title)} for Apple Calendar">+ Apple</a></div></article>`;};
 
@@ -79,7 +79,9 @@ const STARRED=['Peacemaker','Medicine Stone / DiamondStone','Born & Raised','Mil
 const PLACES={'Mile 0 Fest':'Key West, FL'};
 const ul=a=>'<ul class="plain">'+a.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ul>';
 const move=e=>e.is_new?'<span class="mv new">New</span>':(e.movement==null?'<span class="mv">First edition</span>':e.movement>0?'<span class="mv up">Up '+e.movement+'</span>':e.movement<0?'<span class="mv dn">Down '+Math.abs(e.movement)+'</span>':'<span class="mv">Holding</span>');
-const k20Rows=(list)=>list.map(e=>`<li class="k20"><span class="rk">${e.rank}</span><span class="nm"><b>${esc(e.artist)}</b>${e.lane?'<span class="lane">'+esc(e.lane)+'</span>':''}</span>${move(e)}</li>`).join('');
+const kcShow=a=>{const re=new RegExp('(^|[^a-z0-9])'+a.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^a-z0-9]|$)');return events.find(e=>re.test(e.title.toLowerCase()));};
+const kcTag=a=>{const e=kcShow(a);return e?`<a class="kcplay" href="/shows/#show-${e.id}" data-end="${e.en}">Playing KC &middot; ${dt(e.s,{month:'short',day:'numeric'})}</a>`:'';};
+const k20Rows=(list)=>list.map(e=>`<li class="k20"><span class="rk">${e.rank}</span><span class="nm"><b>${esc(e.artist)}</b>${kcTag(e.artist)}</span>${move(e)}</li>`).join('');
 function chartsPage(){
   if(!K20||!K20.entries||!K20.entries.length)return`<section class="sec"><div class="mono" style="color:var(--red)">The Charts</div><h1 class="big">The KCRDC 20</h1><div class="empty">The first edition is on its way. Check back soon.</div></section>`;
   const fest=(charts.festivals||[]).reduce((m,f)=>{const key=f.name.startsWith('Hwy 30')?'Hwy 30':f.name;(m[key]=m[key]||[]).push(f);return m;},{});
@@ -95,7 +97,7 @@ function chartsPage(){
   const mapRow=(n,w,on,air,off)=>`<tr${off?' class="off"':''}><th scope="row">${n}</th><td>${w}</td><td class="${off?'no':'yes'}">${on}</td><td>${air}</td></tr>`;
   return`
 <section class="sec chart-mast"><div class="mono">kcrdc.com/charts / ${esc(K20.edition)}</div><h1 class="big">The Charts</h1><p class="lede">What Red Dirt is playing, who's climbing, and who you need to hear before everybody else does.</p>
-<p class="genres"><b>What belongs here:</b> Red Dirt, Texas Country, Americana, Outlaw, Honky Tonk, and the southern rock crowd we call Gruntry and Shred Dirt. Anything but pop country.</p>
+<div class="genres"><b>What belongs here</b><ul class="gchips"><li>Red Dirt</li><li>Texas Country</li><li>Americana</li><li>Outlaw</li><li>Honky Tonk</li><li>Gruntry and Shred Dirt</li><li class="no"><s>Pop country</s></li></ul><p>Anything but pop country.</p></div>
 <nav class="jump" aria-label="On this page"><a href="#k20">The KCRDC 20</a><a href="#how">How we built it</a><a href="#start">Start here</a><a href="#made-it">Already made it</a><a href="#streaming">Streaming</a><a href="#youtube">YouTube</a><a href="#festivals">Festivals</a></nav></section>
 
 <section class="sec" id="k20"><div class="two"><div><div class="mono" style="color:var(--red)">${esc(fmtD(K20.edition_date))}</div><h2 class="h">The KCRDC 20</h2>
@@ -173,7 +175,7 @@ write('charts/index.html',page({title:'The Charts',desc:'The KCRDC 20: the Red D
 const FB_API=site.supabase&&site.supabase.url?site.supabase.url+'/functions/v1/kcrdc-feedback':'';
 write('charts/feedback/index.html',page({title:'Make the case',desc:'Vote KCRDC 20 artists up or down, or tell us who we are missing. One vote per artist, per email.',p:'/charts/feedback/',body:`
 <section class="sec chart-mast"><div class="mono">The Charts / Fan feedback</div><h1 class="big">Make the case.</h1><p class="lede">Somebody deserves to climb. Somebody's riding too high. Somebody's missing entirely. Tell us who.</p></section>
-<div class="fblane"><span>Red Dirt</span><span>Texas Country</span><span>Americana</span><span>Outlaw</span><span>Honky Tonk</span><span>Appalachian</span><span>Southern roots rock</span><span><s>Pop country</s></span></div>
+<div class="fblane"><span>Red Dirt</span><span>Texas Country</span><span>Americana</span><span>Outlaw</span><span>Honky Tonk</span><span>Appalachian</span><span>Southern roots rock</span><span>Gruntry and Shred Dirt</span><span><s>Pop country</s></span></div>
 <div data-feedback data-api="${esc(FB_API)}" data-extra="${esc(JSON.stringify({kh:names('established_headliners'),og:names('og_trustees')}))}">
 <section class="sec"><div class="fbgrid">
 <div>
@@ -199,7 +201,7 @@ write('charts/feedback/index.html',page({title:'Make the case',desc:'Vote KCRDC 
 <div class="prose fbwhy"><h2 class="h">So what is Red Dirt, anyway?</h2>
 <p>Honest answer: nobody really knows. There's no rulebook, no committee, no official stamp. Ask ten people and you'll get eleven answers and at least one argument in a parking lot.</p>
 <p>So here's where we draw our line.</p>
-<h3>In the lane</h3><p>Red Dirt. Texas Country. Americana. Outlaw. Honky Tonk. Appalachian. Southern rock with real roots in it. The sound has to come from the roots. That matters more than the label.</p>
+<h3>In the lane</h3><p>Red Dirt. Texas Country. Americana. Outlaw. Honky Tonk. Appalachian. Southern rock with real roots in it, the stuff we call Gruntry and Shred Dirt. The sound has to come from the roots. That matters more than the label.</p>
 <h3>Not in the lane</h3><p>Pop country. A pop song in a cowboy hat is still a pop song.</p><p>Mainstream, too. They get plenty of love from people who don't know better music exists. Do we love Lainey Wilson and Chris Stapleton? Sure. But they're known all over the world, and corporate labels and the Nashville machine already butter their bread.</p>
 <h3>Why you can't vote on some big names</h3><p>The KCRDC 20 is for artists who aren't already all over the radio. Known Headliners and the OGs who built this scene are in the dropdown so you can see they count. They have their own lists on <a href="/charts/#made-it">The Charts</a>, so they don't take a seat from the next ones coming up.</p>
 <p class="fbpull">Most important: we want the bands that aren't on the radio every hour to get some love.</p>

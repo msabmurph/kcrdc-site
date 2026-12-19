@@ -15,3 +15,4 @@ $('[data-filter]').forEach(b=>b.addEventListener('click',()=>{st.f=b.dataset.fil
 const q=document.querySelector('[data-search]');if(q)q.addEventListener('input',()=>{st.q=q.value.trim().toLowerCase();apply();});
 apply();
 })();
+document.querySelectorAll('.kcplay[data-end]').forEach(function(el){if(+el.dataset.end<Date.now())el.remove();});

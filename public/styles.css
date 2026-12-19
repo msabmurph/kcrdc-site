@@ -114,3 +114,13 @@ a.ytc{text-decoration:none;color:inherit;display:flex;flex-direction:column}a.yt
 .fbform optgroup{font:600 12px var(--m);text-transform:uppercase;letter-spacing:.06em;color:var(--red)}.fbform optgroup option{font:500 16px var(--b);text-transform:none;letter-spacing:0;color:var(--black)}
 .fbnote{border-left:6px solid var(--orange);background:var(--cream);padding:10px 12px;font-weight:600;font-size:16px;margin:10px 0 0}
 .fest .ended{font:600 11px var(--m);text-transform:uppercase;letter-spacing:.06em;color:var(--red);margin-left:6px}
+.kcplay{display:inline-block;vertical-align:middle;margin-left:14px;background:var(--orange);color:var(--black);font:700 13px/1 var(--m);letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border:2px solid var(--black);text-decoration:none;white-space:nowrap}
+.kcplay:hover{background:var(--black);color:var(--cream)}
+.genres{border-left:0;padding-left:0}
+.genres>b{display:block;font:700 12px var(--m);text-transform:uppercase;letter-spacing:.12em;color:var(--orange);margin-bottom:10px}
+.gchips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.gchips li{border:2px solid currentColor;padding:7px 12px;font:700 13px/1 var(--m);text-transform:uppercase;letter-spacing:.06em}
+.gchips li.no{opacity:.6}.gchips s{text-decoration-thickness:3px}
+.genres p{margin:12px 0 0;font-weight:700}
+@media(max-width:600px){.kcplay{margin:8px 0 0;display:inline-block}}
+.k20 .nm{min-width:0}@media(max-width:600px){.kcplay{font-size:11px;padding:6px 8px;letter-spacing:.04em;max-width:100%}}
