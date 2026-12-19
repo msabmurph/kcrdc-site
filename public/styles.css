@@ -111,3 +111,5 @@ footer.foot p{margin:0;font-weight:600;font-size:20px;max-width:620px}footer.foo
 @media(max-width:800px){.pl-grid{grid-template-columns:1fr;gap:24px}.pl-cover{grid-column:1;grid-row:1;max-width:320px}.pl-grid .prose{grid-row:2}}
 a.ytc{text-decoration:none;color:inherit;display:flex;flex-direction:column}a.ytc .go{margin-top:auto;padding-top:14px;color:var(--orange)}a.ytc:hover{background:var(--orange);color:var(--black);border-color:var(--orange)}a.ytc:hover .go,a.ytc:hover .dim{color:var(--black)}
 .partner{border:3px solid var(--black);background:var(--cream);padding:22px;margin:26px 0;max-width:640px}.partner h3{font-size:clamp(28px,4vw,44px);margin:8px 0 10px}.partner p{margin:0;font-weight:600}
+.fbform optgroup{font:600 12px var(--m);text-transform:uppercase;letter-spacing:.06em;color:var(--red)}.fbform optgroup option{font:500 16px var(--b);text-transform:none;letter-spacing:0;color:var(--black)}
+.fbnote{border-left:6px solid var(--orange);background:var(--cream);padding:10px 12px;font-weight:600;font-size:16px;margin:10px 0 0}

@@ -7,6 +7,9 @@ const API=root.dataset.api;
 const $=s=>root.querySelector(s);
 const sortKey=n=>n.toLowerCase().replace(/^the\s+/,'');
 let artists=[],byId={};
+let extra={kh:[],og:[]};try{extra=JSON.parse(root.dataset.extra||'{}');}catch(_){}
+const GROUPS=[['pool','In the running for the KCRDC 20'],['kh','Known Headliners (not ranked)'],['og','OG Trustees (not ranked)']];
+const NOTE={kh:n=>`${n} is one of our Known Headliners. Red Dirt through and through, just already famous, so they don't rank on the KCRDC 20.`,og:n=>`${n} is an OG Trustee. They built this scene, so they sit out the KCRDC 20. Find them on The Charts.`};
 
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -14,9 +17,15 @@ function renderList(){
   const q=$('#fb-find').value.trim().toLowerCase(),sel=$('#fb-artist'),keep=sel.value;
   const list=q?artists.filter(a=>a.name.toLowerCase().includes(q)):artists;
   sel.textContent='';
-  for(const a of list){const o=document.createElement('option');o.value=a.id;o.textContent=a.name;sel.appendChild(o);}
+  for(const[g,label]of GROUPS){const items=list.filter(a=>a.group===g);if(!items.length)continue;
+    const og=document.createElement('optgroup');og.label=label;
+    for(const a of items){const o=document.createElement('option');o.value=a.id;o.textContent=a.name;og.appendChild(o);}
+    sel.appendChild(og);}
   if(keep&&list.some(a=>String(a.id)===keep))sel.value=keep;
-  $('#fb-count').textContent=list.length?`${list.length} of ${artists.length} artists`:`Nobody by that name. Pick "Someone's missing" and add them.`;
+  const n=list.filter(a=>a.group==='pool').length;
+  const k=list.length-n;
+  $('#fb-count').textContent=list.length?(n?`${n} in the running${k?`, plus ${k} Known Headliners and OGs`:''}`:`${k} Known Headliners and OGs. Nobody in the running by that name.`):`Nobody by that name. Pick "Someone's missing" and add them.`;
+  showNote();
 }
 
 function renderBoard(d){
@@ -34,8 +43,11 @@ async function load(){
   try{
     const r=await fetch(API,{headers:{accept:'application/json'}});if(!r.ok)throw 0;
     const d=await r.json();
-    artists=(d.artists||[]).map(a=>({id:a.id,name:a.name})).sort((a,b)=>sortKey(a.name).localeCompare(sortKey(b.name)));
-    byId=Object.fromEntries(artists.map(a=>[a.id,a.name]));
+    const pool=(d.artists||[]).map(a=>({id:String(a.id),name:a.name,group:'pool'}));
+    byId=Object.fromEntries(pool.map(a=>[a.id,a.name]));
+    const seen=new Set(pool.map(a=>a.name.toLowerCase()));
+    const more=[];for(const g of['kh','og'])(extra[g]||[]).forEach((nm,i)=>{if(!seen.has(nm.toLowerCase())){seen.add(nm.toLowerCase());more.push({id:g+'-'+i,name:nm,group:g});}});
+    artists=[...pool,...more].sort((a,b)=>sortKey(a.name).localeCompare(sortKey(b.name)));
     renderList();renderBoard(d);
   }catch(e){
     $('#fb-count').textContent='Couldn\'t load the list right now. Refresh in a minute.';
@@ -43,6 +55,9 @@ async function load(){
   }
 }
 
+const picked=()=>artists.find(a=>a.id===$('#fb-artist').value);
+function showNote(){const a=picked(),el=$('#fb-note');if(a&&a.group!=='pool'){el.textContent=NOTE[a.group](a.name);el.hidden=false;}else{el.hidden=true;el.textContent='';}}
+$('#fb-artist').addEventListener('change',showNote);
 const move=()=>root.querySelector('input[name=fb-move]:checked').value;
 function setMove(){const m=move();$('#fb-pick').hidden=m==='missing';$('#fb-new').hidden=m!=='missing';$('#fb-err').textContent='';}
 root.querySelectorAll('input[name=fb-move]').forEach(r=>r.addEventListener('change',setMove));
@@ -58,8 +73,10 @@ $('#fb-form').addEventListener('submit',async e=>{
     if(n.length<2){err.textContent='Tell us who we\'re missing.';$('#fb-name').focus();return;}
     body.suggestion=n;
   }else{
-    if(!$('#fb-artist').value){err.textContent='Pick an artist from the list.';$('#fb-find').focus();return;}
-    body.artist_id=Number($('#fb-artist').value);body.vote=m==='up'?1:-1;
+    const a=picked();
+    if(!a){err.textContent='Pick an artist from the list.';$('#fb-find').focus();return;}
+    if(a.group!=='pool'){err.textContent=`${a.name} doesn't rank on the KCRDC 20, so there's nothing to vote on. Pick someone in the running.`;return;}
+    body.artist_id=Number(a.id);body.vote=m==='up'?1:-1;
   }
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){err.textContent='Add a real email so we can keep it to one vote per artist.';$('#fb-email').focus();return;}
   btn.disabled=true;btn.textContent='Sending...';

@@ -173,7 +173,7 @@ const FB_API=site.supabase&&site.supabase.url?site.supabase.url+'/functions/v1/k
 write('charts/feedback/index.html',page({title:'Make the case',desc:'Vote KCRDC 20 artists up or down, or tell us who we are missing. One vote per artist, per email.',p:'/charts/feedback/',body:`
 <section class="sec chart-mast"><div class="mono">The Charts / Fan feedback</div><h1 class="big">Make the case.</h1><p class="lede">Somebody deserves to climb. Somebody's riding too high. Somebody's missing entirely. Tell us who.</p></section>
 <div class="fblane"><span>Red Dirt</span><span>Texas Country</span><span>Americana</span><span>Outlaw</span><span>Honky Tonk</span><span>Appalachian</span><span>Southern roots rock</span><span><s>Pop country</s></span></div>
-<div data-feedback data-api="${esc(FB_API)}">
+<div data-feedback data-api="${esc(FB_API)}" data-extra="${esc(JSON.stringify({kh:names('established_headliners'),og:names('og_trustees')}))}">
 <section class="sec"><div class="fbgrid">
 <div>
 <form id="fb-form" class="fbform" novalidate>
@@ -182,9 +182,9 @@ write('charts/feedback/index.html',page({title:'Make the case',desc:'Vote KCRDC 
 <input type="radio" name="fb-move" id="fb-down" value="down"><label for="fb-down"><b>&#8595;</b> Move them down</label>
 <input type="radio" name="fb-move" id="fb-missing" value="missing"><label for="fb-missing"><b>+</b> Someone's missing</label>
 </div></fieldset>
-<fieldset id="fb-pick"><label class="fblb" for="fb-find">Pick the artist</label><p class="fbhint">Every artist in the running for the KCRDC 20. Type to narrow it down.</p>
+<fieldset id="fb-pick"><label class="fblb" for="fb-find">Pick the artist</label><p class="fbhint">Every artist on our lists. Type to narrow it down. Known Headliners and OGs are in here too, labeled. They're Red Dirt through and through, they just don't rank on the KCRDC 20.</p>
 <input type="search" id="fb-find" placeholder="Start typing a name" autocomplete="off">
-<select id="fb-artist" size="8" aria-label="Artists in the running"></select><p class="fbhint" id="fb-count" aria-live="polite">Loading the list...</p></fieldset>
+<select id="fb-artist" size="8" aria-label="Artists" aria-describedby="fb-note"></select><p class="fbhint" id="fb-count" aria-live="polite">Loading the list...</p><p class="fbnote" id="fb-note" aria-live="polite" hidden></p></fieldset>
 <fieldset id="fb-new" hidden><label class="fblb" for="fb-name">Who are we missing?</label><p class="fbhint">Not in the dropdown? Good. That's what this is for. Just the artist or band name.</p>
 <input type="text" id="fb-name" maxlength="80" placeholder="Artist or band name"></fieldset>
 <fieldset><label class="fblb" for="fb-email">Your email</label><p class="fbhint"><b>One vote per artist, per email.</b> Got opinions on more than one? Send another. Your email gets scrambled before it's saved, so we never see it and we can't email you.</p>
@@ -199,8 +199,8 @@ write('charts/feedback/index.html',page({title:'Make the case',desc:'Vote KCRDC 
 <p>Honest answer: nobody really knows. There's no rulebook, no committee, no official stamp. Ask ten people and you'll get eleven answers and at least one argument in a parking lot.</p>
 <p>So here's where we draw our line.</p>
 <h3>In the lane</h3><p>Red Dirt. Texas Country. Americana. Outlaw. Honky Tonk. Appalachian. Southern rock with real roots in it. The sound has to come from the roots. That matters more than the label.</p>
-<h3>Not in the lane</h3><p>Pop country. A pop song in a cowboy hat is still a pop song.</p>
-<h3>Why some big names aren't in the dropdown</h3><p>The KCRDC 20 is for artists who aren't already all over the radio. Known Headliners and the OGs who built this scene have their own lists on <a href="/charts/#made-it">The Charts</a>, so they don't take a seat from the next ones coming up.</p>
+<h3>Not in the lane</h3><p>Pop country. A pop song in a cowboy hat is still a pop song.</p><p>Mainstream, too. They get plenty of love from people who don't know better music exists. Do we love Lainey Wilson and Chris Stapleton? Sure. But they're known all over the world, and the CMAs already butter their bread.</p>
+<h3>Why you can't vote on some big names</h3><p>The KCRDC 20 is for artists who aren't already all over the radio. Known Headliners and the OGs who built this scene are in the dropdown so you can see they count. They have their own lists on <a href="/charts/#made-it">The Charts</a>, so they don't take a seat from the next ones coming up.</p>
 <p class="fbpull">Most important: we want the bands that aren't on the radio every hour to get some love.</p>
 <h3>How your vote counts</h3><p>It doesn't move the chart on its own. It tells us where to look. A good case gets our attention. Complaining about it won't.</p></div>
 </div></section>
