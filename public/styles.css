@@ -124,3 +124,6 @@ a.ytc{text-decoration:none;color:inherit;display:flex;flex-direction:column}a.yt
 .genres p{margin:12px 0 0;font-weight:700}
 @media(max-width:600px){.kcplay{margin:8px 0 0;display:inline-block}}
 .k20 .nm{min-width:0}@media(max-width:600px){.kcplay{font-size:11px;padding:6px 8px;letter-spacing:.04em;max-width:100%}}
+.t50link{display:inline-block;margin-top:18px;font:700 14px var(--m);text-transform:uppercase;letter-spacing:.08em;color:var(--black);text-decoration:none;border-bottom:3px solid var(--orange);padding-bottom:4px}
+.t50link:hover{color:var(--orange)}
+.t50{max-width:900px}.t50 .k20list{margin:18px 0 40px}.t50h{margin-top:20px;color:var(--orange)}

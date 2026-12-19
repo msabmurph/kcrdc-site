@@ -81,6 +81,7 @@ const ul=a=>'<ul class="plain">'+a.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ul>
 const move=e=>e.is_new?'<span class="mv new">New</span>':(e.movement==null?'<span class="mv">First edition</span>':e.movement>0?'<span class="mv up">Up '+e.movement+'</span>':e.movement<0?'<span class="mv dn">Down '+Math.abs(e.movement)+'</span>':'<span class="mv">Holding</span>');
 const kcShow=a=>{const re=new RegExp('(^|[^a-z0-9])'+a.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^a-z0-9]|$)');return events.find(e=>re.test(e.title.toLowerCase()));};
 const kcTag=a=>{const e=kcShow(a);return e?`<a class="kcplay" href="/shows/#show-${e.id}" data-end="${e.en}">Playing KC &middot; ${dt(e.s,{month:'short',day:'numeric'})}</a>`:'';};
+const T50=(charts.top50&&charts.top50.entries)||[];
 const k20Rows=(list)=>list.map(e=>`<li class="k20"><span class="rk">${e.rank}</span><span class="nm"><b>${esc(e.artist)}</b>${kcTag(e.artist)}</span>${move(e)}</li>`).join('');
 function chartsPage(){
   if(!K20||!K20.entries||!K20.entries.length)return`<section class="sec"><div class="mono" style="color:var(--red)">The Charts</div><h1 class="big">The KCRDC 20</h1><div class="empty">The first edition is on its way. Check back soon.</div></section>`;
@@ -104,7 +105,7 @@ function chartsPage(){
 <p class="lede">The artists to get to know. Some are on their way to being known all over the world. For now, they're climbing.</p>
 <p>Household-name headliners and the OGs who built this scene sit this one out. <a href="#made-it">Here's why.</a></p>
 <p class="small0">This is our first edition and it's open for feedback. Think somebody should climb, drop, or be on here at all?</p><div class="row"><a class="btn or" href="/charts/feedback/">Make the case</a></div></div>
-<ol class="k20list">${k20Rows(K20.entries)}</ol></div></section>
+<div><ol class="k20list">${k20Rows(K20.entries)}</ol>${T50.length>20?'<a class="t50link" href="/charts/top-50/">See the expanded Top 50 &rarr;</a>':''}</div></div></section>
 
 <section class="sec dark" id="how"><div class="two"><div><div class="mono" style="color:var(--orange)">The logic</div><h2 class="h">How we built this list</h2><p class="h3 or">Need a new band? These are rising.</p></div>
 <div class="prose"><p>The KCRDC 20 answers one question: <b>who should I be listening to?</b></p>
@@ -169,6 +170,13 @@ ${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="col
 <p class="h3 or">Yessssss. That's the shit we're after. LFG!</p>
 <p class="h3">Crack a beer. Crank it up. Spread the Dirt.</p></div></div>
 <div class="row"><a class="btn or" href="https://open.spotify.com/playlist/6ALfk41LyezcTCFpVJ1Gvc">&#127911; Listen on Spotify</a></div></section>`;}
+write('charts/top-50/index.html',page({title:'The Expanded Top 50',desc:'The KCRDC 20 plus the next 30: Red Dirt, Texas Country, Americana, Outlaw and Honky Tonk artists close to the top 20.',p:'/charts/top-50/',og:site.url+'/img/og-kcrdc-top-20.png',ogSize:[1200,630],ogTitle:'KCRDC Expanded Top 50',body:`
+<section class="sec chart-mast"><div class="mono"><a href="/charts/" style="color:inherit">KCRDC.com/charts</a> / ${esc(K20?K20.edition:'')}</div><h1 class="big">The Top 50</h1>
+<p class="lede">The KCRDC 20, plus the next 30. These artists are close. Same math, same rules. They just fell outside the top 20 this time.</p></section>
+<section class="sec"><div class="t50">
+<h2 class="h">The KCRDC 20</h2><ol class="k20list">${k20Rows(T50.filter(e=>e.rank<=20))}</ol>
+<h2 class="h t50h">Just outside the 20</h2><ol class="k20list" start="21">${k20Rows(T50.filter(e=>e.rank>20))}</ol>
+<div class="row"><a class="btn" href="/charts/#how">How we built it</a><a class="btn or" href="/charts/feedback/">Make the case</a></div></div></section>`}));
 write('charts/index.html',page({title:'The Charts',desc:'The KCRDC 20: the Red Dirt, Texas Country, Americana, Outlaw and Honky Tonk artists to get to know, ranked on festivals, listeners, YouTube and milestone venues.',p:'/charts/',og:site.url+'/img/og-kcrdc-top-20.png',ogSize:[1200,630],ogTitle:'KCRDC Top 20',body:chartsPage()}));
 
 /* ---------- fan feedback ---------- */
@@ -263,6 +271,6 @@ write('backporch/index.html',page({title:'Backporch Sound Collective',desc:'Back
 ${L.donate?'<div class="row"><a class="btn" href="'+esc(L.donate)+'">Donate, pick your swag</a></div>':''}</section>`}));
 write('404.html',page({title:'Not found',desc:'Page not found.',p:'/404.html',body:`<section class="sec"><h1 style="font-size:clamp(44px,8vw,104px)">Wrong stage.</h1><p class="lede">That page isn't here.</p><div class="row"><a class="btn" href="/">Back to the front</a><a class="btn o" href="/shows/">Find a show</a></div></section>`}));
 
-const urls=['/','/shows/','/charts/','/charts/feedback/','/outlaws-and-overshares/','/community/','/merch/','/backporch/',...interviews.map(i=>`/outlaws-and-overshares/${i.slug}/`)];
+const urls=['/','/shows/','/charts/','/charts/top-50/','/charts/feedback/','/outlaws-and-overshares/','/community/','/merch/','/backporch/',...interviews.map(i=>`/outlaws-and-overshares/${i.slug}/`)];
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(u=>`<url><loc>${site.url}${u}</loc></url>`).join('')+'</urlset>');
 console.log(`Built ${urls.length+1} pages, ${events.length} upcoming shows, ${interviews.length} interviews.`);
