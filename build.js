@@ -55,9 +55,9 @@ const player=i=>i.yt?`<button class="thumb" data-yt="${i.yt}" data-title="${esc(
 let merch=[];try{merch=JSON.parse(fs.readFileSync(path.join(ROOT,'content/merch.json'),'utf8'));}catch{}
 /* ---------- layout ---------- */
 const nav=[['/shows/','Find a Show'],['/charts/','The Charts'],['/outlaws-and-overshares/','Outlaws & Overshares'],['/community/','Community'],['/merch/','The Merch Table'],['/backporch/','Backporch']];
-function page({title,desc,p,body,ld,og}){const url=site.url+p,t=title?title+' | KCRDC':'KCRDC | Kansas City Red Dirt Club';
+function page({title,desc,p,body,ld,og,ogTitle,ogSize}){const url=site.url+p,t=title?title+' | KCRDC':'KCRDC | Kansas City Red Dirt Club';
   return`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t)}</title>
-<meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:site_name" content="Kansas City Red Dirt Club"><meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${esc(og||site.url+'/logo.png')}"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:site_name" content="Kansas City Red Dirt Club"><meta property="og:title" content="${esc(ogTitle||t)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${esc(og||site.url+'/logo.png')}">${ogSize?`<meta property="og:image:width" content="${ogSize[0]}"><meta property="og:image:height" content="${ogSize[1]}"><meta property="og:image:alt" content="${esc(ogTitle||t)}"><meta name="twitter:image" content="${esc(og)}">`:''}<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Archivo+Black&family=IBM+Plex+Mono:wght@500;600&family=Reenie+Beanie&display=swap"><link rel="stylesheet" href="/styles.css?v=${CSSV}">${ld?'<script type="application/ld+json">'+JSON.stringify(ld)+'</script>':''}</head><body>
 <a class="skip" href="#main">Skip to content</a><header class="top"><a class="brand" href="/"><img src="/logo.png" alt="KCRDC, Kansas City Red Dirt Club" width="54" height="52"></a>
 <nav aria-label="Main">${nav.map(([h,n])=>`<a href="${h}"${p===h?' aria-current="page"':''}>${esc(n)}</a>`).join('')}</nav><a class="btn or sub" href="/shows/#subscribe">Subscribe</a></header>
@@ -166,7 +166,7 @@ ${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="col
 <p class="h3 or">Yessssss. That's the shit we're after. LFG!</p>
 <p class="h3">Crack a beer. Crank it up. Spread the Dirt.</p></div></div>
 <div class="row"><a class="btn or" href="https://open.spotify.com/playlist/6ALfk41LyezcTCFpVJ1Gvc">&#127911; Listen on Spotify</a></div></section>`;}
-write('charts/index.html',page({title:'The Charts',desc:'The KCRDC 20: the Red Dirt, Texas Country, Americana, Outlaw and Honky Tonk artists to get to know, ranked on festivals, listeners, YouTube and milestone venues.',p:'/charts/',body:chartsPage()}));
+write('charts/index.html',page({title:'The Charts',desc:'The KCRDC 20: the Red Dirt, Texas Country, Americana, Outlaw and Honky Tonk artists to get to know, ranked on festivals, listeners, YouTube and milestone venues.',p:'/charts/',og:site.url+'/img/og-kcrdc-top-20.png',ogSize:[1200,630],ogTitle:'KCRDC Top 20',body:chartsPage()}));
 
 /* ---------- fan feedback ---------- */
 const FB_API=site.supabase&&site.supabase.url?site.supabase.url+'/functions/v1/kcrdc-feedback':'';
