@@ -98,7 +98,7 @@ function chartsPage(){
 <section class="sec" id="k20"><div class="two"><div><div class="mono" style="color:var(--red)">${esc(fmtD(K20.edition_date))}</div><h2 class="h">The KCRDC 20</h2>
 <p class="lede">The artists to get to know. Some are on their way to being known all over the world. For now, they're climbing.</p>
 <p>Household-name headliners and the OGs who built this scene sit this one out. <a href="#made-it">Here's why.</a></p>
-<p class="small0">This is our first edition and it's open for feedback. Think we missed somebody? <a href="${esc(L.instagram)}">Tell us on Instagram.</a></p></div>
+<p class="small0">This is our first edition and it's open for feedback. Think somebody should climb, drop, or be on here at all?</p><div class="row"><a class="btn or" href="/charts/feedback/">Make the case</a></div></div>
 <ol class="k20list">${k20Rows(K20.entries)}</ol></div></section>
 
 <section class="sec dark" id="how"><div class="two"><div><div class="mono" style="color:var(--orange)">The logic</div><h2 class="h">How we built this list</h2><p class="h3 or">Need a new band? These are rising.</p></div>
@@ -151,6 +151,47 @@ ${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="col
 <div class="ask"><div><h3>Missing a poster? Send it.</h3><p>See a festival or a year that's not here? Send us the band poster and we'll add it. All the help is welcome, and appreciated.</p></div><a class="btn" href="${esc(L.instagram)}">DM us on Instagram</a></div></section>`;}
 write('charts/index.html',page({title:'The Charts',desc:'The KCRDC 20: the Red Dirt, Texas Country, Americana and Outlaw artists to get to know, ranked on festivals, listeners, YouTube and milestone venues.',p:'/charts/',body:chartsPage()}));
 
+/* ---------- fan feedback ---------- */
+const FB_API=site.supabase&&site.supabase.url?site.supabase.url+'/functions/v1/kcrdc-feedback':'';
+write('charts/feedback/index.html',page({title:'Make the case',desc:'Vote KCRDC 20 artists up or down, or tell us who we are missing. One vote per artist, per email.',p:'/charts/feedback/',body:`
+<section class="sec chart-mast"><div class="mono">The Charts / Fan feedback</div><h1 class="big">Make the case.</h1><p class="lede">Somebody deserves to climb. Somebody's riding too high. Somebody's missing entirely. Tell us who.</p></section>
+<div class="fblane"><span>Red Dirt</span><span>Texas Country</span><span>Americana</span><span>Outlaw</span><span>Appalachian</span><span>Southern roots rock</span><span><s>Pop country</s></span></div>
+<div data-feedback data-api="${esc(FB_API)}">
+<section class="sec"><div class="fbgrid">
+<div>
+<form id="fb-form" class="fbform" novalidate>
+<fieldset><legend>What's your move?</legend><div class="fbmoves">
+<input type="radio" name="fb-move" id="fb-up" value="up" checked><label for="fb-up"><b>&#8593;</b> Move them up</label>
+<input type="radio" name="fb-move" id="fb-down" value="down"><label for="fb-down"><b>&#8595;</b> Move them down</label>
+<input type="radio" name="fb-move" id="fb-missing" value="missing"><label for="fb-missing"><b>+</b> Someone's missing</label>
+</div></fieldset>
+<fieldset id="fb-pick"><label class="fblb" for="fb-find">Pick the artist</label><p class="fbhint">Every artist in the running for the KCRDC 20. Type to narrow it down.</p>
+<input type="search" id="fb-find" placeholder="Start typing a name" autocomplete="off">
+<select id="fb-artist" size="8" aria-label="Artists in the running"></select><p class="fbhint" id="fb-count" aria-live="polite">Loading the list...</p></fieldset>
+<fieldset id="fb-new" hidden><label class="fblb" for="fb-name">Who are we missing?</label><p class="fbhint">Not in the dropdown? Good. That's what this is for. Just the artist or band name.</p>
+<input type="text" id="fb-name" maxlength="80" placeholder="Artist or band name"></fieldset>
+<fieldset><label class="fblb" for="fb-email">Your email</label><p class="fbhint"><b>One vote per artist, per email.</b> Got opinions on more than one? Send another. Your email gets scrambled before it's saved, so we never see it and we can't email you.</p>
+<input type="email" id="fb-email" maxlength="254" autocomplete="email" required placeholder="you@example.com"></fieldset>
+<div class="vh" aria-hidden="true"><label for="fb-website">Leave this empty</label><input type="text" id="fb-website" tabindex="-1" autocomplete="off"></div>
+<button type="submit" class="btn or" id="fb-send">Send it</button><p class="fberr" id="fb-err" role="alert"></p>
+</form>
+<div class="fbform fbdone" id="fb-done" hidden tabindex="-1"><h2>Got it.</h2><p id="fb-done-msg"></p><p>Every case gets read. Got another artist on your mind? Go again.</p>
+<div class="row"><button type="button" class="btn" id="fb-again">Make another case</button><a class="btn o" href="#fb-board">See what everyone said</a></div></div>
+</div>
+<div class="prose fbwhy"><h2 class="h">So what is Red Dirt, anyway?</h2>
+<p>Honest answer: nobody really knows. There's no rulebook, no committee, no official stamp. Ask ten people and you'll get eleven answers and at least one argument in a parking lot.</p>
+<p>So here's where we draw our line.</p>
+<h3>In the lane</h3><p>Red Dirt. Texas Country. Americana. Outlaw. Appalachian. Southern rock with real roots in it. The sound has to come from the roots. That matters more than the label.</p>
+<h3>Not in the lane</h3><p>Pop country. A pop song in a cowboy hat is still a pop song.</p>
+<h3>Why some big names aren't in the dropdown</h3><p>The KCRDC 20 is for artists who aren't already all over the radio. Known Headliners and the OGs who built this scene have their own lists on <a href="/charts/#made-it">The Charts</a>, so they don't take a seat from the next ones coming up.</p>
+<p class="fbpull">Most important: we want the bands that aren't on the radio every hour to get some love.</p>
+<h3>How your vote counts</h3><p>It doesn't move the chart on its own. It tells us where to look. A good case gets our attention. Complaining about it won't.</p></div>
+</div></section>
+<section class="sec dark" id="fb-board"><div class="mono" style="color:var(--orange)">Live from the crowd</div><h2 class="h">What the crowd says</h2><p class="lede">Every vote and every suggestion, as they come in.</p>
+<div class="fbcols"><div><h3 class="fbh">Up or down</h3><div id="fb-votes"><p class="fbempty">Loading...</p></div></div>
+<div><h3 class="fbh">Who people say we're missing</h3><div id="fb-suggs"><p class="fbempty">Loading...</p></div></div></div></section>
+</div><script src="/feedback.js" defer></script>`}));
+
 /* ---------- pages ---------- */
 const next=events.slice(0,6);
 write('index.html',page({desc:'Kansas City Red Dirt Club: independent Red Dirt, Americana, outlaw country and roots shows, artist interviews and community.',p:'/',body:`
@@ -160,7 +201,7 @@ ${featured?`<a class="tile" href="/outlaws-and-overshares/${featured.slug}/">${f
 ${featured?`<section class="sec"><div class="feature"><div>${player(featured)}</div><div><div class="mono" style="color:var(--red)">Outlaws &amp; Overshares${featured.artist?' / '+esc(featured.artist):''}</div><h2 style="margin-top:10px">${esc(featured.title)}</h2>${featured.quote?'<div class="quote">&ldquo;'+esc(featured.quote)+'&rdquo;</div>':''}${featured.dek?'<p class="lede">'+esc(featured.dek)+'</p>':''}<div class="row"><a class="btn" href="/outlaws-and-overshares/${featured.slug}/">Read &amp; watch</a><a class="btn o" href="/outlaws-and-overshares/">All interviews</a></div></div></div></section>`:''}
 <section class="sec" data-shows><h2>The Gig Board</h2><p class="lede">Curated, not comprehensive. Independent country, Red Dirt, Americana and roots in and around Kansas City.</p>
 ${next.length?'<div class="board">'+next.map(showRow).join('')+'</div><div class="row"><a class="btn" href="/shows/">See every show</a></div>':'<div class="empty">Nothing on the calendar right now. Subscribe and new shows will find you.</div>'}</section>
-${K20&&K20.entries&&K20.entries.length?`<section class="sec"><div class="mono" style="color:var(--red)">The Charts / ${esc(K20.edition)}</div><h2>The KCRDC 20</h2><p class="lede">The artists to get to know. For now, they're climbing.</p><ol class="k20list">${k20Rows(K20.entries.slice(0,5))}</ol><div class="row"><a class="btn" href="/charts/">See all 20 and how we built it</a></div></section>`:''}
+${K20&&K20.entries&&K20.entries.length?`<section class="sec"><div class="mono" style="color:var(--red)">The Charts / ${esc(K20.edition)}</div><h2>The KCRDC 20</h2><p class="lede">The artists to get to know. For now, they're climbing.</p><ol class="k20list">${k20Rows(K20.entries.slice(0,5))}</ol><div class="row"><a class="btn" href="/charts/">See all 20 and how we built it</a><a class="btn o" href="/charts/feedback/">Make the case</a></div></section>`:''}
 <section class="sec">${subscribe()}</section>
 <section class="split"><div><h2>Your next favorite artist probably isn't on the radio.</h2><div class="links row">${social()}</div></div><div class="olive">${merch[0]?'<a href="'+esc(L.bonfire)+'"><img class="mi" src="'+esc(merch[0].image)+'" alt="'+esc(merch[0].alt)+'" loading="lazy"></a>':''}<h2>Good shirts. Better cause.</h2><p style="font-weight:600">${esc(site.merchLine)}</p><div class="row"><a class="btn" href="${esc(L.bonfire)}">Shop the merch table</a></div></div></section>`}));
 
@@ -192,6 +233,6 @@ write('backporch/index.html',page({title:'Backporch Sound Collective',desc:'Back
 <div class="row">${L.backporch?'<a class="btn o" style="color:var(--cream);border-color:var(--cream)" href="'+esc(L.backporch)+'">Visit Backporch</a>':''}${L.donate?'<a class="btn or" href="'+esc(L.donate)+'">Donate</a>':''}</div></section>`}));
 write('404.html',page({title:'Not found',desc:'Page not found.',p:'/404.html',body:`<section class="sec"><h1 style="font-size:clamp(44px,8vw,104px)">Wrong stage.</h1><p class="lede">That page isn't here.</p><div class="row"><a class="btn" href="/">Back to the front</a><a class="btn o" href="/shows/">Find a show</a></div></section>`}));
 
-const urls=['/','/shows/','/charts/','/outlaws-and-overshares/','/community/','/merch/','/backporch/',...interviews.map(i=>`/outlaws-and-overshares/${i.slug}/`)];
+const urls=['/','/shows/','/charts/','/charts/feedback/','/outlaws-and-overshares/','/community/','/merch/','/backporch/',...interviews.map(i=>`/outlaws-and-overshares/${i.slug}/`)];
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(u=>`<url><loc>${site.url}${u}</loc></url>`).join('')+'</urlset>');
 console.log(`Built ${urls.length+1} pages, ${events.length} upcoming shows, ${interviews.length} interviews.`);
