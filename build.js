@@ -95,7 +95,7 @@ function chartsPage(){
   const nFest=Object.keys(fest).length,nLine=(charts.festivals||[]).reduce((s,f)=>s+f.lineups,0);
   const fw=charts.festival_workers||[],fwin=charts.festival_window||{},fmx=Math.max(1,...fw.map(r=>r.posters)),rl=charts.rising_listeners||[],ry=charts.rising_youtube||[],mx=Math.max(1,...rl.map(r=>r.listeners));
   const lDates=[...new Set(rl.map(r=>fmtD(r.date)))].join(' and '),yDate=ry[0]?fmtD(ry[0].date):'';
-  const mapRow=(n,w,on,air,off)=>`<tr${off?' class="off"':''}><th scope="row">${n}</th><td>${w}</td><td class="${off?'no':'yes'}">${on}</td><td>${air}</td></tr>`;
+  const mapRow=(n,w,on,air,off)=>`<tr${off?' class="off"':''}><th scope="row">${n}</th><td>${w}</td><td class="${off?'no':'yes'}">${on}</td></tr>`;
   return`
 <section class="sec chart-mast"><div class="mono">kcrdc.com/charts / ${esc(K20.edition)}</div><h1 class="big">The Charts</h1><p class="lede">What Red Dirt is playing, who's climbing, and who you need to hear before everybody else does.</p>
 <div class="genres"><b>What belongs here</b><ul class="gchips"><li>Red Dirt</li><li>Texas Country</li><li>Americana</li><li>Outlaw</li><li>Honky Tonk</li><li>Gruntry and Shred Dirt</li><li class="no"><s>Pop country</s></li></ul><p>Anything but pop country.</p></div>
@@ -123,9 +123,9 @@ function chartsPage(){
 
 <section class="sec" id="start"><div class="mono" style="color:var(--red)">Still climbing. Still on the KCRDC 20.</div><h2 class="h">Start Here</h2><p class="lede">Not ranked. Just the artists we'd hand you if you asked where to start. Everyone on these lists can still rank on the KCRDC 20.</p>
 <div class="lists">
-<div class="lc" style="border-color:var(--orange)"><h3>Catching Fire 5</h3><p>New to the scene and picking up speed. Catch them in a small room while you still can.</p>${ul(names('catching_fire_5'))}</div>
+<div class="lc" style="border-color:var(--orange)"><h3>Catching Fire 5</h3><p>The streaming numbers haven't caught up yet. The chatter has. They're blowing up on social and landing on next year's festival posters. That's the stuff data won't show you.</p>${ul(names('catching_fire_5'))}</div>
 <div class="lc" style="border-color:var(--red)"><h3>Women's Corner</h3><p>Women writing and playing some of the best music in the genre. Radio doesn't always give them the spins. We will.</p>${ul(names('womens_corner'))}</div>
-<div class="lc" style="border-color:var(--olive)"><h3>Get 'Em Before the Big Stage</h3><p>Catch them while they're still in small venues. They're on their way up.</p>${ul(names('before_the_big_stage'))}</div>
+<div class="lc" style="border-color:var(--olive)"><h3>Get 'Em Before the Big Stage</h3><p>Get 'em while they're hot. They're about to graduate from the KCRDC 20 to Known Headliner. See them in a small room now, before they're playing arenas.</p>${ul(names('before_the_big_stage'))}</div>
 <div class="lc" style="border-color:var(--black)"><h3>Abby's Picks</h3><p>Artists I can't shut up about right now. Just my picks. No boost, no ranking, just good music.</p>${ul(charts.abbys_picks||[])}</div></div></section>
 
 <section class="sec dark" id="made-it"><div class="mono" style="color:var(--orange)">Why they're not on the KCRDC 20</div><h2 class="h">Already made it</h2><p class="lede">The KCRDC 20 is for artists on the climb. These folks already got there, so they sit it out. Not a snub. A promotion.</p>
@@ -133,8 +133,8 @@ function chartsPage(){
 <div class="lc" style="border-color:var(--orange)"><div class="mono" style="color:var(--orange)">Here first</div><h3>OG Trustees</h3><p>The ones who built this scene from way back. Red Dirt doesn't exist without them, and everybody on our list owes them a beer.</p>${ul(names('og_trustees'))}</div></div></section>
 
 <section class="sec"><div class="mono" style="color:var(--red)">How it fits together</div><h2 class="h">Every artist lands somewhere</h2>
-<div class="scroll"><table class="tbl map"><thead><tr><th scope="col">List</th><th scope="col">Who's on it</th><th scope="col">On the KCRDC 20?</th><th scope="col">Radio chart (coming soon)</th></tr></thead><tbody>
-${mapRow('The KCRDC 20','Artists on the climb, ranked','This is it','If they get spins')}${mapRow('Catching Fire 5','New to the scene, picking up speed','Yes, can rank','If they get spins')}${mapRow("Women's Corner","Women making some of the genre's best music",'Yes, can rank','If they get spins')}${mapRow("Get 'Em Before the Big Stage",'On their way up','Yes, can rank','If they get spins')}${mapRow("Abby's Picks","Artists Abby can't stop playing",'Yes, can rank. No boost','If they get spins')}${mapRow('Known Headliners','Household names. Famous now.','No. Sits out','Yes',1)}${mapRow('OG Trustees','Built the scene. Here first.','No. Sits out','Yes',1)}
+<div class="scroll"><table class="tbl map"><thead><tr><th scope="col">List</th><th scope="col">Who's on it</th><th scope="col">On the KCRDC 20?</th></tr></thead><tbody>
+${mapRow('The KCRDC 20','Artists on the climb, ranked','This is it','If they get spins')}${mapRow('Catching Fire 5','Buzz the numbers can\'t see yet','Yes, can rank','If they get spins')}${mapRow("Women's Corner","Women making some of the genre's best music",'Yes, can rank','If they get spins')}${mapRow("Get 'Em Before the Big Stage",'Next up for headliner status','Yes, can rank','If they get spins')}${mapRow("Abby's Picks","Artists Abby can't stop playing",'Yes, can rank. No boost','If they get spins')}${mapRow('Known Headliners','Household names. Famous now.','No. Sits out','Yes',1)}${mapRow('OG Trustees','Built the scene. Here first.','No. Sits out','Yes',1)}
 </tbody></table></div></section>
 
 ${fw.length?`<section class="sec" id="circuit"><div class="mono" style="color:var(--red)">On every poster</div><h2 class="h">Hardest Working on the Festival Circuit</h2><p class="lede">You've seen them on every lineup. Go see them live.</p>
@@ -158,8 +158,7 @@ ${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="col
 <section class="sec"><div class="mono" style="color:var(--red)">Credit where it's due</div><h2 class="h">Everyone else who makes this possible</h2><p class="lede">Every number on this page comes from somebody else's hard work. We credit and link every one of them.</p>
 <div class="lists"><div class="lc" style="border-color:var(--black)"><h3>YouTube</h3><p>Channel subscribers and views, through the YouTube Data API.</p><div class="mono" style="color:var(--red)">Live</div></div>
 <div class="lc" style="border-color:var(--black)"><h3>The festivals</h3><p>Official lineups and posters, including the ones fans send in.</p><div class="mono" style="color:var(--red)">Live</div></div>
-<div class="lc" style="border-color:var(--black)"><h3>Media and social nods</h3><p><a href="https://countrycentral.com/cc50/">Country Central CC50</a> and the <a href="https://www.959theranch.com/">95.9 The Ranch</a> Top 12.</p><div class="mono" style="color:var(--red)">Live</div></div>
-<div class="lc" style="border-color:var(--olive)"><h3>Radio charts</h3><p>Weekly radio spins from chart services and stations.</p><div class="mono">Permission pending</div></div></div></section>
+<div class="lc" style="border-color:var(--black)"><h3>Media and social nods</h3><p><a href="https://countrycentral.com/cc50/">Country Central CC50</a> and the <a href="https://www.959theranch.com/">95.9 The Ranch</a> Top 12.</p><div class="mono" style="color:var(--red)">Live</div></div></div></section>
 
 <section class="sec dark pl" id="playlist"><div class="mono" style="color:var(--orange)">Abby's playlist</div><h2 class="h">Red Dirt Morning Motivation</h2>
 <div class="pl-grid"><a class="pl-cover" href="https://open.spotify.com/playlist/6ALfk41LyezcTCFpVJ1Gvc"><img src="/img/red-dirt-morning-motivation.jpg" alt="Red Dirt Morning Motivation playlist cover: the KCRDC Kansas City Red Dirt Club logo on a blue gradient" width="900" height="890" loading="lazy"></a>
