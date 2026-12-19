@@ -101,3 +101,5 @@ footer.foot p{margin:0;font-weight:600;font-size:20px;max-width:620px}footer.foo
 .fbbar{grid-column:1/-1;display:flex;height:6px;background:#3a332d}.fbbar i{display:block;background:var(--orange)}
 .fbs{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #4a423b;font:400 20px/1.1 var(--h)}.fbs span{font:500 14px var(--m);opacity:.75;white-space:nowrap}
 .fbempty{opacity:.75;font-weight:600}
+.genres{max-width:760px;margin:16px 0 0;font-size:17px;border-left:4px solid var(--orange);padding-left:14px}
+.ss{background:#fff8ec}.ss-logo{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:18px 0 22px}.ss-logo img:first-child{border-radius:18px}.ss-word{height:52px;width:auto;max-width:100%}

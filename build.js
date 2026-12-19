@@ -94,6 +94,7 @@ function chartsPage(){
   const mapRow=(n,w,on,air,off)=>`<tr${off?' class="off"':''}><th scope="row">${n}</th><td>${w}</td><td class="${off?'no':'yes'}">${on}</td><td>${air}</td></tr>`;
   return`
 <section class="sec chart-mast"><div class="mono">kcrdc.com/charts / ${esc(K20.edition)}</div><h1 class="big">The Charts</h1><p class="lede">What Red Dirt is playing, who's climbing, and who you need to hear before everybody else does.</p>
+<p class="genres"><b>What belongs here:</b> Red Dirt, Texas Country, Americana, Outlaw, Honky Tonk, and the southern rock crowd we call Gruntry and Shred Dirt. Anything but pop country.</p>
 <nav class="jump" aria-label="On this page"><a href="#k20">The KCRDC 20</a><a href="#how">How we built it</a><a href="#start">Start here</a><a href="#made-it">Already made it</a><a href="#streaming">Streaming</a><a href="#youtube">YouTube</a><a href="#festivals">Festivals</a></nav></section>
 
 <section class="sec" id="k20"><div class="two"><div><div class="mono" style="color:var(--red)">${esc(fmtD(K20.edition_date))}</div><h2 class="h">The KCRDC 20</h2>
@@ -112,8 +113,8 @@ function chartsPage(){
 <table class="tbl wt"><thead><tr><th scope="col">Signal</th><th scope="col">Points</th></tr></thead><tbody>
 <tr><th scope="row">Festival lineups</th><td>30</td></tr><tr><th scope="row">Spotify monthly listeners</th><td>30</td></tr><tr><th scope="row">Milestone venues (Red Rocks, the Ryman, the Opry, Cain's Ballroom, Gruene Hall, Billy Bob's Texas, RodeoHouston)</th><td>10</td></tr>
 <tr><th scope="row">YouTube subscribers</th><td>10</td></tr><tr><th scope="row">YouTube views</th><td>10</td></tr><tr><th scope="row">Media and social nods (<a href="https://countrycentral.com/cc50/">Country Central CC50</a>, <a href="https://www.959theranch.com/">95.9 The Ranch</a> Top 12)</th><td>10</td></tr></tbody></table>
-<p>Festivals carry the most weight because that's where truly up-and-coming artists get found. Listeners follow once fans discover an act at a festival or on social media. Newer lineups count more. Nods only add, so an artist with no nod loses nothing. Missing data is skipped, never scored as zero.</p>
-<p><b>Who's in the running:</b> artists on 2 or more festival lineups, anyone on a 2026 or 2027 lineup, anyone on The Ranch Top 12, plus a few we pin by hand because they don't play festivals anymore. Once you're in, you stay in.</p>
+<p>Festivals count just as much as Spotify listeners, because festivals are where truly up-and-coming artists get found. Listeners follow once fans discover an act at a festival or on social media. Newer lineups count more. Nods only add, so an artist with no nod loses nothing. Missing data is skipped, never scored as zero.</p>
+<p><b>Who's in the running:</b> artists on 2 or more festival lineups from past years, anyone on a 2026 or 2027 lineup just once, anyone on The Ranch Top 12, plus a few we pin by hand because they don't play festivals anymore. Once you're in, you stay in.</p>
 <div class="radio"><div class="mono" style="color:var(--orange)">Radio spins. Coming soon.</div><p>Radio charts only count songs that get sent to stations and fingerprinted. No single sent out, no spins counted. So a band can sell out rooms and land on every festival poster without ever touching a radio chart. Radio will count here as soon as chart services grant our nonprofit permission. We've asked CDX TRACtion and the American Country Music Chart.</p></div></div></div></section>
 
 <section class="sec" id="start"><div class="mono" style="color:var(--red)">Still climbing. Still on the KCRDC 20.</div><h2 class="h">Start Here</h2><p class="lede">Not ranked. Just the artists we'd hand you if you asked where to start. Everyone on these lists can still rank on the KCRDC 20.</p>
@@ -134,13 +135,18 @@ ${mapRow('The KCRDC 20','Artists on the climb, ranked','This is it','If they get
 
 ${rl.length?`<section class="sec" id="streaming"><div class="mono" style="color:var(--red)">Sorted smallest first</div><h2 class="h">Streaming</h2><p class="lede">Radio counts spins. YouTube counts views. Streaming shows who people actually put on when nobody's telling them what to play. Here's who's building a real audience before radio catches on.</p>
 <div class="scroll"><table class="tbl"><thead><tr><th scope="col">Artist</th><th scope="col">Spotify monthly listeners</th><th scope="col"><span class="vh">Scale</span></th></tr></thead><tbody>${rl.map(r=>`<tr><th scope="row">${esc(r.artist)}</th><td class="num">${fmtN(r.listeners)}</td><td class="barc"><span class="bar" style="width:${Math.max(3,Math.round(r.listeners/mx*100))}%"></span></td></tr>`).join('')}</tbody></table></div>
-<p class="small0">Spotify monthly listeners, checked ${esc(lDates)}.</p></section>`:''}
+<p class="small0">Spotify monthly listeners, checked ${esc(lDates)}. Discounted data access courtesy of <a href="#songstats">Songstats</a>.</p></section>`:''}
 
 ${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="color:var(--orange)">Sorted smallest first. That's the point.</div><h2 class="h">Rising on YouTube</h2><p class="lede">Somebody you'll love is posting live videos to a few thousand people right now. We check every artist's channel every month so you can find them before the algorithm does.</p>
 <div class="yt">${ry.map(r=>`<div class="ytc"><h3>${esc(r.artist)}</h3><p class="mono">${fmtN(r.subscribers)} subscribers</p><p class="mono dim">${fmtN(r.views)} total views</p></div>`).join('')}</div>
 <p class="small0">Data from YouTube, checked ${esc(yDate)}.</p></section>`:''}
 
-<section class="sec"><div class="mono" style="color:var(--red)">Credit where it's due</div><h2 class="h">Who makes this possible</h2><p class="lede">Every number on this page comes from somebody else's hard work. We credit and link every one of them.</p>
+<section class="sec ss" id="songstats"><div class="mono" style="color:var(--red)">Who makes this possible</div>
+<div class="ss-logo"><img src="/img/songstats-icon.png" alt="" width="84" height="84"><img src="/img/songstats-wordmark-black.svg" alt="Songstats" class="ss-word"></div>
+<h2 class="h">Big thanks to Songstats</h2>
+<p class="lede">Songstats gave our nonprofit discounted access to Spotify data and went out of their way to help us build this. The listener numbers behind the KCRDC 20 are a lot better because of them.</p>
+<div class="row"><a class="btn" href="https://songstats.com">Check out Songstats</a></div></section>
+<section class="sec"><div class="mono" style="color:var(--red)">Credit where it's due</div><h2 class="h">Everyone else who makes this possible</h2><p class="lede">Every number on this page comes from somebody else's hard work. We credit and link every one of them.</p>
 <div class="lists"><div class="lc" style="border-color:var(--black)"><h3>YouTube</h3><p>Channel subscribers and views, through the YouTube Data API.</p><div class="mono" style="color:var(--red)">Live</div></div>
 <div class="lc" style="border-color:var(--black)"><h3>The festivals</h3><p>Official lineups and posters, including the ones fans send in.</p><div class="mono" style="color:var(--red)">Live</div></div>
 <div class="lc" style="border-color:var(--black)"><h3>Media and social nods</h3><p><a href="https://countrycentral.com/cc50/">Country Central CC50</a> and the <a href="https://www.959theranch.com/">95.9 The Ranch</a> Top 12.</p><div class="mono" style="color:var(--red)">Live</div></div>
@@ -150,7 +156,7 @@ ${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="col
 <div class="scroll"><table class="tbl fest"><thead><tr><th scope="col">Festival</th><th scope="col">Where</th><th scope="col">Years included</th></tr></thead><tbody>${festRows}</tbody></table></div>
 <p class="mono" style="margin-top:12px"><span class="star">&#9733;</span> Abby's picks</p>
 <div class="ask"><div><h3>Missing a poster? Send it.</h3><p>See a festival or a year that's not here? Send us the band poster and we'll add it. All the help is welcome, and appreciated.</p></div><a class="btn" href="${esc(L.instagram)}">DM us on Instagram</a></div></section>`;}
-write('charts/index.html',page({title:'The Charts',desc:'The KCRDC 20: the Red Dirt, Texas Country, Americana and Outlaw artists to get to know, ranked on festivals, listeners, YouTube and milestone venues.',p:'/charts/',body:chartsPage()}));
+write('charts/index.html',page({title:'The Charts',desc:'The KCRDC 20: the Red Dirt, Texas Country, Americana, Outlaw and Honky Tonk artists to get to know, ranked on festivals, listeners, YouTube and milestone venues.',p:'/charts/',body:chartsPage()}));
 
 /* ---------- fan feedback ---------- */
 const FB_API=site.supabase&&site.supabase.url?site.supabase.url+'/functions/v1/kcrdc-feedback':'';
