@@ -104,3 +104,8 @@ footer.foot p{margin:0;font-weight:600;font-size:20px;max-width:620px}footer.foo
 .genres{max-width:760px;margin:16px 0 0;font-size:17px;border-left:4px solid var(--orange);padding-left:14px}
 .ss{background:#fff8ec}.ss-logo{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:18px 0 22px}.ss-logo img:first-child{border-radius:18px}.ss-word{height:52px;width:auto;max-width:100%}
 .pl .prose .lede{margin-bottom:18px}
+.pl-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:48px;align-items:start}
+.pl-grid .prose{grid-row:1}
+.pl-cover{grid-column:2;grid-row:1;display:block;border:2px solid var(--paper,#f1e6d3)}
+.pl-cover img{display:block;width:100%;height:auto}
+@media(max-width:800px){.pl-grid{grid-template-columns:1fr;gap:24px}.pl-cover{grid-column:1;grid-row:1;max-width:320px}.pl-grid .prose{grid-row:2}}

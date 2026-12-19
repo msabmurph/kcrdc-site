@@ -157,13 +157,14 @@ ${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="col
 <p class="mono" style="margin-top:12px"><span class="star">&#9733;</span> Abby's picks</p>
 <div class="ask"><div><h3>Missing a poster? Send it.</h3><p>See a festival or a year that's not here? Send us the band poster and we'll add it. All the help is welcome, and appreciated.</p></div><a class="btn" href="${esc(L.instagram)}">DM us on Instagram</a></div></section>
 <section class="sec dark pl" id="playlist"><div class="mono" style="color:var(--orange)">Abby's playlist</div><h2 class="h">Red Dirt Morning Motivation</h2>
+<div class="pl-grid"><a class="pl-cover" href="https://open.spotify.com/playlist/6ALfk41LyezcTCFpVJ1Gvc"><img src="/img/red-dirt-morning-motivation.jpg" alt="Red Dirt Morning Motivation playlist cover: the KCRDC Kansas City Red Dirt Club logo on a blue gradient" width="900" height="890" loading="lazy"></a>
 <div class="prose"><p class="lede">This curated playlist isn't necessarily a top 20. It's music with momentum. Driving beats, instrumental jams, rhythmic energy and buildups. Music researchers call the amount of musical activity happening over time <i>event density</i>.</p>
 <p>There's a difference between emotionally uplifting music and physically energizing music.</p>
 <p>Introducing someone to new music is an art. DJing is an alchemy of grooves, and knowing your audience is just as important as knowing your music.</p>
 <p>If you're trying to get your friends hooked on Red Dirt while everyone's having beers and enjoying themselves&hellip; maybe save the emotionally devastating acoustic ballad for another night.</p>
 <p>Did you unconsciously tap your foot, nod your head or drum on your steering wheel?</p>
 <p class="h3 or">Yessssss. That's the shit we're after. LFG!</p>
-<p class="h3">Crack a beer. Crank it up. Spread the Dirt.</p></div>
+<p class="h3">Crack a beer. Crank it up. Spread the Dirt.</p></div></div>
 <div class="row"><a class="btn or" href="https://open.spotify.com/playlist/6ALfk41LyezcTCFpVJ1Gvc">&#127911; Listen on Spotify</a></div></section>`;}
 write('charts/index.html',page({title:'The Charts',desc:'The KCRDC 20: the Red Dirt, Texas Country, Americana, Outlaw and Honky Tonk artists to get to know, ranked on festivals, listeners, YouTube and milestone venues.',p:'/charts/',body:chartsPage()}));
 
