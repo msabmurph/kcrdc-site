@@ -5,6 +5,7 @@ const site=JSON.parse(fs.readFileSync(path.join(ROOT,'site.json'),'utf8'));
 const L=site.links,TZ=site.timezone,NOW=Date.now();
 const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const write=(p,c)=>{const f=path.join(DIST,p);fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,c);};
+const CSSV=crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT,'public/styles.css'))).digest('hex').slice(0,8);
 fs.rmSync(DIST,{recursive:true,force:true});fs.mkdirSync(DIST);fs.cpSync(path.join(ROOT,'public'),DIST,{recursive:true});
 
 /* ---------- dates ---------- */
@@ -57,7 +58,7 @@ const nav=[['/shows/','Find a Show'],['/charts/','The Charts'],['/outlaws-and-ov
 function page({title,desc,p,body,ld,og}){const url=site.url+p,t=title?title+' | KCRDC':'KCRDC | Kansas City Red Dirt Club';
   return`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t)}</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:site_name" content="Kansas City Red Dirt Club"><meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${esc(og||site.url+'/logo.png')}"><meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Archivo+Black&family=IBM+Plex+Mono:wght@500;600&family=Reenie+Beanie&display=swap"><link rel="stylesheet" href="/styles.css">${ld?'<script type="application/ld+json">'+JSON.stringify(ld)+'</script>':''}</head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Archivo+Black&family=IBM+Plex+Mono:wght@500;600&family=Reenie+Beanie&display=swap"><link rel="stylesheet" href="/styles.css?v=${CSSV}">${ld?'<script type="application/ld+json">'+JSON.stringify(ld)+'</script>':''}</head><body>
 <a class="skip" href="#main">Skip to content</a><header class="top"><a class="brand" href="/"><img src="/logo.png" alt="KCRDC, Kansas City Red Dirt Club" width="54" height="52"></a>
 <nav aria-label="Main">${nav.map(([h,n])=>`<a href="${h}"${p===h?' aria-current="page"':''}>${esc(n)}</a>`).join('')}</nav><a class="btn or sub" href="/shows/#subscribe">Subscribe</a></header>
 <main id="main">${body}</main>
