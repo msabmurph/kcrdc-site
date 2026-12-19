@@ -172,7 +172,7 @@ write('charts/index.html',page({title:'The Charts',desc:'The KCRDC 20: the Red D
 const FB_API=site.supabase&&site.supabase.url?site.supabase.url+'/functions/v1/kcrdc-feedback':'';
 write('charts/feedback/index.html',page({title:'Make the case',desc:'Vote KCRDC 20 artists up or down, or tell us who we are missing. One vote per artist, per email.',p:'/charts/feedback/',body:`
 <section class="sec chart-mast"><div class="mono">The Charts / Fan feedback</div><h1 class="big">Make the case.</h1><p class="lede">Somebody deserves to climb. Somebody's riding too high. Somebody's missing entirely. Tell us who.</p></section>
-<div class="fblane"><span>Red Dirt</span><span>Texas Country</span><span>Americana</span><span>Outlaw</span><span>Appalachian</span><span>Southern roots rock</span><span><s>Pop country</s></span></div>
+<div class="fblane"><span>Red Dirt</span><span>Texas Country</span><span>Americana</span><span>Outlaw</span><span>Honky Tonk</span><span>Appalachian</span><span>Southern roots rock</span><span><s>Pop country</s></span></div>
 <div data-feedback data-api="${esc(FB_API)}">
 <section class="sec"><div class="fbgrid">
 <div>
@@ -198,7 +198,7 @@ write('charts/feedback/index.html',page({title:'Make the case',desc:'Vote KCRDC 
 <div class="prose fbwhy"><h2 class="h">So what is Red Dirt, anyway?</h2>
 <p>Honest answer: nobody really knows. There's no rulebook, no committee, no official stamp. Ask ten people and you'll get eleven answers and at least one argument in a parking lot.</p>
 <p>So here's where we draw our line.</p>
-<h3>In the lane</h3><p>Red Dirt. Texas Country. Americana. Outlaw. Appalachian. Southern rock with real roots in it. The sound has to come from the roots. That matters more than the label.</p>
+<h3>In the lane</h3><p>Red Dirt. Texas Country. Americana. Outlaw. Honky Tonk. Appalachian. Southern rock with real roots in it. The sound has to come from the roots. That matters more than the label.</p>
 <h3>Not in the lane</h3><p>Pop country. A pop song in a cowboy hat is still a pop song.</p>
 <h3>Why some big names aren't in the dropdown</h3><p>The KCRDC 20 is for artists who aren't already all over the radio. Known Headliners and the OGs who built this scene have their own lists on <a href="/charts/#made-it">The Charts</a>, so they don't take a seat from the next ones coming up.</p>
 <p class="fbpull">Most important: we want the bands that aren't on the radio every hour to get some love.</p>
