@@ -172,7 +172,7 @@
     "lane": null,
     "peak": 9,
     "rank": 9,
-    "artist": "Ole 60",
+    "artist": "The Creekers",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -192,7 +192,7 @@
     "lane": null,
     "peak": 11,
     "rank": 11,
-    "artist": "American Aquarium",
+    "artist": "Silverada",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -202,7 +202,7 @@
     "lane": null,
     "peak": 12,
     "rank": 12,
-    "artist": "The Creekers",
+    "artist": "American Aquarium",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -212,7 +212,7 @@
     "lane": null,
     "peak": 13,
     "rank": 13,
-    "artist": "Silverada",
+    "artist": "Ole 60",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -232,7 +232,7 @@
     "lane": null,
     "peak": 15,
     "rank": 15,
-    "artist": "Kevin Fowler",
+    "artist": "Waylon Wyatt",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -242,7 +242,7 @@
     "lane": null,
     "peak": 16,
     "rank": 16,
-    "artist": "Waylon Wyatt",
+    "artist": "Kevin Fowler",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -272,7 +272,7 @@
     "lane": null,
     "peak": 19,
     "rank": 19,
-    "artist": "Dylan Gossett",
+    "artist": "Jason Scott & The High Heat",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -282,7 +282,7 @@
     "lane": null,
     "peak": 20,
     "rank": 20,
-    "artist": "Jason Scott & The High Heat",
+    "artist": "Kat Hasty",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -533,7 +533,7 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2026-12-19T06:59:24.224798+00:00",
+ "generated_at": "2026-12-19T17:40:17.163712+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",
@@ -861,7 +861,7 @@
    },
    {
     "rank": 9,
-    "artist": "Ole 60",
+    "artist": "The Creekers",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -875,21 +875,21 @@
    },
    {
     "rank": 11,
-    "artist": "American Aquarium",
+    "artist": "Silverada",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 12,
-    "artist": "The Creekers",
+    "artist": "American Aquarium",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 13,
-    "artist": "Silverada",
+    "artist": "Ole 60",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -903,14 +903,14 @@
    },
    {
     "rank": 15,
-    "artist": "Kevin Fowler",
+    "artist": "Waylon Wyatt",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 16,
-    "artist": "Waylon Wyatt",
+    "artist": "Kevin Fowler",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -931,28 +931,28 @@
    },
    {
     "rank": 19,
-    "artist": "Dylan Gossett",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 20,
     "artist": "Jason Scott & The High Heat",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 21,
+    "rank": 20,
     "artist": "Kat Hasty",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 22,
+    "rank": 21,
     "artist": "Kolby Cooper",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 22,
+    "artist": "Dylan Gossett",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -994,77 +994,77 @@
    },
    {
     "rank": 28,
-    "artist": "Them Dirty Roses",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 29,
-    "artist": "Hayes Carll",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 30,
-    "artist": "Corb Lund",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 31,
-    "artist": "Morgan Wade",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 32,
-    "artist": "Noeline Hofmann",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 33,
     "artist": "Pony Bradshaw",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
+    "rank": 29,
+    "artist": "Them Dirty Roses",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 30,
+    "artist": "Hayes Carll",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 31,
+    "artist": "Noeline Hofmann",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 32,
+    "artist": "Corb Lund",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 33,
+    "artist": "Morgan Wade",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
     "rank": 34,
-    "artist": "Jason Eady",
+    "artist": "Josh Weathers",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 35,
-    "artist": "The Dead South",
+    "artist": "Jason Eady",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 36,
-    "artist": "The Steel Woods",
+    "artist": "The Dead South",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 37,
-    "artist": "Pecos & the Rooftops",
+    "artist": "The Steel Woods",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 38,
-    "artist": "Josh Weathers",
+    "artist": "Pecos & the Rooftops",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -1085,28 +1085,28 @@
    },
    {
     "rank": 41,
-    "artist": "Gavin Adcock",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 42,
-    "artist": "Colter Wall",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 43,
     "artist": "Aaron Watson",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 44,
+    "rank": 42,
     "artist": "Django Walker",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 43,
+    "artist": "Gavin Adcock",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 44,
+    "artist": "Colter Wall",
     "is_new": false,
     "movement": null,
     "previous_rank": null
