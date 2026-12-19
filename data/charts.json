@@ -441,7 +441,7 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2026-12-19T02:53:24.454079+00:00",
+ "generated_at": "2026-12-19T02:53:37.522335+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",
@@ -502,6 +502,82 @@
    "views": 3232793,
    "artist": "Jason Eady",
    "subscribers": 7030
+  }
+ ],
+ "festival_window": {
+  "to": 2027,
+  "from": 2024
+ },
+ "festival_workers": [
+  {
+   "artist": "Josh Weathers",
+   "posters": 11,
+   "festivals": 6,
+   "last_year": 2027,
+   "first_year": 2024
+  },
+  {
+   "artist": "Django Walker",
+   "posters": 10,
+   "festivals": 5,
+   "last_year": 2027,
+   "first_year": 2024
+  },
+  {
+   "artist": "Jason Eady",
+   "posters": 9,
+   "festivals": 3,
+   "last_year": 2027,
+   "first_year": 2024
+  },
+  {
+   "artist": "Max & Heather Stalling",
+   "posters": 9,
+   "festivals": 3,
+   "last_year": 2027,
+   "first_year": 2024
+  },
+  {
+   "artist": "Pony Bradshaw",
+   "posters": 8,
+   "festivals": 8,
+   "last_year": 2027,
+   "first_year": 2024
+  },
+  {
+   "artist": "Kevin Fowler",
+   "posters": 7,
+   "festivals": 4,
+   "last_year": 2027,
+   "first_year": 2024
+  },
+  {
+   "artist": "Midnight River Choir",
+   "posters": 7,
+   "festivals": 3,
+   "last_year": 2027,
+   "first_year": 2024
+  },
+  {
+   "artist": "Walt Wilkins",
+   "posters": 7,
+   "festivals": 3,
+   "last_year": 2027,
+   "first_year": 2024
+  },
+  {
+   "artist": "Ty Myers",
+   "posters": 6,
+   "festivals": 6,
+   "last_year": 2027,
+   "first_year": 2025
+  },
+  {
+   "artist": "Maggie Antone",
+   "posters": 6,
+   "festivals": 4,
+   "last_year": 2026,
+   "first_year": 2024
   }
  ],
  "rising_listeners": [

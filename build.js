@@ -93,13 +93,13 @@ function chartsPage(){
     const star=STARRED.includes(k);
     return`<tr${star?' class="fav"':''}><th scope="row">${star?'<span class="star" aria-label="Abby\'s pick">&#9733;</span> ':''}${esc(k)}${ENDED.includes(k)?' <span class="ended">No longer running</span>':''}</th><td>${esc(place)}</td><td>${esc(years)}</td></tr>`;}).join('');
   const nFest=Object.keys(fest).length,nLine=(charts.festivals||[]).reduce((s,f)=>s+f.lineups,0);
-  const rl=charts.rising_listeners||[],ry=charts.rising_youtube||[],mx=Math.max(1,...rl.map(r=>r.listeners));
+  const fw=charts.festival_workers||[],fwin=charts.festival_window||{},fmx=Math.max(1,...fw.map(r=>r.posters)),rl=charts.rising_listeners||[],ry=charts.rising_youtube||[],mx=Math.max(1,...rl.map(r=>r.listeners));
   const lDates=[...new Set(rl.map(r=>fmtD(r.date)))].join(' and '),yDate=ry[0]?fmtD(ry[0].date):'';
   const mapRow=(n,w,on,air,off)=>`<tr${off?' class="off"':''}><th scope="row">${n}</th><td>${w}</td><td class="${off?'no':'yes'}">${on}</td><td>${air}</td></tr>`;
   return`
 <section class="sec chart-mast"><div class="mono">kcrdc.com/charts / ${esc(K20.edition)}</div><h1 class="big">The Charts</h1><p class="lede">What Red Dirt is playing, who's climbing, and who you need to hear before everybody else does.</p>
 <div class="genres"><b>What belongs here</b><ul class="gchips"><li>Red Dirt</li><li>Texas Country</li><li>Americana</li><li>Outlaw</li><li>Honky Tonk</li><li>Gruntry and Shred Dirt</li><li class="no"><s>Pop country</s></li></ul><p>Anything but pop country.</p></div>
-<nav class="jump" aria-label="On this page"><a href="#k20">The KCRDC 20</a><a href="#how">How we built it</a><a href="#start">Start here</a><a href="#made-it">Already made it</a><a href="#streaming">Streaming</a><a href="#youtube">YouTube</a><a href="#festivals">Festivals</a></nav></section>
+<nav class="jump" aria-label="On this page"><a href="#k20">The KCRDC 20</a><a href="#how">How we built it</a><a href="#start">Start here</a><a href="#made-it">Already made it</a><a href="#circuit">Festival circuit</a><a href="#youtube">YouTube</a><a href="#festivals">Festivals</a></nav></section>
 
 <section class="sec" id="k20"><div class="two"><div><div class="mono" style="color:var(--red)">${esc(fmtD(K20.edition_date))}</div><h2 class="h">The KCRDC 20</h2>
 <p class="lede">The artists to get to know. Some are on their way to being known all over the world. For now, they're climbing.</p>
@@ -137,11 +137,12 @@ function chartsPage(){
 ${mapRow('The KCRDC 20','Artists on the climb, ranked','This is it','If they get spins')}${mapRow('Catching Fire 5','New to the scene, picking up speed','Yes, can rank','If they get spins')}${mapRow("Women's Corner","Women making some of the genre's best music",'Yes, can rank','If they get spins')}${mapRow("Get 'Em Before the Big Stage",'On their way up','Yes, can rank','If they get spins')}${mapRow("Abby's Picks","Artists Abby can't stop playing",'Yes, can rank. No boost','If they get spins')}${mapRow('Known Headliners','Household names. Famous now.','No. Sits out','Yes',1)}${mapRow('OG Trustees','Built the scene. Here first.','No. Sits out','Yes',1)}
 </tbody></table></div></section>
 
-${rl.length?`<section class="sec" id="streaming"><div class="mono" style="color:var(--red)">Sorted smallest first</div><h2 class="h">Streaming</h2><p class="lede">Radio counts spins. YouTube counts views. Streaming shows who people actually put on when nobody's telling them what to play. Here's who's building a real audience before radio catches on.</p>
-<div class="scroll"><table class="tbl"><thead><tr><th scope="col">Artist</th><th scope="col">Spotify monthly listeners</th><th scope="col"><span class="vh">Scale</span></th></tr></thead><tbody>${rl.map(r=>`<tr><th scope="row">${esc(r.artist)}</th><td class="num">${fmtN(r.listeners)}</td><td class="barc"><span class="bar" style="width:${Math.max(3,Math.round(r.listeners/mx*100))}%"></span></td></tr>`).join('')}</tbody></table></div>
-<p class="small0">Spotify monthly listeners, checked ${esc(lDates)}. Discounted data access courtesy of <a href="#songstats">Songstats</a>.</p></section>`:''}
+${fw.length?`<section class="sec" id="circuit"><div class="mono" style="color:var(--red)">On every poster</div><h2 class="h">Hardest Working on the Festival Circuit</h2><p class="lede">You've seen them on every lineup. Go see them live.</p>
+<p>None of them are in the KCRDC 20. They're too busy playing. Ranked by how many festival posters they're on from ${esc(fwin.from)} to ${esc(fwin.to)}.</p>
+<div class="scroll"><table class="tbl"><thead><tr><th scope="col">#</th><th scope="col">Artist</th><th scope="col">Festival posters</th><th scope="col">Different festivals</th><th scope="col"><span class="vh">Scale</span></th></tr></thead><tbody>${fw.map((r,i)=>`<tr><td class="num">${i+1}</td><th scope="row">${esc(r.artist)}${kcTag(r.artist)}</th><td class="num">${r.posters}</td><td class="num">${r.festivals}</td><td class="barc"><span class="bar" style="width:${Math.max(3,Math.round(r.posters/fmx*100))}%"></span></td></tr>`).join('')}</tbody></table></div>
+<p class="small0">Counted from the festival lineups listed at the <a href="#festivals">bottom of this page</a>. Missing a poster? Send it.</p></section>`:''}
 
-${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="color:var(--orange)">On our radar. Not on a list yet.</div><h2 class="h">Rising on YouTube</h2><p class="lede">These artists haven't made one of our lists yet, but we're watching. Find them before the algorithm does. Sorted smallest first. That's the point.</p>
+${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="color:var(--orange)">On our radar</div><h2 class="h">Rising on YouTube</h2><p class="lede">Turns out the music video didn't die with MTV. These artists are showing some impressive YouTube numbers but aren't in the top 20.</p>
 <div class="yt">${ry.map(r=>`<a class="ytc" href="https://www.youtube.com/results?search_query=${encodeURIComponent(r.artist)}" target="_blank" rel="noopener"><h3>${esc(r.artist)}</h3><p class="mono">${fmtN(r.subscribers)} subscribers</p><p class="mono dim">${fmtN(r.views)} total views</p><p class="mono go">Watch on YouTube &rarr;</p></a>`).join('')}</div>
 <p class="small0">Data from YouTube, checked ${esc(yDate)}.</p></section>`:''}
 
