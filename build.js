@@ -99,7 +99,7 @@ function chartsPage(){
   return`
 <section class="sec chart-mast"><div class="mono">kcrdc.com/charts / ${esc(K20.edition)}</div><h1 class="big">The Charts</h1><p class="lede">What Red Dirt is playing, who's climbing, and who you need to hear before everybody else does.</p>
 <div class="genres"><b>What belongs here</b><ul class="gchips"><li>Red Dirt</li><li>Texas Country</li><li>Americana</li><li>Outlaw</li><li>Honky Tonk</li><li>Gruntry and Shred Dirt</li><li class="no"><s>Pop country</s></li></ul><p>Anything but pop country.</p></div>
-<nav class="jump" aria-label="On this page"><a href="#k20">The KCRDC 20</a><a href="#how">How we built it</a><a href="#start">Start here</a><a href="#made-it">Already made it</a><a href="#circuit">Festival circuit</a><a href="#youtube">YouTube</a><a href="#festivals">Festivals</a></nav></section>
+<nav class="jump" aria-label="On this page"><a href="#k20">The KCRDC 20</a><a href="#how">How we built it</a><a href="#start">Start here</a><a href="#made-it">Already made it</a><a href="#circuit">Festival circuit</a><a href="#festivals">Festivals</a><a href="#youtube">YouTube</a></nav></section>
 
 <section class="sec" id="k20"><div class="two"><div><div class="mono" style="color:var(--red)">${esc(fmtD(K20.edition_date))}</div><h2 class="h">The KCRDC 20</h2>
 <p class="lede">The artists to get to know. Some are on their way to being known all over the world. For now, they're climbing.</p>
@@ -140,7 +140,11 @@ ${mapRow('The KCRDC 20','Artists on the climb, ranked','This is it','If they get
 ${fw.length?`<section class="sec" id="circuit"><div class="mono" style="color:var(--red)">On every poster</div><h2 class="h">Hardest Working on the Festival Circuit</h2><p class="lede">You've seen them on every lineup. Go see them live.</p>
 <p>None of them are in the KCRDC 20. They're too busy playing. Ranked by how many festival posters they're on from ${esc(fwin.from)} to ${esc(fwin.to)}.</p>
 <div class="scroll"><table class="tbl"><thead><tr><th scope="col">#</th><th scope="col">Artist</th><th scope="col">Festival posters</th><th scope="col">Different festivals</th><th scope="col"><span class="vh">Scale</span></th></tr></thead><tbody>${fw.map((r,i)=>`<tr><td class="num">${i+1}</td><th scope="row">${esc(r.artist)}${kcTag(r.artist)}</th><td class="num">${r.posters}</td><td class="num">${r.festivals}</td><td class="barc"><span class="bar" style="width:${Math.max(3,Math.round(r.posters/fmx*100))}%"></span></td></tr>`).join('')}</tbody></table></div>
-<p class="small0">Counted from the festival lineups listed at the <a href="#festivals">bottom of this page</a>. Missing a poster? Send it.</p></section>`:''}
+<p class="small0">Counted from the <a href="#festivals">festival lineups listed below</a>.</p></section>`:''}
+<section class="sec" id="festivals"><div class="mono" style="color:var(--red)">Festivals on file</div><h2 class="h">The lineups we've counted</h2><p class="lede">${nFest} festivals. ${nLine} lineups. Newer lineups count more toward the KCRDC 20.</p>
+<div class="scroll"><table class="tbl fest"><thead><tr><th scope="col">Festival</th><th scope="col">Where</th><th scope="col">Years included</th></tr></thead><tbody>${festRows}</tbody></table></div>
+<p class="mono" style="margin-top:12px"><span class="star">&#9733;</span> Abby's picks</p>
+<div class="ask"><div><h3>Missing a poster? Send it.</h3><p>See a festival or a year that's not here? Send us the band poster and we'll add it. All the help is welcome, and appreciated.</p></div><a class="btn" href="${esc(L.instagram)}">DM us on Instagram</a></div></section>
 
 ${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="color:var(--orange)">On our radar</div><h2 class="h">Rising on YouTube</h2><p class="lede">Turns out the music video didn't die with MTV. These artists are showing some impressive YouTube numbers but aren't in the top 20.</p>
 <div class="yt">${ry.map(r=>`<a class="ytc" href="https://www.youtube.com/results?search_query=${encodeURIComponent(r.artist)}" target="_blank" rel="noopener"><h3>${esc(r.artist)}</h3><p class="mono">${fmtN(r.subscribers)} subscribers</p><p class="mono dim">${fmtN(r.views)} total views</p><p class="mono go">Watch on YouTube &rarr;</p></a>`).join('')}</div>
@@ -157,10 +161,6 @@ ${ry.length?`<section class="sec dark" id="youtube"><div class="mono" style="col
 <div class="lc" style="border-color:var(--black)"><h3>Media and social nods</h3><p><a href="https://countrycentral.com/cc50/">Country Central CC50</a> and the <a href="https://www.959theranch.com/">95.9 The Ranch</a> Top 12.</p><div class="mono" style="color:var(--red)">Live</div></div>
 <div class="lc" style="border-color:var(--olive)"><h3>Radio charts</h3><p>Weekly radio spins from chart services and stations.</p><div class="mono">Permission pending</div></div></div></section>
 
-<section class="sec" id="festivals"><div class="mono" style="color:var(--red)">Festivals on file</div><h2 class="h">The lineups we've counted</h2><p class="lede">${nFest} festivals. ${nLine} lineups. Newer lineups count more toward the KCRDC 20.</p>
-<div class="scroll"><table class="tbl fest"><thead><tr><th scope="col">Festival</th><th scope="col">Where</th><th scope="col">Years included</th></tr></thead><tbody>${festRows}</tbody></table></div>
-<p class="mono" style="margin-top:12px"><span class="star">&#9733;</span> Abby's picks</p>
-<div class="ask"><div><h3>Missing a poster? Send it.</h3><p>See a festival or a year that's not here? Send us the band poster and we'll add it. All the help is welcome, and appreciated.</p></div><a class="btn" href="${esc(L.instagram)}">DM us on Instagram</a></div></section>
 <section class="sec dark pl" id="playlist"><div class="mono" style="color:var(--orange)">Abby's playlist</div><h2 class="h">Red Dirt Morning Motivation</h2>
 <div class="pl-grid"><a class="pl-cover" href="https://open.spotify.com/playlist/6ALfk41LyezcTCFpVJ1Gvc"><img src="/img/red-dirt-morning-motivation.jpg" alt="Red Dirt Morning Motivation playlist cover: the KCRDC Kansas City Red Dirt Club logo on a blue gradient" width="900" height="890" loading="lazy"></a>
 <div class="prose"><p class="lede">This curated playlist isn't necessarily a top 20. It's music with momentum. Driving beats, instrumental jams, rhythmic energy and buildups. Music researchers call the amount of musical activity happening over time <i>event density</i>.</p>
