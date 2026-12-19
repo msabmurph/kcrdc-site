@@ -83,11 +83,12 @@ const k20Rows=(list)=>list.map(e=>`<li class="k20"><span class="rk">${e.rank}</s
 function chartsPage(){
   if(!K20||!K20.entries||!K20.entries.length)return`<section class="sec"><div class="mono" style="color:var(--red)">The Charts</div><h1 class="big">The KCRDC 20</h1><div class="empty">The first edition is on its way. Check back soon.</div></section>`;
   const fest=(charts.festivals||[]).reduce((m,f)=>{const key=f.name.startsWith('Hwy 30')?'Hwy 30':f.name;(m[key]=m[key]||[]).push(f);return m;},{});
-  const festRows=Object.keys(fest).sort().map(k=>{const fs_=fest[k],main=fs_.find(f=>f.name===k)||fs_[0],extra=fs_.filter(f=>f!==main);
+  const ENDED=['Hwy 30'],frank=k=>k==='Mile 0 Fest'?0:STARRED.includes(k)?1:ENDED.includes(k)?3:2;
+  const festRows=Object.keys(fest).sort((a,b)=>frank(a)-frank(b)||a.localeCompare(b)).map(k=>{const fs_=fest[k],main=fs_.find(f=>f.name===k)||fs_[0],extra=fs_.filter(f=>f!==main);
     const place=main.city?main.city+', '+main.state:(PLACES[k]||'');
     const years=main.years+(extra.length?', plus the '+extra.map(x=>x.years+' '+x.name.replace(k,'').trim()+(x.city?' ('+x.city+', '+x.state+')':'')).join(', '):'');
     const star=STARRED.includes(k);
-    return`<tr${star?' class="fav"':''}><th scope="row">${star?'<span class="star" aria-label="Abby\'s pick">&#9733;</span> ':''}${esc(k)}</th><td>${esc(place)}</td><td>${esc(years)}</td></tr>`;}).join('');
+    return`<tr${star?' class="fav"':''}><th scope="row">${star?'<span class="star" aria-label="Abby\'s pick">&#9733;</span> ':''}${esc(k)}${ENDED.includes(k)?' <span class="ended">No longer running</span>':''}</th><td>${esc(place)}</td><td>${esc(years)}</td></tr>`;}).join('');
   const nFest=Object.keys(fest).length,nLine=(charts.festivals||[]).reduce((s,f)=>s+f.lineups,0);
   const rl=charts.rising_listeners||[],ry=charts.rising_youtube||[],mx=Math.max(1,...rl.map(r=>r.listeners));
   const lDates=[...new Set(rl.map(r=>fmtD(r.date)))].join(' and '),yDate=ry[0]?fmtD(ry[0].date):'';
