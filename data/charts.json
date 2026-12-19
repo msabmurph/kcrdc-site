@@ -300,11 +300,25 @@
    "lineups": 6
   },
   {
+   "city": "Louisville",
+   "name": "Bourbon & Beyond",
+   "state": "KY",
+   "years": "2022, 2023, 2024, 2025, 2026",
+   "lineups": 5
+  },
+  {
    "city": "Challis",
    "name": "Braun Brothers Reunion",
    "state": "ID",
    "years": "2024, 2025, 2026",
    "lineups": 3
+  },
+  {
+   "city": "Stillwater",
+   "name": "Calf Fry",
+   "state": "OK",
+   "years": "2022, 2023, 2024, 2025, 2026, 2027",
+   "lineups": 6
   },
   {
    "city": "Gonzales",
@@ -338,22 +352,22 @@
    "city": "Pendleton",
    "name": "Jackalope Jamboree",
    "state": "OR",
-   "years": "2023, 2024, 2025, 2026, 2027",
-   "lineups": 5
+   "years": "2022, 2023, 2024, 2025, 2026, 2027",
+   "lineups": 6
   },
   {
    "city": "Stephenville",
    "name": "Larry Joe Taylor's Texas Music Festival",
    "state": "TX",
-   "years": "2023, 2024, 2025, 2026",
-   "lineups": 4
+   "years": "2022, 2023, 2024, 2025, 2026",
+   "lineups": 5
   },
   {
    "city": "Pineville",
    "name": "Laurel Cove",
    "state": "KY",
-   "years": "2023, 2024, 2025, 2026",
-   "lineups": 4
+   "years": "2022, 2023, 2024, 2025, 2026",
+   "lineups": 5
   },
   {
    "city": "Tahlequah",
@@ -375,6 +389,13 @@
    "state": "TN",
    "years": "2025, 2026",
    "lineups": 2
+  },
+  {
+   "city": "Abilene",
+   "name": "Outlaws & Legends",
+   "state": "TX",
+   "years": "2022, 2023, 2024, 2025, 2026, 2027",
+   "lineups": 6
   },
   {
    "city": "Fort Smith",
@@ -408,8 +429,8 @@
    "city": "Steamboat Springs",
    "name": "The MusicFest",
    "state": "CO",
-   "years": "2023, 2024, 2025, 2026, 2027",
-   "lineups": 5
+   "years": "2022, 2023, 2024, 2025, 2026, 2027",
+   "lineups": 6
   },
   {
    "city": "Georgetown",
@@ -429,8 +450,8 @@
    "city": "Whitefish",
    "name": "Under the Big Sky",
    "state": "MT",
-   "years": "2023, 2024, 2025, 2026, 2027",
-   "lineups": 5
+   "years": "2022, 2023, 2024, 2025, 2026, 2027",
+   "lineups": 6
   }
  ],
  "abbys_picks": [
@@ -441,7 +462,7 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2026-12-19T02:53:37.522335+00:00",
+ "generated_at": "2026-12-19T03:36:51.66159+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",
@@ -506,78 +527,78 @@
  ],
  "festival_window": {
   "to": 2027,
-  "from": 2024
+  "from": 2022
  },
  "festival_workers": [
   {
-   "artist": "Josh Weathers",
-   "posters": 11,
-   "festivals": 6,
-   "last_year": 2027,
-   "first_year": 2024
-  },
-  {
-   "artist": "Django Walker",
-   "posters": 10,
+   "artist": "Kevin Fowler",
+   "posters": 18,
    "festivals": 5,
    "last_year": 2027,
-   "first_year": 2024
+   "first_year": 2022
+  },
+  {
+   "artist": "Josh Weathers",
+   "posters": 13,
+   "festivals": 7,
+   "last_year": 2027,
+   "first_year": 2022
   },
   {
    "artist": "Jason Eady",
-   "posters": 9,
+   "posters": 13,
    "festivals": 3,
    "last_year": 2027,
-   "first_year": 2024
+   "first_year": 2022
   },
   {
    "artist": "Max & Heather Stalling",
-   "posters": 9,
+   "posters": 13,
    "festivals": 3,
    "last_year": 2027,
-   "first_year": 2024
+   "first_year": 2022
   },
   {
-   "artist": "Pony Bradshaw",
-   "posters": 8,
-   "festivals": 8,
+   "artist": "Slade Coulter",
+   "posters": 11,
+   "festivals": 6,
    "last_year": 2027,
-   "first_year": 2024
+   "first_year": 2022
   },
   {
-   "artist": "Kevin Fowler",
-   "posters": 7,
-   "festivals": 4,
+   "artist": "Dalton Domino",
+   "posters": 11,
+   "festivals": 5,
    "last_year": 2027,
-   "first_year": 2024
+   "first_year": 2022
+  },
+  {
+   "artist": "Django Walker",
+   "posters": 11,
+   "festivals": 5,
+   "last_year": 2027,
+   "first_year": 2022
   },
   {
    "artist": "Midnight River Choir",
-   "posters": 7,
-   "festivals": 3,
+   "posters": 11,
+   "festivals": 4,
    "last_year": 2027,
-   "first_year": 2024
+   "first_year": 2022
   },
   {
    "artist": "Walt Wilkins",
-   "posters": 7,
+   "posters": 11,
    "festivals": 3,
    "last_year": 2027,
-   "first_year": 2024
+   "first_year": 2022
   },
   {
-   "artist": "Ty Myers",
-   "posters": 6,
-   "festivals": 6,
+   "artist": "Pony Bradshaw",
+   "posters": 10,
+   "festivals": 10,
    "last_year": 2027,
-   "first_year": 2025
-  },
-  {
-   "artist": "Maggie Antone",
-   "posters": 6,
-   "festivals": 4,
-   "last_year": 2026,
-   "first_year": 2024
+   "first_year": 2023
   }
  ],
  "rising_listeners": [
@@ -693,11 +714,11 @@
    "lineups": [
     {
      "year": 2024,
-     "count": 3
+     "count": 4
     },
     {
      "year": 2025,
-     "count": 3
+     "count": 4
     },
     {
      "year": 2026,
