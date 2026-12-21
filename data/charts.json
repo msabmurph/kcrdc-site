@@ -182,7 +182,7 @@
     "lane": null,
     "peak": 10,
     "rank": 10,
-    "artist": "The Creekers",
+    "artist": "The Wilder Blue",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -192,7 +192,7 @@
     "lane": null,
     "peak": 11,
     "rank": 11,
-    "artist": "The Wilder Blue",
+    "artist": "The Creekers",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -534,7 +534,7 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2026-12-20T04:50:58.953422+00:00",
+ "generated_at": "2026-12-21T04:04:44.791255+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",
@@ -869,14 +869,14 @@
    },
    {
     "rank": 10,
-    "artist": "The Creekers",
+    "artist": "The Wilder Blue",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 11,
-    "artist": "The Wilder Blue",
+    "artist": "The Creekers",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -988,14 +988,14 @@
    },
    {
     "rank": 27,
-    "artist": "Maggie Antone",
+    "artist": "The Droptines",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 28,
-    "artist": "The Droptines",
+    "artist": "Maggie Antone",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -1009,14 +1009,14 @@
    },
    {
     "rank": 30,
-    "artist": "Them Dirty Roses",
+    "artist": "Lucero",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 31,
-    "artist": "Lucero",
+    "artist": "Them Dirty Roses",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -1072,84 +1072,84 @@
    },
    {
     "rank": 39,
-    "artist": "The Steel Woods",
+    "artist": "Nathaniel Rateliff",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 40,
-    "artist": "The Dead South",
+    "artist": "Gary Clark Jr.",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 41,
-    "artist": "Josh Ward",
+    "artist": "The Dead South",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 42,
-    "artist": "Pecos & the Rooftops",
+    "artist": "The Steel Woods",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 43,
-    "artist": "Walt Wilkins",
+    "artist": "Josh Ward",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 44,
-    "artist": "Gavin Adcock",
+    "artist": "Pecos & the Rooftops",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 45,
-    "artist": "Django Walker",
+    "artist": "The Mavericks",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 46,
-    "artist": "The Lowdown Drifters",
+    "artist": "Walt Wilkins",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 47,
-    "artist": "Colter Wall",
+    "artist": "Django Walker",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 48,
-    "artist": "Margo Price",
+    "artist": "Gavin Adcock",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 49,
-    "artist": "Dexter & The Moonrocks",
+    "artist": "The Lowdown Drifters",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 50,
-    "artist": "William Beckmann",
+    "artist": "Colter Wall",
     "is_new": false,
     "movement": null,
     "previous_rank": null
