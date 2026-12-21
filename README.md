@@ -15,6 +15,7 @@ A simple static site. Cloudflare builds it from GitHub. No coding needed to run 
 ## What updates itself
 - Shows: your public Google Calendar is checked every hour. Past shows disappear on their own.
 - Interviews: every video in your Outlaws & Overshares Interviews playlist shows up on the site.
+- Festivals: the festival hub at /festivals/ pulls fresh lineups from Supabase every hour (data/festivals.json).
 
 ## What you edit (click a file in GitHub, then the pencil icon, then Commit)
 - `site.json`: links, merch wording, nonprofit line. Empty values stay hidden.

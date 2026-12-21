@@ -1,0 +1,293 @@
+<div class="fhub">
+<style>
+.hero{padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(68px,11vw,150px);line-height:.88}
+.hero h1 span{color:var(--org);display:block}
+.hero p{font-size:21px;margin:20px 0 28px;max-width:24em}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:28px}
+.big3 b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(44px,6vw,76px);line-height:1;color:var(--org)}
+.big3 span{font-size:15px;font-weight:600}
+.hbars{display:flex;align-items:flex-end;gap:6px;height:170px;border-bottom:2px solid var(--cream)}
+.hbars div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;height:100%}
+.hbars i{display:block;width:100%;background:var(--cream)}
+.hbars i.ann{background:none;border:2px dashed var(--cream)}
+.hbars span{font-size:12px;font-weight:700}
+.hyrs{display:flex;gap:6px;margin-top:6px}
+.hyrs span{flex:1;text-align:center;font-size:11px;color:var(--mute)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero" aria-labelledby="hero-h">
+<div class="wrap">
+<div>
+<h1 id="hero-h">Find your <span>festival.</span></h1>
+<p>Festivals are where this music lives. Let's get you to one.</p>
+<div class="acts">
+<a class="btn fill" href="#match">Find my festival</a>
+<a class="btn" href="#lookup">Look up a lineup</a>
+</div>
+</div>
+<figure style="margin:0" aria-labelledby="hcap">
+<div class="big3" id="big3"></div>
+<div class="hbars" id="hbars" role="img" aria-label="Lineups loaded per year"></div>
+<div class="hyrs" id="hyrs"></div>
+<figcaption id="hcap" class="note" style="margin-top:10px">Lineups we've loaded, by year. Dashed = announced so far.</figcaption>
+</figure>
+</div>
+</section>
+
+<style>
+#favorites{background:var(--red)}
+.favs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:32px}
+.fav{background:var(--blk);padding:22px;display:flex;flex-direction:column;gap:14px}
+.fav .best{font-family:Anton,Impact,sans-serif;font-size:15px;letter-spacing:.5px;text-transform:uppercase;color:var(--org2)}
+.fav h3{font-size:36px;display:flex;gap:8px;align-items:center}
+.fav .why{font-size:18px;margin:0}
+.mini{display:flex;align-items:flex-end;gap:3px;height:70px}
+.mini>div{flex:1;display:flex;flex-direction:column-reverse;height:100%}
+.mini i{display:block;width:100%}
+.mini .gap{border-bottom:2px dashed #6B6255;height:0}
+.minix{display:flex;justify-content:space-between;font-size:11px;color:var(--mute);margin-top:4px}
+.fnums{display:grid;grid-template-columns:1fr 1fr;gap:12px;border-top:1px solid var(--line);padding-top:12px}
+.fnums b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:40px;line-height:1}
+.fnums span{font-size:13px;color:var(--mute)}
+.tip{font-size:15px;display:flex;gap:8px;align-items:flex-start}
+.tip svg{flex:none;margin-top:3px}
+.star{width:20px;height:20px;flex:none}
+</style>
+<section id="favorites" aria-labelledby="fav-h">
+<div class="wrap">
+<h2 id="fav-h">Abby's five.</h2>
+<div class="favs" id="favs"></div>
+</div>
+</section>
+
+<style>
+#match .types{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0}
+#match .types button{min-height:48px;padding:0 18px;border:2px solid var(--cream);background:none;color:var(--cream);font-weight:700;cursor:pointer}
+#match .types button[aria-pressed=true]{background:var(--cream);color:var(--ink)}
+.matchout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:36px;border-top:1px solid var(--line);padding-top:28px}
+.matchout h3{font-size:40px;color:var(--org)}
+.mlist{list-style:none;margin:0;padding:0}
+.mlist li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding:14px 0;align-items:baseline;flex-wrap:wrap}
+.mlist a{font-weight:700;font-size:19px;display:inline-flex;gap:6px;align-items:center}
+@media(max-width:760px){.matchout{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="match" aria-labelledby="match-h">
+<div class="wrap">
+<h2 id="match-h">What kind of fan are you?</h2>
+<div class="types" role="group" aria-label="Fan types" id="types"></div>
+<div class="matchout" id="matchout" aria-live="polite"><p class="note">Loading lineups…</p></div>
+</div>
+</section>
+
+<style>
+#lookup{padding-bottom:36px;border-top:1px solid var(--line)}
+.finder{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:flex-end;padding:22px;background:var(--blk2);border:1px solid var(--line);margin-top:24px}
+.seg{border:0;margin:0;padding:0}
+.seg legend{font-size:13px;color:var(--mute);padding:0;margin-bottom:8px;font-weight:600}
+.seg div{display:flex}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{display:flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid var(--cream);font-weight:700;cursor:pointer}
+.seg label+input+label{border-left:0}
+.seg input:checked+label{background:var(--cream);color:var(--ink)}
+.seg input:focus-visible+label{outline:3px solid var(--org);outline-offset:2px}
+.field{display:flex;flex-direction:column;gap:8px;flex:1;min-width:min(100%,280px);position:relative}
+.field label{font-size:13px;color:var(--mute);font-weight:600}
+.field select,.field input{min-height:52px;padding:0 14px;font-size:18px;font-weight:700;background:var(--blk);color:var(--cream);border:2px solid var(--cream);border-radius:0;width:100%}
+.opts{position:absolute;top:100%;left:0;right:0;z-index:4;margin:0;padding:0;list-style:none;background:var(--blk);border:2px solid var(--cream);border-top:0;max-height:320px;overflow:auto}
+.opts li{padding:12px 14px;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.opts li[aria-selected=true],.opts li:hover{background:var(--cream);color:var(--ink)}
+.opts .c{font-size:13px;opacity:.8}
+</style>
+<section id="lookup" aria-labelledby="look-h">
+<div class="wrap">
+<h2 id="look-h">Look it up.</h2>
+<div class="finder">
+<fieldset class="seg">
+<legend>Look up</legend>
+<div>
+<input type="radio" name="mode" id="m-f" value="f" checked><label for="m-f">Festival</label>
+<input type="radio" name="mode" id="m-a" value="a"><label for="m-a">Artist</label>
+</div>
+</fieldset>
+<div class="field" id="ff">
+<label for="fsel">Festival</label>
+<select id="fsel"><option>Loading…</option></select>
+</div>
+<div class="field" id="af" hidden>
+<label for="asel">Artist</label>
+<input id="asel" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="aopts" autocomplete="off" placeholder="Start typing a name">
+<ul class="opts" id="aopts" role="listbox" aria-label="Matching artists" hidden></ul>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+#view{padding:20px 0 80px}
+.vh{display:flex;flex-direction:column;gap:12px;margin-bottom:36px}
+.vh h2{font-size:clamp(52px,9vw,120px);line-height:.9}
+.vh .kick{display:flex;gap:8px;align-items:center;font-weight:700;font-size:15px}
+.vh p{font-size:19px;max-width:40em;margin:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font-size:13px;font-weight:700;padding:7px 11px;border:2px solid var(--cream)}
+.chip.on{background:var(--cream);color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;margin-bottom:56px}
+.stat{border-top:3px solid var(--org);padding-top:14px}
+.stat b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(56px,7vw,88px);line-height:1;color:var(--org);margin-bottom:8px}
+.blk{margin-bottom:56px}
+.blk h3{font-size:clamp(28px,3.4vw,38px);color:var(--org);margin-bottom:12px}
+.legend{display:flex;gap:8px 20px;flex-wrap:wrap;font-size:14px;margin-bottom:14px;align-items:center}
+.legend span{display:flex;gap:8px;align-items:center}
+.sw{width:16px;height:16px;flex:none}
+.yrow{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,240px);gap:14px;align-items:center;padding:6px 0}
+.yrow .y{font-family:Anton,Impact,sans-serif;font-size:28px}
+.bar{display:flex;height:28px}
+.bar i{display:block;height:100%}
+.bar.none{border:2px dashed #6B6255}
+.yrow .t{font-size:13px;color:var(--mute)}
+@media(max-width:700px){.yrow{grid-template-columns:52px minmax(0,1fr)}.yrow .t{grid-column:2}.yrow .y{font-size:22px}}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:start}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.wall>div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding:12px 0}
+.wall .y{font-family:Anton,Impact,sans-serif;font-size:26px}
+.names{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-weight:700}
+.nm{display:inline-flex;gap:7px;align-items:center}
+.tag{font-size:11px;font-weight:700;padding:2px 6px;border:1px solid var(--mute);color:var(--mute)}
+.tag.h{background:var(--org);border-color:var(--org);color:var(--ink)}
+.key{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;font-size:15px;padding:12px 14px;background:var(--blk2);margin-bottom:10px}
+.key span{display:inline-flex;gap:8px;align-items:center}
+.reg{list-style:none;margin:0;padding:0}
+.reg li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:12px 0;font-weight:700;flex-wrap:wrap}
+.reg .t{font-weight:400;font-size:14px;color:var(--mute)}
+.aw3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:8px 0 28px}
+.aw3 b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(56px,7vw,88px);line-height:1;color:var(--org)}
+.aw3 span{font-weight:600}
+.aw-t{height:8px;background:var(--line);margin:10px 0}
+.aw-t i{display:block;height:100%;background:var(--org)}
+@media(max-width:700px){.aw3{grid-template-columns:minmax(0,1fr);gap:20px}}
+.early .tag{display:inline-block;vertical-align:middle;white-space:nowrap}
+.early{list-style:none;margin:0;padding:0}
+.early li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) minmax(0,1.5fr);gap:6px 24px;align-items:center;border-top:1px solid var(--line);padding:16px 0}
+.early .jump{display:flex;align-items:center;gap:10px;font-family:Anton,Impact,sans-serif;font-size:30px;line-height:1}
+.early .jump i{flex:1;max-width:36px;border-top:3px solid var(--org)}
+.early .jump b{font-weight:400;color:var(--org)}
+.early .jump small{display:block;font:600 13px/1.4 'Libre Franklin',system-ui,sans-serif;color:var(--mute)}
+.early .jump i{margin-top:18px}
+.early .who{font-weight:700;font-size:20px}
+.early .won{font-size:15px}
+.early .won span{display:block}
+.early .won .note{margin-top:2px}
+@media(max-width:700px){.early li{grid-template-columns:minmax(0,1fr)}.early .jump i{flex:none;width:36px}}
+details{border-top:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:12px;font-weight:700}
+summary .y{font-family:Anton,Impact,sans-serif;font-size:24px;font-weight:400}
+details .names{padding:4px 0 16px;font-weight:600;font-size:16px}
+.alink{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#8A8070;cursor:pointer;text-align:left}
+.alink:hover{text-decoration-color:var(--org)}
+.aview{background:var(--cream);color:var(--ink);padding:48px 0 72px}
+.aview .chip{border-color:var(--ink)}.aview .chip.on{background:var(--ink);color:var(--cream)}
+.aview .blk h3{color:var(--red)}
+.aview .note{color:#4A4339}
+.aview :focus-visible{outline-color:var(--red)}
+.sfav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}
+.sfav>div{background:var(--blk);color:var(--cream);padding:16px;display:flex;flex-direction:column;gap:6px}
+.sfav>div.no{background:none;color:var(--ink);border:2px dashed var(--ink)}
+.sfav b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:44px;line-height:1}
+.climb{display:flex;gap:10px;align-items:flex-end;height:240px;border-bottom:2px solid var(--ink)}
+.climb>div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:100%}
+.climb i{display:block;width:100%;background:var(--ink)}
+.climb i.pk{background:var(--red)}
+.climb i.ann{background:none;border:2px dashed var(--ink)}
+.climb i.zero{height:4px!important;background:none;border-top:2px dashed #8A8070}
+.climb span{font-family:Anton,Impact,sans-serif;font-size:22px}
+.cyrs{display:flex;gap:10px;margin-top:8px}
+.cyrs span{flex:1;text-align:center;font-family:Anton,Impact,sans-serif;font-size:clamp(14px,2vw,22px)}
+.stubs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:20px 12px;align-items:start}
+.scol{display:flex;flex-direction:column;gap:8px}
+.scol .y{font-family:Anton,Impact,sans-serif;font-size:34px;line-height:1}
+.stub{display:flex;background:var(--blk);color:var(--cream);min-height:58px}
+.stub .n{flex:1;display:flex;align-items:center;gap:6px;padding:8px 10px;font-family:'Space Mono',ui-monospace,monospace;font-size:12px;line-height:1.3;text-transform:uppercase}
+.stub .yy{width:38px;flex:none;border-left:2px dashed var(--cream);display:flex;align-items:center;justify-content:center;font-family:'Space Mono',ui-monospace,monospace;font-size:12px}
+.stub.ann{background:var(--cream);color:var(--ink);border:2px dashed var(--ink)}.stub.ann .yy{border-left-color:var(--ink)}
+.stub .n button{all:unset;cursor:pointer}
+.stub .n button:focus-visible{outline:3px solid var(--org)}
+.empty{min-height:58px;border:2px dashed #8A8070;display:flex;align-items:center;padding:8px 10px;font-size:13px;color:#4A4339}
+</style>
+<div id="view" aria-live="polite"><div class="wrap"><p class="note">Loading lineups…</p></div></div>
+
+<style>
+#first{background:var(--blk2);border-top:1px solid var(--line)}
+.steps{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
+.steps li{border-top:4px solid var(--org);padding-top:14px}
+.steps h3{font-size:28px;margin-bottom:6px}
+.steps p{margin:0}
+</style>
+<section id="first" aria-labelledby="first-h">
+<div class="wrap">
+<h2 id="first-h">First festival? Easy.</h2>
+<ol class="steps">
+<li><h3>Pick the vibe</h3><p>Field, beach, boat or small town. Start there.</p></li>
+<li><h3>Camp or crash</h3><p>Camping is half the party. A hotel means sleep.</p></li>
+<li><h3>Budget the trip</h3><p>The ticket is the cover charge. Travel and beds are the real number.</p></li>
+<li><h3>Go solo anyway</h3><p>Most of my festival friends started as strangers.</p></li>
+</ol>
+</div>
+</section>
+
+<style>
+#work{background:var(--cream);color:var(--ink)}
+#work .lead{font-size:21px;max-width:36em;margin:16px 0 0}
+.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;margin-top:40px}
+.offer h3{font-size:36px;color:var(--red);margin-bottom:8px}
+.offer .sub{margin:0 0 4px;font-weight:600}
+.offer dl{margin:0}
+.offer dt{font-weight:700;font-size:18px;margin-top:16px}
+.offer dd{margin:4px 0 0}
+.fine{margin-top:40px;border-top:4px solid var(--ink);padding-top:18px;font-size:19px;max-width:40em}
+.mail{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:24px}
+.mail a.btn{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.mail b{font-size:18px;word-break:break-all}
+#work :focus-visible{outline-color:var(--red)}
+@media(max-width:760px){.offer{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work" aria-labelledby="work-h">
+<div class="wrap">
+<h2 id="work-h">Festivals: let's talk 2027.</h2>
+<p class="lead">I'm on the road in 2027, hitting as many festivals as I can. I don't book artists. I watch who's rising, back it up with data and tell fans where to be.</p>
+<div class="offer">
+<div>
+<h3>Media credential</h3>
+<p class="sub">My festival coverage is nonprofit work through Backporch Sound Collective, to lift up artists and keep this genre thriving.</p>
+<dl>
+<dt>Boots-on-the-ground coverage</dt><dd>Real photos and stories for fans who plan their year around festival season.</dd>
+<dt>Artist interviews</dt><dd>Outlaws &amp; Overshares sits down with the people on your poster. The stories fans actually share.</dd>
+<dt>Your booking record, on the record</dt><dd>A KCRDC scorecard of the acts on your past lineups who blew up or took home trophies later. Real lineup and award data. Made to share.</dd>
+</dl>
+</div>
+<div>
+<h3>Hire me</h3>
+<p class="sub">Analytics for festivals that want to grow on purpose.</p>
+<dl>
+<dt>Fan behavior</dt><dd>Who buys, who comes back, and what keeps them coming.</dd>
+<dt>Revenue opportunities</dt><dd>Where the money is hiding in your ticket tiers, add-ons and timing.</dd>
+<dt>Sponsor activations</dt><dd>Ideas that move revenue or engagement, plus the numbers to prove it.</dd>
+</dl>
+</div>
+</div>
+<p class="fine">Every festival gets judged the same way, pass or no pass. A credential gets me in the gate. It doesn't buy a review. That's why fans trust what I say about you.</p>
+<div class="mail">
+<a class="btn" href="mailto:backporchsoundcollective@gmail.com?subject=KCRDC%202027%20festival">Email Abby</a>
+<b>backporchsoundcollective@gmail.com</b>
+</div>
+</div>
+</section>
+<section class="fnotes" style="padding:28px 0 40px;border-top:1px solid var(--line)">
+<div class="wrap">
+<p class="note" id="asof">From public festival lineups KCRDC has loaded.</p>
+<p class="note">A blank year means nothing loaded, not nobody played. Headliner, OG and Get 'Em Before the Big Stage are KCRDC editorial lists. No fee or ticket data.</p>
+
+</div>
+</section></div>

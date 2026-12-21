@@ -54,7 +54,7 @@ const player=i=>i.yt?`<button class="thumb" data-yt="${i.yt}" data-title="${esc(
 
 let merch=[];try{merch=JSON.parse(fs.readFileSync(path.join(ROOT,'content/merch.json'),'utf8'));}catch{}
 /* ---------- layout ---------- */
-const nav=[['/shows/','Find a Show'],['/charts/','The Charts'],['/outlaws-and-overshares/','Outlaws & Overshares'],['/community/','Community'],['/merch/','The Merch Table'],['/backporch/','Backporch']];
+const nav=[['/shows/','Find a Show'],['/charts/','The Charts'],['/festivals/','Festivals'],['/outlaws-and-overshares/','Outlaws & Overshares'],['/community/','Community'],['/merch/','The Merch Table'],['/backporch/','Backporch']];
 function page({title,desc,p,body,ld,og,ogTitle,ogSize}){const url=site.url+p,t=title?title+' | KCRDC':'KCRDC | Kansas City Red Dirt Club';
   return`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t)}</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:site_name" content="Kansas City Red Dirt Club"><meta property="og:title" content="${esc(ogTitle||t)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${esc(og||site.url+'/logo.png')}">${ogSize?`<meta property="og:image:width" content="${ogSize[0]}"><meta property="og:image:height" content="${ogSize[1]}"><meta property="og:image:alt" content="${esc(ogTitle||t)}"><meta name="twitter:image" content="${esc(og)}">`:''}<meta name="twitter:card" content="summary_large_image">
@@ -277,8 +277,21 @@ write('backporch/index.html',page({title:'Backporch Sound Collective',desc:'Back
 <p class="lede">Every donation gets one. Any amount. It's the fastest way to get your hands on one, and it helps keep the music alive.</p>
 <p class="prose" style="margin-top:14px">Magnets come with a QR code. Scan it and show us where yours ended up.</p>
 ${L.donate?'<div class="row"><a class="btn" href="'+esc(L.donate)+'">Donate, pick your swag</a></div>':''}</section>`}));
+/* ---------- festival hub ---------- */
+// Data: data/festivals.json (hourly from Supabase public.kcrdc_festivals_page). Page: content/festivals.html + public/festivals.css/js.
+// Awards (data/awards.json) only ship once wins are checked against official listings; without the file the trophy case stays hidden.
+let festBody='';try{festBody=fs.readFileSync(path.join(ROOT,'content/festivals.html'),'utf8');}catch{}
+if(festBody&&fs.existsSync(path.join(ROOT,'data/festivals.json'))){
+  fs.mkdirSync(path.join(DIST,'festivals/data'),{recursive:true});
+  fs.copyFileSync(path.join(ROOT,'data/festivals.json'),path.join(DIST,'festivals/data/festivals.json'));
+  if(fs.existsSync(path.join(ROOT,'data/awards.json')))fs.copyFileSync(path.join(ROOT,'data/awards.json'),path.join(DIST,'festivals/data/awards.json'));
+  const FV=crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT,'public/festivals.css'))+fs.readFileSync(path.join(ROOT,'public/festivals.js'))).digest('hex').slice(0,8);
+  write('festivals/index.html',page({title:'Festivals',desc:'Find your festival. Abby\'s five favorites, lineups year by year, and every festival stub for the artists in Red Dirt, Texas Country, Americana and Outlaw.',p:'/festivals/',
+    body:'<link rel="stylesheet" href="/festivals.css?v='+FV+'">'+festBody+'<script src="/festivals.js?v='+FV+'" defer></script>'}));
+}
+
 write('404.html',page({title:'Not found',desc:'Page not found.',p:'/404.html',body:`<section class="sec"><h1 style="font-size:clamp(44px,8vw,104px)">Wrong stage.</h1><p class="lede">That page isn't here.</p><div class="row"><a class="btn" href="/">Back to the front</a><a class="btn o" href="/shows/">Find a show</a></div></section>`}));
 
-const urls=['/','/shows/','/charts/','/charts/top-50/','/charts/feedback/','/outlaws-and-overshares/','/community/','/merch/','/backporch/',...interviews.map(i=>`/outlaws-and-overshares/${i.slug}/`)];
+const urls=['/','/shows/','/charts/','/festivals/','/charts/top-50/','/charts/feedback/','/outlaws-and-overshares/','/community/','/merch/','/backporch/',...interviews.map(i=>`/outlaws-and-overshares/${i.slug}/`)];
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(u=>`<url><loc>${site.url}${u}</loc></url>`).join('')+'</urlset>');
 console.log(`Built ${urls.length+1} pages, ${events.length} upcoming shows, ${interviews.length} interviews.`);
