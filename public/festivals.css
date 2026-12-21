@@ -212,3 +212,5 @@
 
 .fhub .fav h3{font-size:clamp(26px,7vw,34px);overflow-wrap:anywhere}
 
+
+.fhub .mixnote{margin-top:16px;border-left:4px solid var(--org);padding:4px 0 4px 16px;max-width:46em}.fhub .mixnote p{margin:0 0 6px;font-size:17px}.fhub .mixnote .note{font-size:13px}
