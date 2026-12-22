@@ -19,6 +19,8 @@ jobs:
         continue-on-error: true
       - run: node scripts/fetch-festivals.js
         continue-on-error: true
+      - run: node scripts/fetch-nerd.js
+        continue-on-error: true
       - name: Weekly heartbeat (keeps scheduled jobs from being paused)
         run: date -u +%G-W%V > data/heartbeat.txt
       - name: Commit if changed
