@@ -535,7 +535,7 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2026-12-21T20:53:46.977584+00:00",
+ "generated_at": "2026-12-22T03:59:06.439997+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",
@@ -961,14 +961,14 @@
    },
    {
     "rank": 23,
-    "artist": "Colter Wall",
+    "artist": "Sunny Sweeney",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 24,
-    "artist": "Sunny Sweeney",
+    "artist": "Colter Wall",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -989,21 +989,21 @@
    },
    {
     "rank": 27,
-    "artist": "Pecos & the Rooftops",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 28,
     "artist": "Marcus King",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 29,
+    "rank": 28,
     "artist": "Jason Scott & The High Heat",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 29,
+    "artist": "Pecos & the Rooftops",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -1031,28 +1031,28 @@
    },
    {
     "rank": 33,
-    "artist": "Morgan Wade",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 34,
     "artist": "The Dead South",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
+    "rank": 34,
+    "artist": "Kat Hasty",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
     "rank": 35,
-    "artist": "Gary Clark Jr.",
+    "artist": "Morgan Wade",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 36,
-    "artist": "Kat Hasty",
+    "artist": "Gary Clark Jr.",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -1094,14 +1094,14 @@
    },
    {
     "rank": 42,
-    "artist": "Tyce Delk",
+    "artist": "The Droptines",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 43,
-    "artist": "The Droptines",
+    "artist": "Tyce Delk",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -1129,14 +1129,14 @@
    },
    {
     "rank": 47,
-    "artist": "Pony Bradshaw",
+    "artist": "Margo Price",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 48,
-    "artist": "Margo Price",
+    "artist": "Pony Bradshaw",
     "is_new": false,
     "movement": null,
     "previous_rank": null
