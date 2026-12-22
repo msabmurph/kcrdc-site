@@ -108,7 +108,7 @@ function chartsPage(){
 <div><ol class="k20list">${k20Rows(K20.entries)}</ol>${T50.length>20?'<a class="t50link" href="/charts/top-50/">See the expanded Top 50 &rarr;</a>':''}</div></div></section>
 
 <section class="sec dark" id="how"><div class="two"><div><div class="mono" style="color:var(--orange)">The logic</div><h2 class="h">How we built this list</h2><p class="h3 or">Need a new band? These are rising.</p></div>
-<div class="prose"><p>The KCRDC 20 answers one question: <b>who should I be listening to?</b> It's for the names that aren't known in every corner of the country yet.</p>
+<div class="prose"><p>The KCRDC 20 answers one question: <b>who should I be listening to?</b> It's for non-mainstream, yet damn good music.</p>
 <p>Festival lineups and Spotify listeners carry the most weight. Milestone venues, YouTube and a few media and social nods round it out.</p>
 <p>When an artist becomes a name everybody knows, they move up to Known Headliners. Not a snub. A promotion.</p>
 <div class="row"><a class="btn or" href="/charts/how-we-built-it/">Here's the nerd stuff. Read about the logic &rarr;</a></div></div></div></section>
@@ -174,7 +174,7 @@ ${mapRow('The KCRDC 20','Artists on the climb, ranked','This is it','If they get
 write('charts/how-we-built-it/index.html',page({title:'How we built the KCRDC 20',desc:'The nerd stuff: how the KCRDC 20 is scored, who is in the running, and why radio is not part of it yet.',p:'/charts/how-we-built-it/',og:site.url+'/img/og-kcrdc-top-20.png',ogSize:[1200,630],ogTitle:'How we built the KCRDC Top 20',body:`
 <section class="sec dark" id="logic"><div class="two"><div><div class="mono" style="color:var(--orange)"><a href="/charts/" style="color:inherit">The Charts</a> / The nerd stuff</div><h1 class="h">How we built this list</h1><p class="h3 or">Need a new band? These are rising.</p></div>
 <div class="prose"><p>The KCRDC 20 answers one question: <b>who should I be listening to?</b></p>
-<p>It's for the names that aren't known in every corner of the country yet. The ones we want to put in front of the Red Dirt community and say, need a new band? Start here.</p>
+<p>It's for non-mainstream, yet damn good music. The artists we want to put in front of the Red Dirt community and say, need a new band? Start here.</p>
 <p>Here's the test. If I send somebody a Kaitlin Butts song and they say "never heard of her," she's not a headliner yet. But from everything we're seeing, she'll be a household name soon. That's exactly who this list is for.</p>
 <p>The OGs and Known Headliners aren't ranked, and that's on purpose. They're your guide to the staples. People who've loved this genre for years already know their music. If you're new, start there. The KCRDC 20 is for the ones still climbing.</p>
 <p>When an artist becomes a name everybody knows, they move up to Known Headliners. That's the goal. Not a snub. A promotion.</p>
