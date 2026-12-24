@@ -1,2 +1,5 @@
 # Old URL  New URL  301
 # Add redirects for old kcrdc.com pages people share, one per line.
+
+/community /about/ 301
+/community/ /about/ 301
