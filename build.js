@@ -54,7 +54,7 @@ const player=i=>i.yt?`<button class="thumb" data-yt="${i.yt}" data-title="${esc(
 
 let merch=[];try{merch=JSON.parse(fs.readFileSync(path.join(ROOT,'content/merch.json'),'utf8'));}catch{}
 /* ---------- layout ---------- */
-const nav=[['/shows/','Find a Show'],['/charts/','The Charts'],['/festivals/','Festivals'],['/outlaws-and-overshares/','Outlaws & Overshares'],['/merch/','The Merch Table'],['/backporch/','Backporch'],['/about/','About']];
+const nav=[['/shows/','Find a Show'],['/charts/','The Charts'],['/festivals/','Festivals'],['/outlaws-and-overshares/','Outlaws & Overshares'],['/community/','Community'],['/merch/','The Merch Table'],['/backporch/','Backporch']];
 function page({title,desc,p,body,ld,og,ogTitle,ogSize}){const url=site.url+p,t=title?title+' | KCRDC':'KCRDC | Kansas City Red Dirt Club';
   return`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t)}</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:site_name" content="Kansas City Red Dirt Club"><meta property="og:title" content="${esc(ogTitle||t)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${esc(og||site.url+'/logo.png')}">${ogSize?`<meta property="og:image:width" content="${ogSize[0]}"><meta property="og:image:height" content="${ogSize[1]}"><meta property="og:image:alt" content="${esc(ogTitle||t)}"><meta name="twitter:image" content="${esc(og)}">`:''}<meta name="twitter:card" content="summary_large_image">
@@ -285,14 +285,8 @@ interviews.forEach(i=>write(`outlaws-and-overshares/${i.slug}/index.html`,page({
 ${i.quote?'<div class="quote">&ldquo;'+esc(i.quote)+'&rdquo;</div>':''}${i.dek?'<p class="lede">'+esc(i.dek)+'</p>':''}<div class="prose" style="margin-top:20px">${paras(i.body)}${i.rawDesc?linkify(esc(i.rawDesc.slice(0,900))).split(/\n{2,}/).map(p=>'<p>'+p.replace(/\n/g,'<br>')+'</p>').join(''):''}</div>
 ${i.links.length?'<div class="links row">'+i.links.map(l=>`<a class="btn o" href="${esc(l.url)}">${esc(l.label)}</a>`).join('')+'</div>':''}<div class="row"><a class="btn" href="/outlaws-and-overshares/">More interviews</a></div></section>`})));
 
-const HIRE_URL='https://backporchsoundcollective.com/#/artists';
-const hireBand=`<section class="sec" style="background:var(--orange);color:var(--black)"><div class="mono">Book local</div><h2 style="margin-top:10px">Want to hire a local band that plays Red Dirt?</h2><p class="lede">Skip the guesswork. Browse the Backporch artist directory and find Kansas City artists ready to play your show, party or event.</p><div class="row"><a class="btn" href="${HIRE_URL}">Browse the artist directory</a></div></section>`;
-write('about/index.html',page({title:'About',desc:'Meet Abby Murphy, the Kansas City founder behind Kansas City Red Dirt Club and Backporch Sound Collective.',p:'/about/',body:`
-<section class="sec"><div class="mono" style="color:var(--red)">About</div><h1 style="font-size:clamp(44px,8vw,104px);margin-top:10px">Hi, I'm Abby.</h1><p class="lede">I run Kansas City Red Dirt Club and Backporch Sound Collective, the Kansas City nonprofit behind it. KCRDC is where we celebrate the music. Backporch is how we help keep it alive.</p><p class="prose">Your next favorite artist probably isn't on the radio. This site is here to help you find them, find a show and back the venues and people behind Kansas City independent music.</p></section>
-<section class="sec"><div class="mono" style="color:var(--red)">Start here</div><h2 style="margin-top:10px">Find your way around.</h2>
-<ul class="prose" style="margin-top:18px;line-height:1.9"><li><a href="/shows/"><b>Find a Show</b></a>: what's on in Kansas City</li><li><a href="/charts/"><b>The Charts</b></a>: what Red Dirt is playing and who's climbing</li><li><a href="/festivals/"><b>Festivals</b></a>: who's playing where</li><li><a href="/outlaws-and-overshares/"><b>Outlaws &amp; Overshares</b></a>: artist interviews</li><li><a href="/merch/"><b>The Merch Table</b></a>: good shirts, better cause</li><li><a href="/backporch/"><b>Backporch</b></a>: the nonprofit behind KCRDC</li></ul>
-<div class="links row" style="margin-top:22px">${social()}</div></section>
-${hireBand}`}));
+write('community/index.html',page({title:'Community',desc:'Find concert buddies, discover new music and support the venues and people behind Kansas City independent music.',p:'/community/',body:`
+<section class="sec"><div class="mono" style="color:var(--red)">The community</div><h1 style="font-size:clamp(44px,8vw,104px);margin-top:10px">Come for the music. Stay for the people.</h1><p class="lede">Find a concert buddy, share a recommendation, back your local venues. Your next favorite artist probably isn't on the radio.</p><div class="links row">${social()}</div></section>`}));
 write('merch/index.html',page({title:'The Merch Table',desc:site.merchLine,p:'/merch/',body:`
 <section class="sec"><div class="mono" style="color:var(--red)">The merch table</div><h1 style="font-size:clamp(44px,8vw,104px);margin-top:10px">Good shirts. Better cause.</h1><p class="lede">${esc(site.merchLine)}</p><div class="row"><a class="btn" href="${esc(L.bonfire)}">Shop the merch table</a></div>
 ${merch.length?'<div class="merch">'+merch.map(m=>'<a href="'+esc(L.bonfire)+'"><img src="'+esc(m.image)+'" alt="'+esc(m.alt)+'" loading="lazy"><span class="mono">'+esc(m.caption)+'</span></a>').join('')+'</div>':''}
@@ -302,7 +296,6 @@ write('backporch/index.html',page({title:'Backporch Sound Collective',desc:'Back
 <div class="row">${L.backporch?'<a class="btn o" style="color:var(--cream);border-color:var(--cream)" href="'+esc(L.backporch)+'">Visit Backporch</a>':''}</div></section>
 <section class="sec"><div class="mono" style="color:var(--red)">Helping artists on the road</div><h2 style="margin-top:10px">Make Kansas City their favorite stop.</h2>
 <div class="prose" style="margin-top:18px"><p class="lede">Touring independent is a grind. Long drives, small rooms, thin margins.</p><p>Backporch helps artists get seen in Kansas City. We amplify their shows, tell their stories and team up with the people who make a good night happen.</p><p>Our goal is simple. Make this city so good to visit that we're on every tour schedule, and our favorite venues are the first ones booked.</p></div></section>
-${hireBand}
 <section class="sec"><div class="mono" style="color:var(--red)">Businesses that keep independent music alive</div><h2 style="margin-top:10px">Feed an artist. Fuel the scene.</h2>
 <div class="prose" style="margin-top:18px"><p class="lede">Venues and festivals can't do it alone. Neither can we.</p><p>We're looking for restaurants that feed artists before shows, and for businesses that offer discounts to musicians rolling through Kansas City.</p></div>
 <div class="partner"><div class="mono">Our partner</div><h3>Westport IV</h3><p>Offering discounts to touring artists who need a boost after long drives and little downtime.</p></div>
@@ -326,6 +319,6 @@ if(festBody&&fs.existsSync(path.join(ROOT,'data/festivals.json'))){
 
 write('404.html',page({title:'Not found',desc:'Page not found.',p:'/404.html',body:`<section class="sec"><h1 style="font-size:clamp(44px,8vw,104px)">Wrong stage.</h1><p class="lede">That page isn't here.</p><div class="row"><a class="btn" href="/">Back to the front</a><a class="btn o" href="/shows/">Find a show</a></div></section>`}));
 
-const urls=['/','/shows/','/charts/','/festivals/','/charts/top-50/','/charts/how-we-built-it/','/charts/feedback/','/outlaws-and-overshares/','/merch/','/backporch/','/about/',...interviews.map(i=>`/outlaws-and-overshares/${i.slug}/`)];
+const urls=['/','/shows/','/charts/','/festivals/','/charts/top-50/','/charts/how-we-built-it/','/charts/feedback/','/outlaws-and-overshares/','/community/','/merch/','/backporch/',...interviews.map(i=>`/outlaws-and-overshares/${i.slug}/`)];
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(u=>`<url><loc>${site.url}${u}</loc></url>`).join('')+'</urlset>');
 console.log(`Built ${urls.length+1} pages, ${events.length} upcoming shows, ${interviews.length} interviews.`);
