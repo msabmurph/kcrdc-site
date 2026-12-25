@@ -381,24 +381,24 @@
    "milestones": 100
   },
   {
-   "nods": 0,
-   "rank": 39,
-   "artist": "Kolby Cooper",
-   "social": 69.1,
-   "spotify": 66.5,
-   "youtube": 76.8,
-   "festivals": 43.3,
-   "milestones": 88
-  },
-  {
    "nods": 7.5,
-   "rank": 40,
+   "rank": 39,
    "artist": "Tyce Delk",
    "social": 64.8,
    "spotify": 83.5,
    "youtube": 60.6,
    "festivals": 60,
    "milestones": 0
+  },
+  {
+   "nods": 0,
+   "rank": 40,
+   "artist": "Kolby Cooper",
+   "social": 69.1,
+   "spotify": 66.5,
+   "youtube": 76.8,
+   "festivals": 43.3,
+   "milestones": 88
   },
   {
    "nods": 0,
@@ -413,22 +413,22 @@
   {
    "nods": 7.5,
    "rank": 42,
-   "artist": "William Beckmann",
-   "social": 94.6,
-   "spotify": 79,
-   "youtube": 67.2,
-   "festivals": 18.3,
-   "milestones": 100
-  },
-  {
-   "nods": 7.5,
-   "rank": 43,
    "artist": "Josh Weathers",
    "social": 77.3,
    "spotify": 45,
    "youtube": 41.4,
    "festivals": 100,
    "milestones": 0
+  },
+  {
+   "nods": 7.5,
+   "rank": 43,
+   "artist": "William Beckmann",
+   "social": 94.6,
+   "spotify": 79,
+   "youtube": 67.2,
+   "festivals": 18.3,
+   "milestones": 100
   },
   {
    "nods": 0,
