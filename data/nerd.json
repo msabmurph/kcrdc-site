@@ -111,7 +111,7 @@
    "milestones": 12
   },
   {
-   "nods": 44.4,
+   "nods": 47.7,
    "rank": 12,
    "artist": "Dylan Gossett",
    "social": 96.6,
@@ -151,7 +151,7 @@
    "milestones": 48
   },
   {
-   "nods": 13.3,
+   "nods": 20,
    "rank": 16,
    "artist": "American Aquarium",
    "social": 41.1,
@@ -241,8 +241,18 @@
    "milestones": 100
   },
   {
-   "nods": 8.7,
+   "nods": 24.2,
    "rank": 25,
+   "artist": "Jason Scott & The High Heat",
+   "social": 52.5,
+   "spotify": 65.5,
+   "youtube": 48.5,
+   "festivals": 93,
+   "milestones": 0
+  },
+  {
+   "nods": 8.7,
+   "rank": 26,
    "artist": "Buffalo Traffic Jam",
    "social": 85.9,
    "spotify": 99,
@@ -252,23 +262,13 @@
   },
   {
    "nods": 0,
-   "rank": 26,
+   "rank": 27,
    "artist": "Marcus King",
    "social": 93.1,
    "spotify": 92.5,
    "youtube": 88.4,
    "festivals": 33,
    "milestones": 36
-  },
-  {
-   "nods": 17.5,
-   "rank": 27,
-   "artist": "Jason Scott & The High Heat",
-   "social": 52.5,
-   "spotify": 65.5,
-   "youtube": 48.5,
-   "festivals": 93,
-   "milestones": 0
   },
   {
    "nods": 0,
