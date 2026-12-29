@@ -124,7 +124,7 @@
     "lane": null,
     "peak": 4,
     "rank": 4,
-    "artist": "Tanner Usrey",
+    "artist": "Muscadine Bloodline",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -134,7 +134,7 @@
     "lane": null,
     "peak": 5,
     "rank": 5,
-    "artist": "Muscadine Bloodline",
+    "artist": "Tanner Usrey",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -154,7 +154,7 @@
     "lane": null,
     "peak": 7,
     "rank": 7,
-    "artist": "Josh Abbott Band",
+    "artist": "Dylan Gossett",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -164,7 +164,7 @@
     "lane": null,
     "peak": 8,
     "rank": 8,
-    "artist": "Paul Cauthen",
+    "artist": "Waylon Wyatt",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -174,7 +174,7 @@
     "lane": null,
     "peak": 9,
     "rank": 9,
-    "artist": "Waylon Wyatt",
+    "artist": "Josh Abbott Band",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -184,7 +184,7 @@
     "lane": null,
     "peak": 10,
     "rank": 10,
-    "artist": "Josh Meloy",
+    "artist": "Paul Cauthen",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -194,7 +194,7 @@
     "lane": null,
     "peak": 11,
     "rank": 11,
-    "artist": "Ty Myers",
+    "artist": "Josh Meloy",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -204,7 +204,7 @@
     "lane": null,
     "peak": 12,
     "rank": 12,
-    "artist": "Dylan Gossett",
+    "artist": "Ty Myers",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -224,7 +224,7 @@
     "lane": null,
     "peak": 14,
     "rank": 14,
-    "artist": "The Wilder Blue",
+    "artist": "Aaron Watson",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -234,7 +234,7 @@
     "lane": null,
     "peak": 15,
     "rank": 15,
-    "artist": "The Creekers",
+    "artist": "Brent Cobb",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -244,7 +244,7 @@
     "lane": null,
     "peak": 16,
     "rank": 16,
-    "artist": "American Aquarium",
+    "artist": "The Creekers",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -254,7 +254,7 @@
     "lane": null,
     "peak": 17,
     "rank": 17,
-    "artist": "Silverada",
+    "artist": "Gavin Adcock",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -264,17 +264,17 @@
     "lane": null,
     "peak": 18,
     "rank": 18,
-    "artist": "Brent Cobb",
+    "artist": "Colter Wall",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
     "months_on_list": 1
    },
    {
-    "lane": null,
+    "lane": "Gruntry and Shred Dirt",
     "peak": 19,
     "rank": 19,
-    "artist": "Aaron Watson",
+    "artist": "Dexter & The Moonrocks",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -284,7 +284,7 @@
     "lane": null,
     "peak": 20,
     "rank": 20,
-    "artist": "Kevin Fowler",
+    "artist": "American Aquarium",
     "is_new": false,
     "movement": null,
     "previous_rank": null,
@@ -536,7 +536,7 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2026-12-28T05:20:09.654766+00:00",
+ "generated_at": "2026-12-29T23:21:49.08825+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",
@@ -605,6 +605,27 @@
  },
  "festival_workers": [
   {
+   "artist": "Silverada",
+   "posters": 27,
+   "festivals": 16,
+   "last_year": 2027,
+   "first_year": 2022
+  },
+  {
+   "artist": "Kevin Fowler",
+   "posters": 18,
+   "festivals": 5,
+   "last_year": 2027,
+   "first_year": 2022
+  },
+  {
+   "artist": "The Wilder Blue",
+   "posters": 16,
+   "festivals": 11,
+   "last_year": 2027,
+   "first_year": 2022
+  },
+  {
    "artist": "Kolby Cooper",
    "posters": 15,
    "festivals": 9,
@@ -651,27 +672,6 @@
    "posters": 11,
    "festivals": 6,
    "last_year": 2026,
-   "first_year": 2022
-  },
-  {
-   "artist": "Slade Coulter",
-   "posters": 11,
-   "festivals": 6,
-   "last_year": 2027,
-   "first_year": 2022
-  },
-  {
-   "artist": "Them Dirty Roses",
-   "posters": 11,
-   "festivals": 6,
-   "last_year": 2026,
-   "first_year": 2022
-  },
-  {
-   "artist": "Dalton Domino",
-   "posters": 11,
-   "festivals": 5,
-   "last_year": 2027,
    "first_year": 2022
   }
  ],
@@ -829,14 +829,14 @@
    },
    {
     "rank": 4,
-    "artist": "Tanner Usrey",
+    "artist": "Muscadine Bloodline",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 5,
-    "artist": "Muscadine Bloodline",
+    "artist": "Tanner Usrey",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -850,42 +850,42 @@
    },
    {
     "rank": 7,
-    "artist": "Josh Abbott Band",
+    "artist": "Dylan Gossett",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 8,
-    "artist": "Paul Cauthen",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 9,
     "artist": "Waylon Wyatt",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
+    "rank": 9,
+    "artist": "Josh Abbott Band",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
     "rank": 10,
-    "artist": "Josh Meloy",
+    "artist": "Paul Cauthen",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 11,
-    "artist": "Ty Myers",
+    "artist": "Josh Meloy",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 12,
-    "artist": "Dylan Gossett",
+    "artist": "Ty Myers",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -899,84 +899,84 @@
    },
    {
     "rank": 14,
-    "artist": "The Wilder Blue",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 15,
-    "artist": "The Creekers",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 16,
-    "artist": "American Aquarium",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 17,
-    "artist": "Silverada",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 18,
-    "artist": "Brent Cobb",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 19,
     "artist": "Aaron Watson",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 20,
-    "artist": "Kevin Fowler",
+    "rank": 15,
+    "artist": "Brent Cobb",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 21,
+    "rank": 16,
+    "artist": "The Creekers",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 17,
     "artist": "Gavin Adcock",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 22,
-    "artist": "Dexter & The Moonrocks",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 23,
-    "artist": "Vincent Mason",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 24,
+    "rank": 18,
     "artist": "Colter Wall",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
+    "rank": 19,
+    "artist": "Dexter & The Moonrocks",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 20,
+    "artist": "American Aquarium",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 21,
+    "artist": "The Wilder Blue",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 22,
+    "artist": "Vincent Mason",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 23,
+    "artist": "Kameron Marlowe",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 24,
+    "artist": "Marcus King",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
     "rank": 25,
-    "artist": "Jason Scott & The High Heat",
+    "artist": "Silverada",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -990,126 +990,126 @@
    },
    {
     "rank": 27,
-    "artist": "Marcus King",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 28,
-    "artist": "Kashus Culpepper",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 29,
-    "artist": "Kameron Marlowe",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 30,
-    "artist": "Morgan Wade",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 31,
     "artist": "Larry Fleet",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 32,
-    "artist": "Kat Hasty",
+    "rank": 28,
+    "artist": "Morgan Wade",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 33,
-    "artist": "Pecos & the Rooftops",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 34,
-    "artist": "Noeline Hofmann",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 35,
-    "artist": "Tyler Nance",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 36,
+    "rank": 29,
     "artist": "The Dead South",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 37,
-    "artist": "Bayker Blankenship",
+    "rank": 30,
+    "artist": "Kevin Fowler",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 38,
-    "artist": "Sunny Sweeney",
+    "rank": 31,
+    "artist": "Nathaniel Rateliff",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 39,
-    "artist": "Tyce Delk",
+    "rank": 32,
+    "artist": "Pecos & the Rooftops",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 40,
-    "artist": "Kolby Cooper",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 41,
+    "rank": 33,
     "artist": "Gary Clark Jr.",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 42,
-    "artist": "Josh Weathers",
+    "rank": 34,
+    "artist": "Kashus Culpepper",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 43,
+    "rank": 35,
+    "artist": "Bayker Blankenship",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 36,
+    "artist": "Tyler Nance",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 37,
     "artist": "William Beckmann",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
+    "rank": 38,
+    "artist": "Kolby Cooper",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 39,
+    "artist": "Jason Scott & The High Heat",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 40,
+    "artist": "Sunny Sweeney",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 41,
+    "artist": "Noeline Hofmann",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 42,
+    "artist": "Kat Hasty",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 43,
+    "artist": "Tyce Delk",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
     "rank": 44,
-    "artist": "Nathaniel Rateliff",
+    "artist": "Gabriella Rose",
     "is_new": false,
     "movement": null,
     "previous_rank": null
@@ -1123,35 +1123,35 @@
    },
    {
     "rank": 46,
-    "artist": "The Droptines",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 47,
-    "artist": "Gabriella Rose",
-    "is_new": false,
-    "movement": null,
-    "previous_rank": null
-   },
-   {
-    "rank": 48,
     "artist": "Margo Price",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
-    "rank": 49,
+    "rank": 47,
     "artist": "Hayes Carll",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
+    "rank": 48,
+    "artist": "Colby Acuff",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
+    "rank": 49,
+    "artist": "Jamey Johnson",
+    "is_new": false,
+    "movement": null,
+    "previous_rank": null
+   },
+   {
     "rank": 50,
-    "artist": "Wade Forster",
+    "artist": "Josh Weathers",
     "is_new": false,
     "movement": null,
     "previous_rank": null

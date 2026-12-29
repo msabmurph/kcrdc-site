@@ -31,24 +31,24 @@
    "milestones": 100
   },
   {
-   "nods": 0,
+   "nods": 9.6,
    "rank": 4,
+   "artist": "Muscadine Bloodline",
+   "social": 95.9,
+   "spotify": 94,
+   "youtube": 94.9,
+   "festivals": 62.6,
+   "milestones": 84
+  },
+  {
+   "nods": 0,
+   "rank": 5,
    "artist": "Tanner Usrey",
    "social": 62.2,
    "spotify": 87,
    "youtube": 80.8,
    "festivals": 100,
    "milestones": 72
-  },
-  {
-   "nods": 9.6,
-   "rank": 5,
-   "artist": "Muscadine Bloodline",
-   "social": 95.9,
-   "spotify": 94,
-   "youtube": 94.9,
-   "festivals": 63.6,
-   "milestones": 84
   },
   {
    "nods": 13.8,
@@ -61,28 +61,18 @@
    "milestones": 48
   },
   {
-   "nods": 0,
+   "nods": 47.7,
    "rank": 7,
-   "artist": "Josh Abbott Band",
-   "social": 54.6,
-   "spotify": 80,
-   "youtube": 86.4,
-   "festivals": 76.9,
-   "milestones": 100
-  },
-  {
-   "nods": 0,
-   "rank": 8,
-   "artist": "Paul Cauthen",
-   "social": 58.2,
-   "spotify": 88,
-   "youtube": 78.8,
-   "festivals": 68.3,
-   "milestones": 100
+   "artist": "Dylan Gossett",
+   "social": 96.6,
+   "spotify": 94.5,
+   "youtube": 93.4,
+   "festivals": 33.4,
+   "milestones": 60
   },
   {
    "nods": 23.4,
-   "rank": 9,
+   "rank": 8,
    "artist": "Waylon Wyatt",
    "social": 91.9,
    "spotify": 96,
@@ -92,7 +82,27 @@
   },
   {
    "nods": 0,
+   "rank": 9,
+   "artist": "Josh Abbott Band",
+   "social": 54.6,
+   "spotify": 80,
+   "youtube": 86.4,
+   "festivals": 73.9,
+   "milestones": 100
+  },
+  {
+   "nods": 0,
    "rank": 10,
+   "artist": "Paul Cauthen",
+   "social": 58.2,
+   "spotify": 88,
+   "youtube": 78.8,
+   "festivals": 65.3,
+   "milestones": 100
+  },
+  {
+   "nods": 0,
+   "rank": 11,
    "artist": "Josh Meloy",
    "social": 65.7,
    "spotify": 95.5,
@@ -102,23 +112,13 @@
   },
   {
    "nods": 10.8,
-   "rank": 11,
+   "rank": 12,
    "artist": "Ty Myers",
    "social": 95.8,
    "spotify": 97.5,
    "youtube": 91.9,
    "festivals": 60.2,
    "milestones": 12
-  },
-  {
-   "nods": 47.7,
-   "rank": 12,
-   "artist": "Dylan Gossett",
-   "social": 96.6,
-   "spotify": 94.5,
-   "youtube": 93.4,
-   "festivals": 33.4,
-   "milestones": 60
   },
   {
    "nods": 15,
@@ -131,58 +131,8 @@
    "milestones": 60
   },
   {
-   "nods": 0,
+   "nods": 7.5,
    "rank": 14,
-   "artist": "The Wilder Blue",
-   "social": 49.5,
-   "spotify": 70.5,
-   "youtube": 44.9,
-   "festivals": 100,
-   "milestones": 60
-  },
-  {
-   "nods": 7.5,
-   "rank": 15,
-   "artist": "The Creekers",
-   "social": 56.8,
-   "spotify": 81,
-   "youtube": 60.1,
-   "festivals": 83.4,
-   "milestones": 48
-  },
-  {
-   "nods": 20,
-   "rank": 16,
-   "artist": "American Aquarium",
-   "social": 41.1,
-   "spotify": 54,
-   "youtube": 62.6,
-   "festivals": 93,
-   "milestones": 100
-  },
-  {
-   "nods": 7.5,
-   "rank": 17,
-   "artist": "Silverada",
-   "social": 39,
-   "spotify": 56.5,
-   "youtube": 45.5,
-   "festivals": 100,
-   "milestones": 84
-  },
-  {
-   "nods": 7.5,
-   "rank": 18,
-   "artist": "Brent Cobb",
-   "social": 53.7,
-   "spotify": 93,
-   "youtube": 90.4,
-   "festivals": 34,
-   "milestones": 100
-  },
-  {
-   "nods": 7.5,
-   "rank": 19,
    "artist": "Aaron Watson",
    "social": 89.9,
    "spotify": 77,
@@ -191,18 +141,28 @@
    "milestones": 100
   },
   {
-   "nods": 0,
-   "rank": 20,
-   "artist": "Kevin Fowler",
-   "social": 65.5,
-   "spotify": 55,
-   "youtube": null,
-   "festivals": 86.6,
-   "milestones": 64
+   "nods": 7.5,
+   "rank": 15,
+   "artist": "Brent Cobb",
+   "social": 53.7,
+   "spotify": 93,
+   "youtube": 90.4,
+   "festivals": 32,
+   "milestones": 100
+  },
+  {
+   "nods": 7.5,
+   "rank": 16,
+   "artist": "The Creekers",
+   "social": 56.8,
+   "spotify": 81,
+   "youtube": 60.1,
+   "festivals": 83.4,
+   "milestones": 48
   },
   {
    "nods": 12.6,
-   "rank": 21,
+   "rank": 17,
    "artist": "Gavin Adcock",
    "social": 100,
    "spotify": 98.5,
@@ -211,28 +171,8 @@
    "milestones": 24
   },
   {
-   "nods": 0.6,
-   "rank": 22,
-   "artist": "Dexter & The Moonrocks",
-   "social": 98.5,
-   "spotify": 100,
-   "youtube": 92.9,
-   "festivals": 32,
-   "milestones": 24
-  },
-  {
-   "nods": 15,
-   "rank": 23,
-   "artist": "Vincent Mason",
-   "social": 88.7,
-   "spotify": 99.5,
-   "youtube": 87.4,
-   "festivals": 30.1,
-   "milestones": 24
-  },
-  {
    "nods": 8.4,
-   "rank": 24,
+   "rank": 18,
    "artist": "Colter Wall",
    "social": 94.9,
    "spotify": 96.5,
@@ -241,14 +181,74 @@
    "milestones": 100
   },
   {
-   "nods": 24.2,
+   "nods": 0.6,
+   "rank": 19,
+   "artist": "Dexter & The Moonrocks",
+   "social": 98.5,
+   "spotify": 100,
+   "youtube": 92.9,
+   "festivals": 32,
+   "milestones": 24
+  },
+  {
+   "nods": 20,
+   "rank": 20,
+   "artist": "American Aquarium",
+   "social": 41.1,
+   "spotify": 54,
+   "youtube": 62.6,
+   "festivals": 89,
+   "milestones": 100
+  },
+  {
+   "nods": 0,
+   "rank": 21,
+   "artist": "The Wilder Blue",
+   "social": 49.5,
+   "spotify": 70.5,
+   "youtube": 44.9,
+   "festivals": 100,
+   "milestones": 60
+  },
+  {
+   "nods": 15,
+   "rank": 22,
+   "artist": "Vincent Mason",
+   "social": 88.7,
+   "spotify": 99.5,
+   "youtube": 87.4,
+   "festivals": 30.1,
+   "milestones": 24
+  },
+  {
+   "nods": 3,
+   "rank": 23,
+   "artist": "Kameron Marlowe",
+   "social": 91.7,
+   "spotify": 98,
+   "youtube": 96.5,
+   "festivals": 18.7,
+   "milestones": 48
+  },
+  {
+   "nods": 0,
+   "rank": 24,
+   "artist": "Marcus King",
+   "social": 93.1,
+   "spotify": 92.5,
+   "youtube": 88.4,
+   "festivals": 33,
+   "milestones": 36
+  },
+  {
+   "nods": 7.5,
    "rank": 25,
-   "artist": "Jason Scott & The High Heat",
-   "social": 52.5,
-   "spotify": 65.5,
-   "youtube": 48.5,
-   "festivals": 93,
-   "milestones": 0
+   "artist": "Silverada",
+   "social": 39,
+   "spotify": 56.5,
+   "youtube": 45.5,
+   "festivals": 100,
+   "milestones": 84
   },
   {
    "nods": 8.7,
@@ -263,46 +263,6 @@
   {
    "nods": 0,
    "rank": 27,
-   "artist": "Marcus King",
-   "social": 93.1,
-   "spotify": 92.5,
-   "youtube": 88.4,
-   "festivals": 33,
-   "milestones": 36
-  },
-  {
-   "nods": 0,
-   "rank": 28,
-   "artist": "Kashus Culpepper",
-   "social": 86.7,
-   "spotify": 84,
-   "youtube": null,
-   "festivals": 50.1,
-   "milestones": 36
-  },
-  {
-   "nods": 3,
-   "rank": 29,
-   "artist": "Kameron Marlowe",
-   "social": 91.7,
-   "spotify": 98,
-   "youtube": 96.5,
-   "festivals": 18.7,
-   "milestones": 48
-  },
-  {
-   "nods": 0,
-   "rank": 30,
-   "artist": "Morgan Wade",
-   "social": 86.2,
-   "spotify": 83,
-   "youtube": 86.9,
-   "festivals": 24.6,
-   "milestones": 88
-  },
-  {
-   "nods": 0,
-   "rank": 31,
    "artist": "Larry Fleet",
    "social": 81.6,
    "spotify": 88.5,
@@ -312,57 +272,77 @@
   },
   {
    "nods": 0,
-   "rank": 32,
-   "artist": "Kat Hasty",
-   "social": 59.7,
-   "spotify": 59.5,
-   "youtube": 59.6,
-   "festivals": 85.7,
-   "milestones": 24
+   "rank": 28,
+   "artist": "Morgan Wade",
+   "social": 86.2,
+   "spotify": 83,
+   "youtube": 86.9,
+   "festivals": 23.6,
+   "milestones": 88
   },
   {
    "nods": 0,
-   "rank": 33,
-   "artist": "Pecos & the Rooftops",
-   "social": 74.8,
-   "spotify": 90,
-   "youtube": 96,
-   "festivals": 32.7,
-   "milestones": 36
-  },
-  {
-   "nods": 7.5,
-   "rank": 34,
-   "artist": "Noeline Hofmann",
-   "social": 56.5,
-   "spotify": 71,
-   "youtube": 42.9,
-   "festivals": 50.1,
-   "milestones": 100
-  },
-  {
-   "nods": 0,
-   "rank": 35,
-   "artist": "Tyler Nance",
-   "social": 75.7,
-   "spotify": 93.5,
-   "youtube": 81.3,
-   "festivals": 40,
-   "milestones": 12
-  },
-  {
-   "nods": 0,
-   "rank": 36,
+   "rank": 29,
    "artist": "The Dead South",
    "social": 81.7,
    "spotify": 86.5,
    "youtube": 100,
-   "festivals": 13,
+   "festivals": 12,
    "milestones": 88
   },
   {
+   "nods": 0,
+   "rank": 30,
+   "artist": "Kevin Fowler",
+   "social": 65.5,
+   "spotify": 55,
+   "youtube": null,
+   "festivals": 83.6,
+   "milestones": 64
+  },
+  {
+   "nods": 0,
+   "rank": 31,
+   "artist": "Nathaniel Rateliff",
+   "social": null,
+   "spotify": 87.5,
+   "youtube": 98,
+   "festivals": 11,
+   "milestones": 100
+  },
+  {
+   "nods": 0,
+   "rank": 32,
+   "artist": "Pecos & the Rooftops",
+   "social": 74.8,
+   "spotify": 90,
+   "youtube": 96,
+   "festivals": 31.7,
+   "milestones": 36
+  },
+  {
+   "nods": 0,
+   "rank": 33,
+   "artist": "Gary Clark Jr.",
+   "social": 74.6,
+   "spotify": 86,
+   "youtube": 93.9,
+   "festivals": 12,
+   "milestones": 100
+  },
+  {
+   "nods": 0,
+   "rank": 34,
+   "artist": "Kashus Culpepper",
+   "social": 86.7,
+   "spotify": 84,
+   "youtube": null,
+   "festivals": 50.1,
+   "milestones": 36
+  },
+  {
    "nods": 1.8,
-   "rank": 37,
+   "rank": 35,
    "artist": "Bayker Blankenship",
    "social": 87.4,
    "spotify": 92,
@@ -372,57 +352,17 @@
   },
   {
    "nods": 0,
-   "rank": 38,
-   "artist": "Sunny Sweeney",
-   "social": 37.6,
-   "spotify": 56,
-   "youtube": 77.8,
-   "festivals": 60.8,
-   "milestones": 100
+   "rank": 36,
+   "artist": "Tyler Nance",
+   "social": 75.7,
+   "spotify": 93.5,
+   "youtube": 81.3,
+   "festivals": 40,
+   "milestones": 12
   },
   {
    "nods": 7.5,
-   "rank": 39,
-   "artist": "Tyce Delk",
-   "social": 64.8,
-   "spotify": 83.5,
-   "youtube": 60.6,
-   "festivals": 60,
-   "milestones": 0
-  },
-  {
-   "nods": 0,
-   "rank": 40,
-   "artist": "Kolby Cooper",
-   "social": 69.1,
-   "spotify": 66.5,
-   "youtube": 76.8,
-   "festivals": 43.3,
-   "milestones": 88
-  },
-  {
-   "nods": 0,
-   "rank": 41,
-   "artist": "Gary Clark Jr.",
-   "social": 74.6,
-   "spotify": 86,
-   "youtube": 93.9,
-   "festivals": 12,
-   "milestones": 100
-  },
-  {
-   "nods": 7.5,
-   "rank": 42,
-   "artist": "Josh Weathers",
-   "social": 77.3,
-   "spotify": 45,
-   "youtube": 41.4,
-   "festivals": 100,
-   "milestones": 0
-  },
-  {
-   "nods": 7.5,
-   "rank": 43,
+   "rank": 37,
    "artist": "William Beckmann",
    "social": 94.6,
    "spotify": 79,
@@ -432,13 +372,73 @@
   },
   {
    "nods": 0,
-   "rank": 44,
-   "artist": "Nathaniel Rateliff",
-   "social": null,
-   "spotify": 87.5,
-   "youtube": 98,
-   "festivals": 11,
+   "rank": 38,
+   "artist": "Kolby Cooper",
+   "social": 69.1,
+   "spotify": 66.5,
+   "youtube": 76.8,
+   "festivals": 41.3,
+   "milestones": 88
+  },
+  {
+   "nods": 24.2,
+   "rank": 39,
+   "artist": "Jason Scott & The High Heat",
+   "social": 52.5,
+   "spotify": 65.5,
+   "youtube": 48.5,
+   "festivals": 91,
+   "milestones": 0
+  },
+  {
+   "nods": 0,
+   "rank": 40,
+   "artist": "Sunny Sweeney",
+   "social": 37.6,
+   "spotify": 56,
+   "youtube": 77.8,
+   "festivals": 59.8,
    "milestones": 100
+  },
+  {
+   "nods": 7.5,
+   "rank": 41,
+   "artist": "Noeline Hofmann",
+   "social": 56.5,
+   "spotify": 71,
+   "youtube": 42.9,
+   "festivals": 50.1,
+   "milestones": 100
+  },
+  {
+   "nods": 0,
+   "rank": 42,
+   "artist": "Kat Hasty",
+   "social": 59.7,
+   "spotify": 59.5,
+   "youtube": 59.6,
+   "festivals": 85.7,
+   "milestones": 24
+  },
+  {
+   "nods": 7.5,
+   "rank": 43,
+   "artist": "Tyce Delk",
+   "social": 64.8,
+   "spotify": 83.5,
+   "youtube": 60.6,
+   "festivals": 60,
+   "milestones": 0
+  },
+  {
+   "nods": 0.6,
+   "rank": 44,
+   "artist": "Gabriella Rose",
+   "social": 84.2,
+   "spotify": 89,
+   "youtube": 62.1,
+   "festivals": 36.7,
+   "milestones": 12
   },
   {
    "nods": 0,
@@ -453,60 +453,60 @@
   {
    "nods": 0,
    "rank": 46,
-   "artist": "The Droptines",
-   "social": 21.6,
-   "spotify": 71.5,
-   "youtube": 36.9,
-   "festivals": 88.7,
-   "milestones": 0
-  },
-  {
-   "nods": 0.6,
-   "rank": 47,
-   "artist": "Gabriella Rose",
-   "social": 84.2,
-   "spotify": 89,
-   "youtube": 62.1,
-   "festivals": 36.7,
-   "milestones": 12
-  },
-  {
-   "nods": 0,
-   "rank": 48,
    "artist": "Margo Price",
    "social": 71.3,
    "spotify": 72,
    "youtube": 64.1,
-   "festivals": 26,
+   "festivals": 24,
    "milestones": 100
   },
   {
    "nods": 0,
-   "rank": 49,
+   "rank": 47,
    "artist": "Hayes Carll",
    "social": 67.6,
    "spotify": 66,
    "youtube": 74.2,
-   "festivals": 28.4,
+   "festivals": 25.4,
    "milestones": 100
   },
   {
    "nods": 0,
+   "rank": 48,
+   "artist": "Colby Acuff",
+   "social": 73.2,
+   "spotify": 85.5,
+   "youtube": 76.3,
+   "festivals": 14.3,
+   "milestones": 60
+  },
+  {
+   "nods": 7.5,
+   "rank": 49,
+   "artist": "Jamey Johnson",
+   "social": 87.1,
+   "spotify": null,
+   "youtube": 99,
+   "festivals": 7.7,
+   "milestones": 100
+  },
+  {
+   "nods": 7.5,
    "rank": 50,
-   "artist": "Wade Forster",
-   "social": 77.8,
-   "spotify": 85,
-   "youtube": 71.2,
-   "festivals": 36.7,
+   "artist": "Josh Weathers",
+   "social": 77.3,
+   "spotify": 45,
+   "youtube": 41.4,
+   "festivals": 100,
    "milestones": 0
   }
  ],
  "edition": "December 2026 (first edition, open for feedback)",
  "weights": {
-  "festivals": 30,
+  "festivals": 25,
   "milestones": 10,
   "nods_bonus": 10,
-  "youtube_views": 10,
+  "youtube_views": 15,
   "social_followers": 10,
   "spotify_listeners": 30
  }
