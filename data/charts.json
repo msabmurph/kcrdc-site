@@ -540,7 +540,7 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2026-12-30T01:13:48.762024+00:00",
+ "generated_at": "2027-01-01T01:20:01.439077+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",
@@ -604,7 +604,7 @@
   }
  ],
  "festival_window": {
-  "to": 2027,
+  "to": 2028,
   "from": 2022
  },
  "festival_workers": [
@@ -686,16 +686,16 @@
    "artist": "BC & The Big Rig",
    "lineups": [
     {
-     "year": 2024,
-     "count": 1
-    },
-    {
      "year": 2025,
      "count": 1
     },
     {
      "year": 2026,
      "count": 1
+    },
+    {
+     "year": 2027,
+     "count": 0
     }
    ],
    "listeners": 534,
@@ -707,15 +707,15 @@
    "artist": "Matt Skinner",
    "lineups": [
     {
-     "year": 2024,
-     "count": 1
-    },
-    {
      "year": 2025,
      "count": 1
     },
     {
      "year": 2026,
+     "count": 1
+    },
+    {
+     "year": 2027,
      "count": 1
     }
    ],
@@ -728,15 +728,15 @@
    "artist": "Sour Bridges",
    "lineups": [
     {
-     "year": 2024,
-     "count": 1
-    },
-    {
      "year": 2025,
      "count": 1
     },
     {
      "year": 2026,
+     "count": 1
+    },
+    {
+     "year": 2027,
      "count": 1
     }
    ],
@@ -749,16 +749,16 @@
    "artist": "Jade Marie Patek",
    "lineups": [
     {
-     "year": 2024,
-     "count": 1
-    },
-    {
      "year": 2025,
      "count": 1
     },
     {
      "year": 2026,
      "count": 2
+    },
+    {
+     "year": 2027,
+     "count": 0
     }
    ],
    "listeners": 750,
@@ -770,15 +770,15 @@
    "artist": "Travis Roberts",
    "lineups": [
     {
-     "year": 2024,
-     "count": 1
-    },
-    {
      "year": 2025,
      "count": 1
     },
     {
      "year": 2026,
+     "count": 1
+    },
+    {
+     "year": 2027,
      "count": 1
     }
    ],
@@ -791,15 +791,15 @@
    "artist": "The Smokin' Oaks",
    "lineups": [
     {
-     "year": 2024,
-     "count": 0
-    },
-    {
      "year": 2025,
      "count": 2
     },
     {
      "year": 2026,
+     "count": 2
+    },
+    {
+     "year": 2027,
      "count": 2
     }
    ],
@@ -973,14 +973,14 @@
    },
    {
     "rank": 24,
-    "artist": "Morgan Wade",
+    "artist": "Silverada",
     "is_new": false,
     "movement": null,
     "previous_rank": null
    },
    {
     "rank": 25,
-    "artist": "Silverada",
+    "artist": "Morgan Wade",
     "is_new": false,
     "movement": null,
     "previous_rank": null
