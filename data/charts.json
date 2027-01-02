@@ -459,6 +459,14 @@
    "lineups": 3
   },
   {
+   "city": "Raleigh",
+   "name": "Roadtrip to Raleigh",
+   "month": 2,
+   "state": "NC",
+   "years": "2022, 2023, 2024, 2025, 2026, 2027",
+   "lineups": 6
+  },
+  {
    "city": "Galveston",
    "name": "Rock the Coast",
    "month": 4,
@@ -540,7 +548,7 @@
   "Taylor Hunnicutt",
   "The Lowdown Drifters"
  ],
- "generated_at": "2027-01-01T01:20:01.439077+00:00",
+ "generated_at": "2027-01-02T06:18:04.146205+00:00",
  "rising_youtube": [
   {
    "date": "2026-12-18",
@@ -630,6 +638,13 @@
    "first_year": 2022
   },
   {
+   "artist": "The Droptines",
+   "posters": 15,
+   "festivals": 9,
+   "last_year": 2027,
+   "first_year": 2022
+  },
+  {
    "artist": "Josh Weathers",
    "posters": 15,
    "festivals": 8,
@@ -644,13 +659,6 @@
    "first_year": 2022
   },
   {
-   "artist": "The Droptines",
-   "posters": 14,
-   "festivals": 8,
-   "last_year": 2027,
-   "first_year": 2022
-  },
-  {
    "artist": "Max & Heather Stalling",
    "posters": 13,
    "festivals": 3,
@@ -659,8 +667,8 @@
   },
   {
    "artist": "Morgan Wade",
-   "posters": 11,
-   "festivals": 8,
+   "posters": 12,
+   "festivals": 9,
    "last_year": 2025,
    "first_year": 2022
   },
